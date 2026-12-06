@@ -25,8 +25,8 @@ export const EXAMS_DATA: Record<string, ExamInfo> = {
     officialWebsite: 'https://upessc.up.gov.in',
     officialNotificationUrl: 'https://upessc.up.gov.in',
     isVerifiedOfficial: true,
-    verificationDate: '2026-09-15',
-    overview: 'The UP Primary Assistant Teacher examination is the decisive recruitment test conducted for merit-based appointment in government primary schools. Under the unified UPESSC framework, the pattern comprises 120 objective questions worth 360 marks with a 1/3rd penalty for incorrect answers.',
+    verificationDate: '2026-12-06',
+    overview: 'The UP Primary Assistant Teacher examination (aligned with UPESSC Advt. No. 05/2026 norms) is the decisive recruitment test conducted for merit-based appointment in primary schools. Under the unified UPESSC framework, the pattern comprises 120 objective questions worth 360 marks in 120 minutes with +3 for correct and -1 for incorrect answers.',
     hindiOverview: 'उत्तर प्रदेश प्राथमिक सहायक अध्यापक भर्ती परीक्षा प्रदेश के परिषदीय प्राथमिक विद्यालयों में चयन का अंतिम एवं निर्णायक चरण है। नए आयोग (UPESSC) के ढांचे के तहत 120 प्रश्न (360 अंक) 120 मिनट में हल करने होते हैं, जिसमें 1/3rd ऋणात्मक अंकन (-1 अंक) लागू है।',
     sections: [
       { name: 'General Knowledge & Current Affairs', hindiName: 'सामान्य ज्ञान एवं समसामयिक घटनाएं', questions: 25, marks: 75, weightagePercent: 20.8 },
@@ -65,9 +65,9 @@ export const EXAMS_DATA: Record<string, ExamInfo> = {
     officialWebsite: 'https://upessc.up.gov.in',
     officialNotificationUrl: 'https://upessc.up.gov.in',
     isVerifiedOfficial: true,
-    verificationDate: '2026-09-15',
-    overview: 'UP TGT selects specialized educators for UP Secondary Education. The standardized examination features 90 questions on the specific concerned subject plus 30 compulsory General Studies questions (Total 120 questions, 360 marks, 120 minutes with negative marking).',
-    hindiOverview: 'यूपी टीजीटी अशासकीय सहायता प्राप्त माध्यमिक विद्यालयों के लिए विषय-विशेषज्ञ शिक्षकों का चयन करता है। नए पैटर्न के अनुसार 90 प्रश्न संबंधित विषय से तथा 30 प्रश्न अनिवार्य सामान्य अध्ययन (GS) से पूछे जाते हैं (कुल 120 प्रश्न, 360 अंक, 1/3rd नेगेटिव मार्किंग)।',
+    verificationDate: '2026-12-06',
+    overview: 'UP TGT selects specialized educators for UP Secondary Education (Advt. No. 07/2026 — 17,735 posts, exam scheduled 23–24 Dec 2026). The standardized UPESSC examination features 90 questions on the concerned subject plus 30 compulsory General Studies questions (Total 120 questions, 360 marks, 120 minutes, +3/-1 marking, no interview).',
+    hindiOverview: 'यूपी टीजीटी (विज्ञापन 07/2026 — 17,735 पद, परीक्षा 23-24 दिसंबर 2026) अशासकीय सहायता प्राप्त माध्यमिक विद्यालयों के लिए विषय-विशेषज्ञ शिक्षकों का चयन करता है। नए पैटर्न के अनुसार 90 प्रश्न संबंधित विषय से तथा 30 प्रश्न अनिवार्य सामान्य अध्ययन (GS) से पूछे जाते हैं (कुल 120 प्रश्न, 360 अंक, +3/-1 अंकन, साक्षात्कार नहीं)।',
     sections: [
       { name: 'Concerned Subject Specialization', hindiName: 'संबंधित विषय विशेषज्ञता', questions: 90, marks: 270, weightagePercent: 75.0 },
       { name: 'Compulsory General Studies & UP GK', hindiName: 'अनिवार्य सामान्य अध्ययन एवं यूपी विशेष', questions: 30, marks: 90, weightagePercent: 25.0 }
@@ -97,9 +97,9 @@ export const EXAMS_DATA: Record<string, ExamInfo> = {
     officialWebsite: 'https://upessc.up.gov.in',
     officialNotificationUrl: 'https://upessc.up.gov.in',
     isVerifiedOfficial: true,
-    verificationDate: '2026-09-10',
-    overview: 'UPTET is strictly an eligibility examination designed to benchmark teacher readiness. Qualifying UPTET makes the candidate eligible to apply for Assistant Teacher (Super TET) vacancies. There is NO negative marking in UPTET.',
-    hindiOverview: 'यूपीटीईटी पूर्णतः एक पात्रता परीक्षा है, जो शिक्षक पद के लिए न्यूनतम योग्यता सुनिश्चित करती है। इसे उत्तीर्ण करने के उपरांत ही अभ्यर्थी सुपर टीईटी (सहायक अध्यापक भर्ती) में आवेदन कर सकते हैं। यूपीटीईटी में कोई नकारात्मक अंकन नहीं होता है।',
+    verificationDate: '2026-12-06',
+    overview: 'UPTET is strictly an eligibility examination (Advt. No. 10/2026 registration open 24 Nov – 23 Dec 2026; Exam 26–27 Feb 2027). Qualifying UPTET makes candidates eligible to apply for Primary/Upper Primary teacher recruitments. There is NO negative marking in UPTET (150 Qs, 150 Marks, 150 Mins).',
+    hindiOverview: 'यूपीटीईटी (विज्ञापन 10/2026 आवेदन 24 नवम्बर – 23 दिसम्बर 2026; परीक्षा 26-27 फरवरी 2027) पूर्णतः एक पात्रता परीक्षा है। इसे उत्तीर्ण करने के उपरांत ही अभ्यर्थी सहायक अध्यापक भर्ती में आवेदन कर सकते हैं। यूपीटीईटी में कोई नकारात्मक अंकन नहीं होता है।',
     sections: [
       { name: 'Child Development & Pedagogy', hindiName: 'बाल विकास एवं शिक्षण विधि', questions: 30, marks: 30, weightagePercent: 20.0 },
       { name: 'Language 1 (Hindi - Compulsory)', hindiName: 'भाषा 1 (हिन्दी - अनिवार्य)', questions: 30, marks: 30, weightagePercent: 20.0 },

@@ -2,6 +2,43 @@ import { CurrentAffairItem } from '../types';
 
 export const CURRENT_AFFAIRS_DATA: CurrentAffairItem[] = [
   {
+    id: 'ca-upessc-dec-2026-calendar',
+    title: 'UPESSC Conducts Primary Recruitment (05/2026), Schedules TGT (23–24 Dec 2026) & Opens UPTET (10/2026)',
+    hindiTitle: 'UPESSC द्वारा प्राथमिक भर्ती परीक्षा संपन्न, TGT (23-24 दिसंबर 2026) एवं UPTET 2026-27 (10/2026) आवेदन प्रारंभ',
+    date: '2026-12-04',
+    category: 'Education',
+    summary: 'UPESSC Prayagraj conducted the Advt. No. 05/2026 Primary Assistant Teacher exam (12,405 posts) on 03–04 December 2026, released PGT (06/2026) exam city slips, confirmed TGT (07/2026 — 17,735 posts) for 23–24 December 2026, and opened UPTET (10/2026) registrations until 23 December 2026 for the February 2027 exam.',
+    hindiSummary: 'उत्तर प्रदेश शिक्षा सेवा चयन आयोग (UPESSC) ने 03-04 दिसंबर 2026 को 12,405 प्राथमिक सहायक अध्यापक पदों (05/2026) की परीक्षा संपन्न कराई। साथ ही 17,735 टीजीटी पदों (07/2026) की परीक्षा 23-24 दिसंबर 2026 को निर्धारित की गई है और यूपीटीईटी (10/2026) के आवेदन 23 दिसंबर 2026 तक खुले हैं।',
+    examSignificance: 'Essential timeline awareness for all UP teaching aspirants preparing for December 2026 TGT/PGT papers and February 2027 UPTET cycles.',
+    hindiExamSignificance: 'दिसंबर 2026 की टीजीटी/पीजीटी परीक्षाओं और फरवरी 2027 की यूपीटीईटी परीक्षा की तैयारी कर रहे अभ्यर्थियों के लिए अत्यंत महत्वपूर्ण आधिकारिक अपडेट।',
+    examFacts: [
+      'Advt. No. 05/2026 (Primary Assistant Teacher): 12,405 posts (11,508 Urban + 897 Attached Primary); Exam held 03–04 Dec 2026.',
+      'Advt. No. 06/2026 (UP PGT): 2,607 Lecturer posts; Written Exam scheduled 15–16 Dec 2026.',
+      'Advt. No. 07/2026 (UP TGT): 17,735 posts; Written Exam scheduled 23–24 Dec 2026 (90 Subject + 30 GS, +3/-1, no interview).',
+      'Advt. No. 10/2026 (UPTET 2026-27): Online application window 24 Nov – 23 Dec 2026; Exam scheduled 26–27 Feb 2027.',
+      'OTR (One Time Registration) on upessc.up.gov.in is mandatory across all UPESSC teacher examinations.'
+    ],
+    hindiExamFacts: [
+      'विज्ञापन 05/2026 (प्राथमिक सहायक अध्यापक): 12,405 पद; परीक्षा 03-04 दिसंबर 2026 को आयोजित।',
+      'विज्ञापन 06/2026 (यूपी पीजीटी): 2,607 पद; लिखित परीक्षा 15-16 दिसंबर 2026 को।',
+      'विज्ञापन 07/2026 (यूपी टीजीटी): 17,735 पद; परीक्षा 23-24 दिसंबर 2026 (90 विषय + 30 GS, +3/-1 अंकन, साक्षात्कार नहीं)।',
+      'विज्ञापन 10/2026 (यूपीटीईटी): आवेदन 24 नवम्बर से 23 दिसंबर 2026 तक; परीक्षा 26-27 फरवरी 2027 को।',
+      'सभी UPESSC भर्तियों व पात्रता परीक्षाओं के लिए upessc.up.gov.in पर OTR (वन टाइम रजिस्ट्रेशन) अनिवार्य है।'
+    ],
+    mcqs: [
+      {
+        question: 'Under the UPESSC Advt. No. 07/2026 UP TGT examination pattern, how many compulsory General Studies (GS) questions are asked alongside the 90 concerned-subject questions?',
+        hindiQuestion: 'UPESSC विज्ञापन संख्या 07/2026 यूपी टीजीटी परीक्षा पैटर्न में 90 संबंधित विषय प्रश्नों के साथ कितने अनिवार्य सामान्य अध्ययन (GS) प्रश्न पूछे जाते हैं?',
+        options: ['30 Questions', '20 Questions', '25 Questions', '40 Questions'],
+        hindiOptions: ['30 प्रश्न', '20 प्रश्न', '25 प्रश्न', '40 प्रश्न'],
+        answer: 0,
+        explanation: 'UPESSC UP TGT carries 120 total questions: 90 from the concerned subject and 30 from compulsory General Studies (+3/-1 marking).'
+      }
+    ],
+    source: 'Uttar Pradesh Education Service Selection Commission (upessc.up.gov.in)',
+    originalPublicationDate: '2026-12-04'
+  },
+  {
     id: 'ca-up-essc-unified-board',
     title: 'UP Education Service Selection Commission (UPESSC) Commences Full Operations in Prayagraj',
     hindiTitle: 'उत्तर प्रदेश शिक्षा सेवा चयन आयोग (UPESSC) प्रयागराज में पूर्ण रूप से क्रियाशील',

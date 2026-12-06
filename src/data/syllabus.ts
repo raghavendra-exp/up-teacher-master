@@ -3,8 +3,8 @@ import { ExamSyllabus } from '../types';
 export const SYLLABUS_DATA: Record<string, ExamSyllabus> = {
   UP_PRT: {
     examId: 'UP_PRT',
-    version: 'UPESSC-PRT-2026-V1',
-    lastVerified: '15 Sep 2026',
+    version: 'UPESSC-PRT-2026-V2',
+    lastVerified: '06 Dec 2026',
     sourceType: 'Official',
     sourceTitle: 'UPESSC Primary Assistant Teacher Selection Notification & Guidelines',
     sourceUrl: 'https://upessc.up.gov.in',
@@ -426,8 +426,8 @@ export const SYLLABUS_DATA: Record<string, ExamSyllabus> = {
   },
   UP_TGT: {
     examId: 'UP_TGT',
-    version: 'UPESSC-TGT-2026-V1',
-    lastVerified: '15 Sep 2026',
+    version: 'UPESSC-TGT-2026-V2',
+    lastVerified: '06 Dec 2026',
     sourceType: 'Official',
     sourceTitle: 'UPESSC Trained Graduate Teacher (TGT) Service Rules & Exam Scheme',
     sourceUrl: 'https://upessc.up.gov.in',
@@ -540,8 +540,8 @@ export const SYLLABUS_DATA: Record<string, ExamSyllabus> = {
   },
   UPTET: {
     examId: 'UPTET',
-    version: 'UPTET-ELIGIBILITY-2026-V1',
-    lastVerified: '10 Sep 2026',
+    version: 'UPTET-ELIGIBILITY-2026-V2',
+    lastVerified: '06 Dec 2026',
     sourceType: 'Official',
     sourceTitle: 'UPESSC / Basic Education Department Teacher Eligibility Test Rules',
     sourceUrl: 'https://upessc.up.gov.in',

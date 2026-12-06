@@ -4,14 +4,12 @@ import {
   BookOpen,
   CheckCircle2,
   Calendar,
-  Layers,
   ArrowRight,
   ExternalLink,
   ChevronDown,
   Sparkles,
   ShieldCheck,
-  Zap,
-  Bookmark
+  Zap
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { SYLLABUS_DATA } from '../data/syllabus';
@@ -22,17 +20,24 @@ export const SyllabusPage: React.FC = () => {
   const { examType } = useParams<{ examType?: string }>();
   const { language, activeExam, isTopicCompleted, toggleTopicCompletion, openSubjectSelector, openEligibilityModal } = useApp();
 
-  const currentKey = examType?.toUpperCase() === 'TGT' ? 'UP_TGT' : examType?.toUpperCase() === 'UPTET' ? 'UPTET' : 'UP_PRT';
+  const currentKey: ExamId = examType
+    ? examType.toUpperCase() === 'TGT'
+      ? 'UP_TGT'
+      : examType.toUpperCase() === 'UPTET'
+      ? 'UPTET'
+      : 'UP_PRT'
+    : activeExam || 'UP_PRT';
   const syllabus = SYLLABUS_DATA[currentKey] || SYLLABUS_DATA['UP_PRT'];
 
-  const [expandedSections, setExpandedSections] = useState<Record<string, boolean>>({
-    [syllabus.sections[0]?.id || '']: true
-  });
+  const [expandedSections, setExpandedSections] = useState<Record<string, boolean>>({});
+
+  const isSectionExpanded = (id: string) =>
+    expandedSections[id] ?? id === syllabus.sections[0]?.id;
 
   const toggleSection = (id: string) => {
     setExpandedSections(prev => ({
       ...prev,
-      [id]: !prev[id]
+      [id]: !(prev[id] ?? id === syllabus.sections[0]?.id)
     }));
   };
 
@@ -175,7 +180,7 @@ export const SyllabusPage: React.FC = () => {
         </div>
 
         {syllabus.sections.map((section, sIdx) => {
-          const isExpanded = !!expandedSections[section.id];
+          const isExpanded = isSectionExpanded(section.id);
           return (
             <div
               key={section.id}

@@ -4,11 +4,8 @@ import {
   ShieldCheck,
   CheckCircle2,
   AlertTriangle,
-  FileText,
   GraduationCap,
-  Award,
   ExternalLink,
-  ChevronRight,
   Calculator,
   Scale
 } from 'lucide-react';
@@ -28,7 +25,9 @@ export const EligibilityModal: React.FC<EligibilityModalProps> = ({
   defaultExam = 'UP_PRT'
 }) => {
   const { language, activeExam, setActiveExam } = useApp();
-  const [selectedExam, setSelectedExam] = useState<ExamId>(defaultExam || activeExam || 'UP_PRT');
+  const baseExam = defaultExam || activeExam || 'UP_PRT';
+  const [tabOverride, setTabOverride] = useState<{ base: ExamId; exam: ExamId } | null>(null);
+  const selectedExam = tabOverride?.base === baseExam ? tabOverride.exam : baseExam;
 
   if (!isOpen) return null;
 
@@ -78,7 +77,7 @@ export const EligibilityModal: React.FC<EligibilityModalProps> = ({
             <button
               key={tab.id}
               onClick={() => {
-                setSelectedExam(tab.id);
+                setTabOverride({ base: baseExam, exam: tab.id });
                 setActiveExam(tab.id);
               }}
               className={`px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition-all cursor-pointer ${

@@ -1,20 +1,10 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import {
   Award,
   Clock,
-  CheckCircle2,
-  XCircle,
-  AlertTriangle,
-  RotateCcw,
-  Sparkles,
-  BarChart3,
-  Layers,
   ArrowRight,
   ArrowLeft,
-  ChevronRight,
-  ShieldCheck,
-  TrendingUp,
   Brain
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
@@ -26,12 +16,13 @@ import rawPyqs from '../data/pyqs.json';
 export const MockTestsPage: React.FC = () => {
   const { language, activeExam, recordTestResult } = useApp();
 
-  const allQuestions: QuestionItem[] = (rawQuestions as any[]);
-  const allPyqs: QuestionItem[] = (rawPyqs as any[]);
+  const allQuestions: QuestionItem[] = (rawQuestions as QuestionItem[]);
+  const allPyqs: QuestionItem[] = (rawPyqs as QuestionItem[]);
   const combinedPool = [...allQuestions, ...allPyqs];
 
   // Test Generator State
   const [selectedExamType, setSelectedExamType] = useState<ExamId>(activeExam || 'UP_PRT');
+  const [activeTestExam, setActiveTestExam] = useState<ExamId>(activeExam || 'UP_PRT');
   const [questionCount, setQuestionCount] = useState<number>(25);
   const [selectedSubjectFilter, setSelectedSubjectFilter] = useState<string>('All');
   const [isTestActive, setIsTestActive] = useState<boolean>(false);
@@ -43,6 +34,9 @@ export const MockTestsPage: React.FC = () => {
   const [reviewFlags, setReviewFlags] = useState<Record<number, boolean>>({});
   const [timeRemainingSeconds, setTimeRemainingSeconds] = useState<number>(1800); // 30 mins default
   const [isSubmitted, setIsSubmitted] = useState<boolean>(false);
+
+  const positiveMark = activeTestExam === 'UPTET' ? 1 : 3;
+  const negativeMark = activeTestExam === 'UPTET' ? 0 : 1;
 
   const startTest = (presetCount?: number, presetExam?: ExamId) => {
     const targetExam = presetExam || selectedExamType;
@@ -58,6 +52,8 @@ export const MockTestsPage: React.FC = () => {
     const shuffled = [...pool].sort(() => 0.5 - Math.random());
     const picked = shuffled.slice(0, Math.min(count, shuffled.length));
 
+    setSelectedExamType(targetExam);
+    setActiveTestExam(targetExam);
     setTestQuestions(picked);
     setCurrentIndex(0);
     setUserAnswers({});
@@ -67,25 +63,7 @@ export const MockTestsPage: React.FC = () => {
     setIsTestActive(true);
   };
 
-  // Timer countdown
-  useEffect(() => {
-    if (!isTestActive || isSubmitted) return;
-
-    const timer = setInterval(() => {
-      setTimeRemainingSeconds(prev => {
-        if (prev <= 1) {
-          clearInterval(timer);
-          handleSubmitTest();
-          return 0;
-        }
-        return prev - 1;
-      });
-    }, 1000);
-
-    return () => clearInterval(timer);
-  }, [isTestActive, isSubmitted]);
-
-  const handleSubmitTest = () => {
+  const handleSubmitTest = useCallback(() => {
     setIsSubmitted(true);
 
     // Calculate metrics
@@ -112,14 +90,18 @@ export const MockTestsPage: React.FC = () => {
 
     const attempted = correct + incorrect;
     const accuracy = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
-    const score = correct * 3 - incorrect * 1;
-    const totalMarks = testQuestions.length * 3;
+    const pos = activeTestExam === 'UPTET' ? 1 : 3;
+    const neg = activeTestExam === 'UPTET' ? 0 : 1;
+    const score = correct * pos - incorrect * neg;
+    const totalMarks = testQuestions.length * pos;
+    const examLabel =
+      activeTestExam === 'UP_PRT' ? 'UP PRT' : activeTestExam === 'UP_TGT' ? 'UP TGT' : 'UPTET';
 
     // Save to user progress
     recordTestResult({
       id: `test-${Date.now()}`,
-      testTitle: `${selectedExamType === 'UP_PRT' ? 'UP PRT' : 'UP TGT'} Mock Test (${testQuestions.length} Qs)`,
-      exam: selectedExamType,
+      testTitle: `${examLabel} Mock Test (${testQuestions.length} Qs)`,
+      exam: activeTestExam,
       date: new Date().toISOString().split('T')[0],
       score,
       totalMarks,
@@ -130,7 +112,30 @@ export const MockTestsPage: React.FC = () => {
       accuracy,
       subjectWiseScores: subjectWise
     });
-  };
+  }, [activeTestExam, recordTestResult, testQuestions, timeRemainingSeconds, userAnswers]);
+
+  const latestSubmitRef = useRef(handleSubmitTest);
+  useEffect(() => {
+    latestSubmitRef.current = handleSubmitTest;
+  }, [handleSubmitTest]);
+
+  // Timer countdown
+  useEffect(() => {
+    if (!isTestActive || isSubmitted) return;
+
+    const timer = setInterval(() => {
+      setTimeRemainingSeconds(prev => {
+        if (prev <= 1) {
+          clearInterval(timer);
+          setTimeout(() => latestSubmitRef.current(), 0);
+          return 0;
+        }
+        return prev - 1;
+      });
+    }, 1000);
+
+    return () => clearInterval(timer);
+  }, [isTestActive, isSubmitted]);
 
   const formatTimer = (secs: number) => {
     const mins = Math.floor(secs / 60);
@@ -146,7 +151,6 @@ export const MockTestsPage: React.FC = () => {
   // If Test is currently running
   if (isTestActive && !isSubmitted) {
     const currentQ = testQuestions[currentIndex] || testQuestions[0];
-    const isAnswered = userAnswers[currentIndex] !== undefined;
 
     return (
       <div className="w-full space-y-6">
@@ -199,7 +203,9 @@ export const MockTestsPage: React.FC = () => {
           <div className="lg:col-span-2 bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 shadow-xs space-y-6">
             <div className="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800 text-xs text-slate-400">
               <span className="font-semibold text-slate-700 dark:text-slate-300">
-                {language === 'hi' ? 'अंक: +3 सही, -1 गलत' : 'Marking: +3 Correct, -1 Incorrect'}
+                {language === 'hi'
+                  ? `अंक: +${positiveMark} सही, ${negativeMark > 0 ? `-${negativeMark} गलत` : 'कोई नेगेटिव मार्किंग नहीं'}`
+                  : `Marking: +${positiveMark} Correct, ${negativeMark > 0 ? `-${negativeMark} Incorrect` : 'No Negative Marking'}`}
               </span>
               <button
                 onClick={() =>
@@ -355,8 +361,8 @@ export const MockTestsPage: React.FC = () => {
 
     const attempted = correct + incorrect;
     const accuracy = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
-    const score = correct * 3 - incorrect * 1;
-    const totalMarks = testQuestions.length * 3;
+    const score = correct * positiveMark - incorrect * negativeMark;
+    const totalMarks = testQuestions.length * positiveMark;
 
     return (
       <div className="w-full space-y-6">
@@ -460,7 +466,13 @@ export const MockTestsPage: React.FC = () => {
                         : 'bg-rose-100 text-rose-700'
                     }`}
                   >
-                    {isCorrect ? '+3 (Correct)' : isSkipped ? '0 (Skipped)' : '-1 (Wrong)'}
+                    {isCorrect
+                      ? `+${positiveMark} (Correct)`
+                      : isSkipped
+                      ? '0 (Skipped)'
+                      : negativeMark > 0
+                      ? `-${negativeMark} (Wrong)`
+                      : '0 (Wrong)'}
                   </span>
                 </div>
 

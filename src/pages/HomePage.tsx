@@ -8,10 +8,7 @@ import {
   Search,
   Sparkles,
   ArrowRight,
-  TrendingUp,
-  FileText,
   Calendar,
-  Layers,
   ShieldCheck,
   Zap,
   ChevronRight,
@@ -21,9 +18,7 @@ import {
   Compass
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
-import { EXAMS_DATA } from '../data/exams';
 import { SUBJECTS_DATA } from '../data/subjects';
-import { BOOKS_DATA } from '../data/books';
 import { NOTIFICATIONS_DATA } from '../data/notifications';
 import { CURRENT_AFFAIRS_DATA } from '../data/current-affairs';
 import { ZERO_TO_MASTER_PATH } from '../data/learning-paths';
@@ -43,8 +38,7 @@ export const HomePage: React.FC = () => {
     openSubjectSelector
   } = useApp();
 
-  const totalQuestionsCount = (rawQuestions as any[]).length + (rawPyqs as any[]).length;
-  const exam = EXAMS_DATA[activeExam] || EXAMS_DATA['UP_PRT'];
+  const totalQuestionsCount = (rawQuestions as unknown[]).length + (rawPyqs as unknown[]).length;
 
   return (
     <div className="w-full space-y-12 pb-12">
@@ -810,7 +804,9 @@ export const HomePage: React.FC = () => {
               to="/notifications"
               className="text-xs font-bold text-amber-600 dark:text-amber-400 hover:underline"
             >
-              {language === 'hi' ? 'सभी 4+ सूचनाएं देखें →' : 'View All Notices →'}
+              {language === 'hi'
+                ? `सभी ${NOTIFICATIONS_DATA.length} सूचनाएं देखें →`
+                : `View All ${NOTIFICATIONS_DATA.length} Notices →`}
             </Link>
           </div>
         </div>

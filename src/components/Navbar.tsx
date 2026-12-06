@@ -1,21 +1,13 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import {
-  BookOpen,
   Search,
   Moon,
   Sun,
   Globe,
   Menu,
   X,
-  GraduationCap,
-  Sparkles,
-  Award,
-  Layers,
-  HelpCircle,
-  FileCheck2,
-  Bell,
-  Compass
+  GraduationCap
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { ExamId } from '../types';
@@ -62,24 +54,24 @@ export const Navbar: React.FC = () => {
   return (
     <header className="sticky top-0 z-40 w-full bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 transition-colors">
       {/* Top Banner with Exam Quick Switcher & Live Alerts */}
-      <div className="bg-amber-600 dark:bg-amber-700 text-white text-xs py-1.5 px-4">
-        <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
-          <div className="flex items-center gap-2 overflow-x-auto py-0.5 no-scrollbar">
-            <span className="font-semibold text-amber-100 hidden sm:inline">
+      <div className="bg-amber-600 dark:bg-amber-700 text-white text-xs py-1 px-2 sm:px-4">
+        <div className="max-w-7xl mx-auto flex items-center justify-between gap-2 sm:gap-4 min-w-0">
+          <div className="flex items-center gap-1.5 sm:gap-2 overflow-x-auto py-0.5 no-scrollbar min-w-0 flex-1">
+            <span className="font-semibold text-amber-100 hidden md:inline shrink-0">
               {language === 'hi' ? 'लक्षित परीक्षा चयन:' : 'Select Target Exam:'}
             </span>
             {(['UP_PRT', 'UP_TGT', 'UPTET'] as ExamId[]).map(exam => {
               const labels: Record<ExamId, { en: string; hi: string }> = {
-                UP_PRT: { en: 'UP PRT (Super TET)', hi: 'यूपी प्राथमिक (सुपर टीईटी)' },
-                UP_TGT: { en: 'UP TGT (Classes 9–10)', hi: 'यूपी टीजीटी (माध्यमिक)' },
-                UPTET: { en: 'UPTET (Eligibility Only)', hi: 'यूपीटीईटी (पात्रता)' }
+                UP_PRT: { en: 'UP PRT', hi: 'यूपी PRT' },
+                UP_TGT: { en: 'UP TGT', hi: 'यूपी TGT' },
+                UPTET: { en: 'UPTET', hi: 'UPTET' }
               };
               const active = activeExam === exam;
               return (
                 <button
                   key={exam}
                   onClick={() => handleExamChange(exam)}
-                  className={`px-2.5 py-0.5 rounded-full text-[11px] font-medium transition-all ${
+                  className={`px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-medium transition-all shrink-0 whitespace-nowrap ${
                     active
                       ? 'bg-white text-amber-700 font-bold shadow-xs'
                       : 'bg-amber-700/60 hover:bg-amber-800 text-amber-50'
@@ -105,23 +97,23 @@ export const Navbar: React.FC = () => {
       </div>
 
       {/* Main Navbar */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 gap-4">
+      <div className="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between h-14 sm:h-16 gap-2">
           {/* Brand Logo */}
-          <Link to="/" className="flex items-center gap-3 group shrink-0">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-amber-600 to-amber-400 flex items-center justify-center text-white shadow-md shadow-amber-500/20 group-hover:scale-105 transition-transform">
-              <GraduationCap className="w-6 h-6" />
+          <Link to="/" className="flex items-center gap-2 sm:gap-3 group shrink-0 min-w-0">
+            <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-amber-600 to-amber-400 flex items-center justify-center text-white shadow-md shadow-amber-500/20 group-hover:scale-105 transition-transform shrink-0">
+              <GraduationCap className="w-5 h-5 sm:w-6 sm:h-6" />
             </div>
-            <div>
-              <div className="flex items-center gap-1.5">
-                <span className="font-extrabold text-lg sm:text-xl tracking-tight text-slate-900 dark:text-white">
+            <div className="min-w-0">
+              <div className="flex items-center gap-1">
+                <span className="font-extrabold text-sm sm:text-xl tracking-tight text-slate-900 dark:text-white truncate">
                   UP Teacher<span className="text-amber-600 dark:text-amber-500"> Master</span>
                 </span>
-                <span className="text-[10px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded-md bg-amber-100 dark:bg-amber-950/80 text-amber-700 dark:text-amber-400 border border-amber-200 dark:border-amber-800 hidden sm:inline">
+                <span className="text-[10px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded-md bg-amber-100 dark:bg-amber-950/80 text-amber-700 dark:text-amber-400 border border-amber-200 dark:border-amber-800 hidden md:inline">
                   2026
                 </span>
               </div>
-              <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium hidden sm:block">
+              <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium hidden md:block truncate">
                 {language === 'hi'
                   ? 'यूपी प्राथमिक (PRT) + यूपी टीजीटी संपूर्ण अध्ययन मंच'
                   : 'UP PRT + UP TGT Complete Preparation Platform'}
@@ -150,18 +142,18 @@ export const Navbar: React.FC = () => {
           </nav>
 
           {/* Action Tools: Search, Language, Theme, Mobile toggle */}
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1 sm:gap-2 shrink-0">
             {/* Search Trigger */}
             <button
               onClick={() => setIsSearchOpen(true)}
-              className="flex items-center gap-2 px-3 py-1.5 text-xs text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 rounded-lg transition-colors cursor-pointer"
+              className="flex items-center gap-1.5 px-2 sm:px-3 py-1.5 text-xs text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 rounded-lg transition-colors cursor-pointer"
               title="Global Search (Ctrl + K)"
             >
               <Search className="w-4 h-4 text-amber-500" />
-              <span className="hidden sm:inline">
+              <span className="hidden md:inline">
                 {language === 'hi' ? 'खोजें...' : 'Search...'}
               </span>
-              <kbd className="hidden md:inline px-1.5 py-0.5 text-[10px] font-mono bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-sm text-slate-400">
+              <kbd className="hidden lg:inline px-1.5 py-0.5 text-[10px] font-mono bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-sm text-slate-400">
                 ⌘K
               </kbd>
             </button>
@@ -169,17 +161,17 @@ export const Navbar: React.FC = () => {
             {/* Language Switcher */}
             <button
               onClick={toggleLanguage}
-              className="flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-bold text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800 hover:bg-amber-50 dark:hover:bg-amber-950/40 hover:text-amber-600 rounded-lg transition-colors"
+              className="flex items-center gap-1 px-2 sm:px-2.5 py-1.5 text-xs font-bold text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800 hover:bg-amber-50 dark:hover:bg-amber-950/40 hover:text-amber-600 rounded-lg transition-colors"
               title="Toggle Hindi / English"
             >
-              <Globe className="w-4 h-4 text-amber-600" />
-              <span>{language === 'hi' ? 'English' : 'हिन्दी'}</span>
+              <Globe className="w-4 h-4 text-amber-600 shrink-0" />
+              <span className="hidden sm:inline">{language === 'hi' ? 'English' : 'हिन्दी'}</span>
             </button>
 
             {/* Dark / Light Toggle */}
             <button
               onClick={toggleTheme}
-              className="p-2 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors"
+              className="p-1.5 sm:p-2 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors"
               title="Toggle Theme"
               aria-label="Toggle Theme"
             >
@@ -193,10 +185,10 @@ export const Navbar: React.FC = () => {
             {/* Mobile Hamburger Button */}
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="xl:hidden p-2 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg"
+              className="xl:hidden p-1.5 sm:p-2 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg"
               aria-label="Toggle Navigation Menu"
             >
-              {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+              {mobileMenuOpen ? <X className="w-5 h-5 sm:w-6 sm:h-6" /> : <Menu className="w-5 h-5 sm:w-6 sm:h-6" />}
             </button>
           </div>
         </div>
