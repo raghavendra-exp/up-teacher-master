@@ -25,6 +25,7 @@ export const PracticePage: React.FC = () => {
   const [searchParams] = useSearchParams();
   const {
     language,
+    pickText,
     activeExam,
     recordQuestionAttempt,
     toggleQuestionBookmark,
@@ -41,7 +42,7 @@ export const PracticePage: React.FC = () => {
   // Filter pool of questions
   const allQuestions: QuestionItem[] = (rawQuestions as any[]);
 
-  const [mode, setMode] = useState<'quick' | 'all' | 'mistakes' | 'bookmarked'>(
+  const [mode, setMode] = useState<'quick' | 'all' | 'mistakes' | 'bookmarked' | 'shuffle'>(
     modeParam === 'all' ? 'all' : 'quick'
   );
   const [activeList, setActiveList] = useState<QuestionItem[]>([]);
@@ -90,7 +91,10 @@ export const PracticePage: React.FC = () => {
     }
 
     const hasNarrowFilter = Boolean(filterSubject || filterChapter || filterTopic);
-    const finalSet = mode === 'quick' ? pool.slice(0, 15) : (hasNarrowFilter ? pool : pool.slice(0, 60));
+    let finalSet = mode === 'quick' ? pool.slice(0, 15) : (hasNarrowFilter ? pool : pool.slice(0, 60));
+    if (mode === 'shuffle') {
+      finalSet = [...pool].sort(() => Math.random() - 0.5).slice(0, 20);
+    }
     setActiveList(finalSet.length > 0 ? finalSet : allQuestions.slice(0, 15));
     setCurrentIndex(0);
     setSelectedAnswers({});
@@ -196,7 +200,15 @@ export const PracticePage: React.FC = () => {
                 mode === 'quick' ? 'bg-amber-600 text-white' : 'text-slate-600 dark:text-slate-300'
               }`}
             >
-              {language === 'hi' ? 'त्वरित 15' : 'Quick 15'}
+              {pickText('Fast 15 ⚡', 'त्वरित 15', 'Quick 15')}
+            </button>
+            <button
+              onClick={() => setMode('shuffle')}
+              className={`px-2.5 py-1 rounded-lg transition-colors cursor-pointer ${
+                mode === 'shuffle' ? 'bg-indigo-600 text-white' : 'text-slate-600 dark:text-slate-300'
+              }`}
+            >
+              {pickText('Shuffle Mix 🔀', 'मिक्स सेट', 'Shuffle 20')}
             </button>
             <button
               onClick={() => setMode('all')}
@@ -204,7 +216,7 @@ export const PracticePage: React.FC = () => {
                 mode === 'all' ? 'bg-amber-600 text-white' : 'text-slate-600 dark:text-slate-300'
               }`}
             >
-              {language === 'hi' ? 'संपूर्ण सेट' : 'Full Set'}
+              {pickText('Poora Set 🎯', 'संपूर्ण सेट', 'Full Set')}
             </button>
             <button
               onClick={() => setMode('mistakes')}
@@ -330,10 +342,20 @@ export const PracticePage: React.FC = () => {
 
               {/* Instant Explanation Box (Section 20) */}
               {showExplanation[currentIndex] && (
-                <div className="p-4 sm:p-5 rounded-2xl bg-amber-50/70 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-900/60 text-xs sm:text-sm space-y-2 animate-in fade-in duration-200">
-                  <div className="flex items-center gap-1.5 font-bold text-amber-900 dark:text-amber-200">
+                <div
+                  className={`p-4 sm:p-5 rounded-2xl border text-xs sm:text-sm space-y-2 animate-pop-badge ${
+                    selectedAnswers[currentIndex] === currentQ.answer
+                      ? 'bg-emerald-50/70 dark:bg-emerald-950/30 border-emerald-300 dark:border-emerald-800'
+                      : 'bg-amber-50/70 dark:bg-amber-950/40 border-amber-200 dark:border-amber-900/60'
+                  }`}
+                >
+                  <div className="flex items-center gap-1.5 font-black">
                     <Sparkles className="w-4 h-4 text-amber-600" />
-                    <span>{language === 'hi' ? 'विस्तृत व्याख्या (Explanation):' : 'Detailed Explanation:'}</span>
+                    <span className={selectedAnswers[currentIndex] === currentQ.answer ? 'text-emerald-800 dark:text-emerald-300' : 'text-rose-700 dark:text-rose-300'}>
+                      {selectedAnswers[currentIndex] === currentQ.answer
+                        ? pickText('Gazab! +3 Marks & +10 XP Pakke 🎉 — Logic Dekho:', 'सही उत्तर (+3 अंक)! विस्तृत व्याख्या:', 'Spot On! (+3 Marks) — Explanation:')
+                        : pickText('Trap Alert! −1 se bachna hai ⚠️ — Sahi Answer Samjho:', 'गलत उत्तर (-1 दंड)! व्याख्या देखें:', 'Watch the Trap! Explanation:')}
+                    </span>
                   </div>
                   <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
                     {language === 'hi' ? currentQ.hindiExplanation : currentQ.explanation}

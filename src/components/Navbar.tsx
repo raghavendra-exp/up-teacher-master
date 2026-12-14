@@ -15,12 +15,14 @@ import { ExamId } from '../types';
 export const Navbar: React.FC = () => {
   const {
     language,
-    toggleLanguage,
+    setLanguage,
     theme,
     toggleTheme,
     activeExam,
     setActiveExam,
-    setIsSearchOpen
+    setIsSearchOpen,
+    xp,
+    progress
   } = useApp();
 
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -59,7 +61,7 @@ export const Navbar: React.FC = () => {
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-2 sm:gap-4 min-w-0">
           <div className="flex items-center gap-1.5 sm:gap-2 overflow-x-auto py-0.5 no-scrollbar min-w-0 flex-1">
             <span className="font-semibold text-amber-100 hidden md:inline shrink-0">
-              {language === 'hi' ? 'लक्षित परीक्षा चयन:' : 'Select Target Exam:'}
+              {language === 'hi' ? 'लक्षित परीक्षा चयन:' : language === 'hinglish' ? 'Apna Target Exam Chuno:' : 'Select Target Exam:'}
             </span>
             {(['UP_PRT', 'UP_TGT', 'UPTET'] as ExamId[]).map(exam => {
               const labels: Record<ExamId, { en: string; hi: string }> = {
@@ -117,6 +119,8 @@ export const Navbar: React.FC = () => {
               <p className="text-[11px] text-slate-500 dark:text-slate-400 font-medium hidden md:block truncate">
                 {language === 'hi'
                   ? 'यूपी प्राथमिक (PRT) + यूपी टीजीटी संपूर्ण अध्ययन मंच'
+                  : language === 'hinglish'
+                  ? 'UP PRT + TGT ki Smart, Hinglish & Interactive Taiyari 🚀'
                   : 'UP PRT + UP TGT Complete Preparation Platform'}
               </p>
             </div>
@@ -152,22 +156,45 @@ export const Navbar: React.FC = () => {
             >
               <Search className="w-4 h-4 text-amber-500" />
               <span className="hidden md:inline">
-                {language === 'hi' ? 'खोजें...' : 'Search...'}
+                {language === 'hi' ? 'खोजें...' : language === 'hinglish' ? 'Kya padhna hai?...' : 'Search...'}
               </span>
               <kbd className="hidden lg:inline px-1.5 py-0.5 text-[10px] font-mono bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-sm text-slate-400">
                 ⌘K
               </kbd>
             </button>
 
-            {/* Language Switcher */}
-            <button
-              onClick={toggleLanguage}
-              className="flex items-center gap-1 px-2 sm:px-2.5 py-1.5 text-xs font-bold text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800 hover:bg-amber-50 dark:hover:bg-amber-950/40 hover:text-amber-600 rounded-lg transition-colors"
-              title="Toggle Hindi / English"
+            {/* Live XP Pill */}
+            <Link
+              to="/progress"
+              className="hidden sm:flex items-center gap-1 px-2 py-1 text-[11px] font-extrabold text-amber-700 dark:text-amber-300 bg-amber-100/80 dark:bg-amber-950/70 rounded-lg border border-amber-200 dark:border-amber-800"
+              title="Study Streak & XP"
             >
-              <Globe className="w-4 h-4 text-amber-600 shrink-0" />
-              <span className="hidden sm:inline">{language === 'hi' ? 'English' : 'हिन्दी'}</span>
-            </button>
+              <span>🔥 {progress.streakDays}d</span>
+              <span>·</span>
+              <span>⚡ {xp} XP</span>
+            </Link>
+
+            {/* 3-Way Language Switcher (Hinglish | हिन्दी | English) */}
+            <div className="flex items-center bg-slate-100 dark:bg-slate-800 p-0.5 rounded-lg border border-slate-200 dark:border-slate-700 text-[11px] font-bold">
+              {([
+                { id: 'hinglish', label: 'Hinglish' },
+                { id: 'hi', label: 'हिन्दी' },
+                { id: 'en', label: 'EN' }
+              ] as const).map(opt => (
+                <button
+                  key={opt.id}
+                  onClick={() => setLanguage(opt.id)}
+                  className={`px-1.5 sm:px-2 py-1 rounded-md transition-colors cursor-pointer ${
+                    language === opt.id
+                      ? 'bg-amber-600 text-white shadow-xs'
+                      : 'text-slate-600 dark:text-slate-300 hover:text-amber-600'
+                  }`}
+                  title={`Switch language to ${opt.label}`}
+                >
+                  {opt.label}
+                </button>
+              ))}
+            </div>
 
             {/* Dark / Light Toggle */}
             <button

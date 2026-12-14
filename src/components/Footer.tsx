@@ -23,6 +23,8 @@ export const Footer: React.FC = () => {
             <p className="text-xs text-slate-400 leading-relaxed mb-4 max-w-sm">
               {language === 'hi'
                 ? 'उत्तर प्रदेश प्राथमिक सहायक अध्यापक (सुपर टीईटी) एवं यूपी टीजीटी परीक्षा तैयारी हेतु एक संपूर्ण, पारदर्शी, एवं नि:शुल्क डिजिटल शिक्षण मंच।'
+                : language === 'hinglish'
+                ? 'UP Primary Assistant Teacher (Super TET) aur UP TGT ki free, authentic & smart Hinglish taiyari ke liye ek complete digital platform.'
                 : 'A comprehensive, transparent, and complete digital self-study ecosystem for UP Primary Assistant Teacher (Super TET) and UP TGT recruitments.'}
             </p>
             <div className="flex items-center gap-2 text-xs text-emerald-400 bg-slate-800/80 px-3 py-2 rounded-lg border border-slate-700/60 w-fit">
@@ -30,6 +32,8 @@ export const Footer: React.FC = () => {
               <span>
                 {language === 'hi'
                   ? 'कॉपीराइट सुरक्षित एवं आधिकारिक स्रोतों (UPESSC, NCERT, SCERT) से सत्यापित'
+                  : language === 'hinglish'
+                  ? '100% Copyright-Safe · UPESSC, NCERT & SCERT Official Sources se Verified'
                   : 'Copyright Safe & Grounded in Official Sources'}
               </span>
             </div>

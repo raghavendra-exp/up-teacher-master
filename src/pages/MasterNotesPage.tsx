@@ -25,7 +25,7 @@ type HubMode = 'compendiums' | 'tgt-maths' | 'grammar';
 export const MasterNotesPage: React.FC = () => {
   const { compendiumId } = useParams<{ compendiumId?: string }>();
   const [searchParams, setSearchParams] = useSearchParams();
-  const { language } = useApp();
+  const { language, pickText } = useApp();
 
   const tabParam = searchParams.get('tab') as HubMode | null;
   const unitParam = searchParams.get('unit');
@@ -131,14 +131,18 @@ export const MasterNotesPage: React.FC = () => {
               </span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-black tracking-tight">
-              {language === 'hi'
-                ? 'विषय-वार मास्टर संग्रह, TGT गणित (12 यूनिट्स) व द्विभाषी व्याकरण'
-                : 'Master Study Compendiums, TGT Maths (12 Units) & Bilingual Grammar'}
+              {pickText(
+                'Sabhi Master Notes, 12 TGT Maths Units & Bilingual Grammar Ek Jagah 🚀',
+                'विषय-वार मास्टर संग्रह, TGT गणित (12 यूनिट्स) व द्विभाषी व्याकरण',
+                'Master Study Compendiums, TGT Maths (12 Units) & Bilingual Grammar'
+              )}
             </h1>
             <p className="text-xs sm:text-sm text-slate-300 max-w-3xl">
-              {language === 'hi'
-                ? 'सभी 9 GS/विषय मास्टर गाइड्स, UP TGT गणित के 12 पूर्ण यूनिट (360 MCQs सहित) तथा अंग्रेजी ↔ हिन्दी व्याकरण कार्यपुस्तिका एक स्थान पर।'
-                : 'All 9 complete GS & Subject Compendiums, all 12 UP TGT Mathematics revision units (with 360 solved MCQs), and the English ↔ Hindi Grammar Workbook.'}
+              {pickText(
+                '9 GS/Subject Hinglish Compendiums + 12 UP TGT Maths Complete Units (360 MCQs) + Gyani Ullu English↔Hindi Grammar Workbook — bina boring textbook ke, seedha exam point-to-point!',
+                'सभी 9 GS/विषय मास्टर गाइड्स, UP TGT गणित के 12 पूर्ण यूनिट (360 MCQs सहित) तथा अंग्रेजी ↔ हिन्दी व्याकरण कार्यपुस्तिका एक स्थान पर।',
+                'All 9 complete GS & Subject Compendiums, all 12 UP TGT Mathematics revision units (with 360 solved MCQs), and the English ↔ Hindi Grammar Workbook.'
+              )}
             </p>
           </div>
         </div>
@@ -537,7 +541,7 @@ export const MasterNotesPage: React.FC = () => {
               <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200 dark:border-slate-800 space-y-3">
                 <h3 className="font-black text-base text-slate-900 dark:text-white flex items-center gap-2">
                   <Layers className="w-4 h-4 text-amber-500" />
-                  <span>Last-Minute Formula Cheat Sheet (Unit {activeMathUnit.unitNumber})</span>
+                  <span>{pickText(`Last-Minute Formula Dhamaka ⚡ (Unit ${activeMathUnit.unitNumber})`, `अंतिम समय सूत्र सारणी (Unit ${activeMathUnit.unitNumber})`, `Last-Minute Formula Cheat Sheet (Unit ${activeMathUnit.unitNumber})`)}</span>
                 </h3>
                 <div className="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-800">
                   <table className="w-full text-left text-xs">
@@ -561,7 +565,7 @@ export const MasterNotesPage: React.FC = () => {
               <div className="bg-rose-50/50 dark:bg-rose-950/20 rounded-3xl p-6 border border-rose-200 dark:border-rose-900/40 space-y-3">
                 <h3 className="font-black text-base text-rose-900 dark:text-rose-200 flex items-center gap-2">
                   <AlertTriangle className="w-4 h-4 text-rose-600" />
-                  <span>Top-10 Negative Marking Traps (Unit {activeMathUnit.unitNumber})</span>
+                  <span>{pickText(`Top-10 Negative Marking Traps ⚠️ — Yahaan Galti Mat Karna! (Unit ${activeMathUnit.unitNumber})`, `शीर्ष 10 नकारात्मक अंकन ट्रैप (Unit ${activeMathUnit.unitNumber})`, `Top-10 Negative Marking Traps (Unit ${activeMathUnit.unitNumber})`)}</span>
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
                   {activeMathUnit.traps.map((t, idx) => (

@@ -1,6 +1,6 @@
 export type ExamId = 'UP_PRT' | 'UP_TGT' | 'UPTET';
 
-export type LanguageMode = 'en' | 'hi';
+export type LanguageMode = 'hinglish' | 'en' | 'hi';
 
 export type QuestionDifficulty = 'easy' | 'medium' | 'hard';
 

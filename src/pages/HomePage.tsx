@@ -24,10 +24,12 @@ import { CURRENT_AFFAIRS_DATA } from '../data/current-affairs';
 import { ZERO_TO_MASTER_PATH } from '../data/learning-paths';
 import rawQuestions from '../data/questions.json';
 import rawPyqs from '../data/pyqs.json';
+import { StudyPulseBanner } from '../components/StudyPulseBanner';
 
 export const HomePage: React.FC = () => {
   const {
     language,
+    pickText,
     activeExam,
     setActiveExam,
     setIsSearchOpen,
@@ -53,9 +55,11 @@ export const HomePage: React.FC = () => {
           <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/20 backdrop-blur-md text-amber-100 text-xs font-semibold border border-white/15">
             <Sparkles className="w-3.5 h-3.5 text-amber-300" />
             <span>
-              {language === 'hi'
-                ? 'नवीनतम UPESSC 2026 परीक्षा पैटर्न अनुरूप'
-                : 'Aligned with Official UPESSC 2026 Examination Norms'}
+              {pickText(
+                'UPESSC 2026 Latest Pattern · Dec 2026 Live Updates 🚀',
+                'नवीनतम UPESSC 2026 परीक्षा पैटर्न अनुरूप',
+                'Aligned with Official UPESSC 2026 Examination Norms'
+              )}
             </span>
           </div>
 
@@ -64,9 +68,11 @@ export const HomePage: React.FC = () => {
           </h1>
 
           <p className="text-base sm:text-lg text-amber-100/90 font-medium leading-relaxed max-w-2xl">
-            {language === 'hi'
-              ? `उत्तर प्रदेश प्राथमिक सहायक अध्यापक (सुपर टीईटी) एवं यूपी टीजीटी की संपूर्ण एवं समर्पित तैयारी का आधुनिक डिजिटल मंच। ${totalQuestionsCount}+ प्रश्न, 9 मास्टर संग्रह, 12 TGT गणित यूनिट, एनसीईआरटी लिंक्स और शून्य-से-शिखर अध्ययन मार्ग।`
-              : `The complete self-study preparation platform for UP Primary Assistant Teacher (Super TET) and UP TGT exams. Featuring ${totalQuestionsCount}+ practice items, 9 Master Compendiums, 12 TGT Maths Units, direct NCERT links, and an 8-level mastery pathway.`}
+            {pickText(
+              `UP Primary Assistant Teacher (Super TET) + UP TGT ki mast, smart aur complete Hinglish taiyari! Yahaan milenge ${totalQuestionsCount}+ MCQs, 9 Master Compendiums, 12 TGT Maths Units, Bilingual Grammar aur 8-Level Mastery Path.`,
+              `उत्तर प्रदेश प्राथमिक सहायक अध्यापक (सुपर टीईटी) एवं यूपी टीजीटी की संपूर्ण एवं समर्पित तैयारी का आधुनिक डिजिटल मंच। ${totalQuestionsCount}+ प्रश्न, 9 मास्टर संग्रह, 12 TGT गणित यूनिट, एनसीईआरटी लिंक्स और शून्य-से-शिखर अध्ययन मार्ग।`,
+              `The complete self-study preparation platform for UP Primary Assistant Teacher (Super TET) and UP TGT exams. Featuring ${totalQuestionsCount}+ practice items, 9 Master Compendiums, 12 TGT Maths Units, direct NCERT links, and an 8-level mastery pathway.`
+            )}
           </p>
 
           {/* Interactive Search Box */}
@@ -76,9 +82,11 @@ export const HomePage: React.FC = () => {
           >
             <Search className="w-5 h-5 text-amber-600 shrink-0 group-hover:scale-110 transition-transform" />
             <span className="text-sm text-slate-400 flex-1 truncate">
-              {language === 'hi'
-                ? 'आप क्या पढ़ना चाहते हैं? (उदा. बाल मनोविज्ञान, संधि, एनसीईआरटी, प्रतिशत...)'
-                : 'What do you want to study? (e.g., CDP, Sandhi, NCERT books, Math...)'}
+              {pickText(
+                'Aaj kya phodna hai? (jaise Piaget, Ganga Expressway, TGT Maths, Sandhi...)',
+                'आप क्या पढ़ना चाहते हैं? (उदा. बाल मनोविज्ञान, संधि, एनसीईआरटी, प्रतिशत...)',
+                'What do you want to study? (e.g., CDP, Sandhi, NCERT books, Math...)'
+              )}
             </span>
             <kbd className="hidden sm:inline-block px-2 py-1 text-xs font-mono bg-slate-100 border border-slate-200 rounded-md text-slate-500">
               Ctrl + K
@@ -89,23 +97,26 @@ export const HomePage: React.FC = () => {
           <div className="flex flex-wrap items-center gap-3 pt-2 text-xs font-medium text-amber-100">
             <span className="flex items-center gap-1.5 bg-white/15 px-3 py-1 rounded-full backdrop-blur-xs">
               <CheckCircle2 className="w-3.5 h-3.5 text-emerald-300" />
-              {totalQuestionsCount}+ {language === 'hi' ? 'अभ्यास प्रश्न' : 'Practice Questions'}
+              {totalQuestionsCount}+ {pickText('Exam MCQs', 'अभ्यास प्रश्न', 'Practice Questions')}
             </span>
             <span className="flex items-center gap-1.5 bg-white/15 px-3 py-1 rounded-full backdrop-blur-xs">
               <BookOpen className="w-3.5 h-3.5 text-amber-200" />
-              {language === 'hi' ? '26+ संपूर्ण विषय' : '26+ Subjects Covered'}
+              {pickText('26+ Subjects + 9 Master Guides', '26+ संपूर्ण विषय', '26+ Subjects Covered')}
             </span>
             <span className="flex items-center gap-1.5 bg-white/15 px-3 py-1 rounded-full backdrop-blur-xs">
               <ShieldCheck className="w-3.5 h-3.5 text-blue-200" />
-              {language === 'hi' ? 'एनसीईआरटी सीधी पहुँच' : 'Direct NCERT Links'}
+              {pickText('Seedha NCERT & UPESSC Link', 'एनसीईआरटी सीधी पहुँच', 'Direct NCERT Links')}
             </span>
             <span className="flex items-center gap-1.5 bg-white/15 px-3 py-1 rounded-full backdrop-blur-xs">
               <Zap className="w-3.5 h-3.5 text-yellow-300" />
-              {language === 'hi' ? '100% नि:शुल्क एवं ऑफलाइन सक्षम (PWA)' : '100% Free & PWA Ready'}
+              {pickText('100% Free & Offline PWA ⚡', '100% नि:शुल्क एवं ऑफलाइन सक्षम (PWA)', '100% Free & PWA Ready')}
             </span>
           </div>
         </div>
       </section>
+
+      {/* Interactive Gamification, Countdown, Gyani Ullu Tip & Instant 1-Min Brain Teaser */}
+      <StudyPulseBanner />
 
       {/* Target Exam Switcher Cards */}
       <section className="space-y-4">
@@ -591,25 +602,27 @@ export const HomePage: React.FC = () => {
         <div className="space-y-1">
           <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-300 text-[10px] font-bold uppercase">
             <Sparkles className="w-3 h-3" />
-            <span>{language === 'hi' ? 'नवीनतम 2026 मास्टर संकलन' : 'New 2026 Master Knowledge Hub'}</span>
+            <span>{pickText('2026 Mega Study Khazana 🔥', 'नवीनतम 2026 मास्टर संकलन', 'New 2026 Master Knowledge Hub')}</span>
           </div>
           <h3 className="text-base sm:text-lg font-black">
-            {language === 'hi'
-              ? '9 GS व विषय मास्टर संग्रह + UP TGT गणित (12 यूनिट्स) + द्विभाषी व्याकरण कार्यपुस्तिका'
-              : '9 GS & Subject Compendiums + UP TGT Maths (12 Units) + Bilingual Grammar Workbook'}
+            {pickText(
+              '9 GS & Subject Master Compendiums + UP TGT Maths (12 Units) + Bilingual Grammar Workbook',
+              '9 GS व विषय मास्टर संग्रह + UP TGT गणित (12 यूनिट्स) + द्विभाषी व्याकरण कार्यपुस्तिका',
+              '9 GS & Subject Compendiums + UP TGT Maths (12 Units) + Bilingual Grammar Workbook'
+            )}
           </h3>
         </div>
         <div className="flex flex-wrap gap-2">
           <Link to="/notes" className="px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-bold flex items-center gap-1.5">
-            <span>9 GS Compendiums</span>
+            <span>{pickText('9 GS Notes Kholo 📖', '9 GS संग्रह', '9 GS Compendiums')}</span>
             <ChevronRight className="w-3.5 h-3.5" />
           </Link>
           <Link to="/notes?tab=tgt-maths" className="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold flex items-center gap-1.5">
-            <span>12 TGT Maths Units (360 MCQs)</span>
+            <span>{pickText('12 TGT Maths Units (360 MCQs)', '12 TGT गणित यूनिट', '12 TGT Maths Units (360 MCQs)')}</span>
             <ChevronRight className="w-3.5 h-3.5" />
           </Link>
           <Link to="/notes?tab=grammar" className="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold flex items-center gap-1.5">
-            <span>Grammar Workbook</span>
+            <span>{pickText('Gyani Ullu Grammar 🦉', 'व्याकरण कार्यपुस्तिका', 'Grammar Workbook')}</span>
             <ChevronRight className="w-3.5 h-3.5" />
           </Link>
         </div>
@@ -627,16 +640,18 @@ export const HomePage: React.FC = () => {
               <CheckCircle2 className="w-5 h-5" />
             </div>
             <h4 className="font-bold text-sm text-slate-900 dark:text-white">
-              {language === 'hi' ? 'आज का अभ्यास (Practice)' : "Today's Practice Session"}
+              {pickText('Aaj Ka Practice Dose ⚡', 'आज का अभ्यास (Practice)', "Today's Practice Session")}
             </h4>
             <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
-              {language === 'hi'
-                ? `${totalQuestionsCount}+ विषयवार प्रश्नों से त्वरित 15 या संपूर्ण अभ्यास सेट लगाएं।`
-                : `Launch a quick 15 or full topical drill across ${totalQuestionsCount}+ questions with instant explanations.`}
+              {pickText(
+                `${totalQuestionsCount}+ sawalon mein se 15 ya Poora Set lagao — har question pe turant Hinglish explanation!`,
+                `${totalQuestionsCount}+ विषयवार प्रश्नों से त्वरित 15 या संपूर्ण अभ्यास सेट लगाएं।`,
+                `Launch a quick 15 or full topical drill across ${totalQuestionsCount}+ questions with instant explanations.`
+              )}
             </p>
           </div>
           <div className="mt-4 text-xs font-semibold text-amber-600 flex items-center gap-1 group-hover:gap-2 transition-all">
-            <span>{language === 'hi' ? 'प्रारंभ करें' : 'Start Practice'}</span>
+            <span>{pickText('Abhi Shuru Karein', 'प्रारंभ करें', 'Start Practice')}</span>
             <ChevronRight className="w-3.5 h-3.5" />
           </div>
         </Link>
@@ -651,16 +666,18 @@ export const HomePage: React.FC = () => {
               <Award className="w-5 h-5" />
             </div>
             <h4 className="font-bold text-sm text-slate-900 dark:text-white">
-              {language === 'hi' ? 'पूर्ण 120-Q मॉक टेस्ट' : 'Full 120-Q Mock Test'}
+              {pickText('120-Q Asli Exam Arena 🏆', 'पूर्ण 120-Q मॉक टेस्ट', 'Full 120-Q Mock Test')}
             </h4>
             <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
-              {language === 'hi'
-                ? '120 मिनट, 360 अंक, 1/3 नेगेटिव मार्किंग, टाइमर एवं विस्तृत विश्लेषण।'
-                : '120 minutes, 360 marks, 1/3 negative marking, timer & performance report.'}
+              {pickText(
+                '120 minutes, 360 marks, +3/−1 negative marking, live timer & accuracy report!',
+                '120 मिनट, 360 अंक, 1/3 नेगेटिव मार्किंग, टाइमर एवं विस्तृत विश्लेषण।',
+                '120 minutes, 360 marks, 1/3 negative marking, timer & performance report.'
+              )}
             </p>
           </div>
           <div className="mt-4 text-xs font-semibold text-orange-600 flex items-center gap-1 group-hover:gap-2 transition-all">
-            <span>{language === 'hi' ? 'टेस्ट शुरू करें' : 'Take Mock Test'}</span>
+            <span>{pickText('Test Arena Kholo', 'टेस्ट शुरू करें', 'Take Mock Test')}</span>
             <ChevronRight className="w-3.5 h-3.5" />
           </div>
         </Link>

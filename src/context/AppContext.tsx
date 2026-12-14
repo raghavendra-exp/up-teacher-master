@@ -1,10 +1,21 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import { ExamId, LanguageMode, UserProgressData } from '../types';
 
+interface AspirantRankInfo {
+  xp: number;
+  title: string;
+  emoji: string;
+  nextRankXp: number;
+  progressPercent: number;
+}
+
 interface AppContextType {
   language: LanguageMode;
   setLanguage: (lang: LanguageMode) => void;
   toggleLanguage: () => void;
+  pickText: (hinglish: string, hi: string, en: string) => string;
+  xp: number;
+  rankInfo: AspirantRankInfo;
   theme: 'light' | 'dark';
   toggleTheme: () => void;
   activeExam: ExamId;
@@ -48,7 +59,8 @@ const AppContext = createContext<AppContextType | undefined>(undefined);
 
 export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [language, setLanguage] = useState<LanguageMode>(() => {
-    return (localStorage.getItem('up_teacher_lang') as LanguageMode) || 'hi';
+    const saved = localStorage.getItem('up_teacher_lang_v2') as LanguageMode | null;
+    return saved && ['hinglish', 'hi', 'en'].includes(saved) ? saved : 'hinglish';
   });
 
   const [theme, setTheme] = useState<'light' | 'dark'>(() => {
@@ -114,7 +126,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
   // Persist language
   useEffect(() => {
-    localStorage.setItem('up_teacher_lang', language);
+    localStorage.setItem('up_teacher_lang_v2', language);
+    localStorage.setItem('up_teacher_lang', language === 'hi' ? 'hi' : 'en');
   }, [language]);
 
   // Persist activeExam
@@ -142,8 +155,65 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   }, []);
 
   const toggleLanguage = () => {
-    setLanguage(prev => (prev === 'hi' ? 'en' : 'hi'));
+    setLanguage(prev => (prev === 'hinglish' ? 'hi' : prev === 'hi' ? 'en' : 'hinglish'));
   };
+
+  const pickText = (hinglish: string, hi: string, en: string) => {
+    if (language === 'hi') return hi;
+    if (language === 'en') return en;
+    return hinglish;
+  };
+
+  const solvedEntries = Object.values(progress.solvedQuestions || {});
+  const correctSolved = solvedEntries.filter(s => s.isCorrect).length;
+  const xp =
+    correctSolved * 10 +
+    (solvedEntries.length - correctSolved) * 2 +
+    progress.completedTopics.length * 15 +
+    progress.mockTestResults.length * 50 +
+    progress.streakDays * 10;
+
+  const computeRankInfo = (points: number): AspirantRankInfo => {
+    if (points >= 1500) {
+      return { xp: points, title: 'UPESSC Topper Ready', emoji: '🏆', nextRankXp: 2500, progressPercent: 100 };
+    }
+    if (points >= 700) {
+      return {
+        xp: points,
+        title: 'Merit Challenger',
+        emoji: '🔥',
+        nextRankXp: 1500,
+        progressPercent: Math.min(100, Math.round(((points - 700) / 800) * 100))
+      };
+    }
+    if (points >= 300) {
+      return {
+        xp: points,
+        title: 'Exam Fighter',
+        emoji: '⚡',
+        nextRankXp: 700,
+        progressPercent: Math.min(100, Math.round(((points - 300) / 400) * 100))
+      };
+    }
+    if (points >= 100) {
+      return {
+        xp: points,
+        title: 'Dedicated Scholar',
+        emoji: '📖',
+        nextRankXp: 300,
+        progressPercent: Math.min(100, Math.round(((points - 100) / 200) * 100))
+      };
+    }
+    return {
+      xp: points,
+      title: 'Shuruati Shikshak',
+      emoji: '🌱',
+      nextRankXp: 100,
+      progressPercent: Math.min(100, Math.round((points / 100) * 100))
+    };
+  };
+
+  const rankInfo = computeRankInfo(xp);
 
   const toggleTheme = () => {
     setTheme(prev => (prev === 'light' ? 'dark' : 'light'));
@@ -234,6 +304,9 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         language,
         setLanguage,
         toggleLanguage,
+        pickText,
+        xp,
+        rankInfo,
         theme,
         toggleTheme,
         activeExam,
