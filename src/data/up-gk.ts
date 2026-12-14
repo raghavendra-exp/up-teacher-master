@@ -336,5 +336,46 @@ export const UP_GK_DATA: UPGKTopicItem[] = [
         hindiBack: 'प्रोजेक्ट अलंकार यूपी सरकार की राजकीय माध्यमिक विद्यालय अवसंरचना सुधार योजना है, जबकि PM SHRI केंद्र सरकार की आदर्श NEP विद्यालय योजना है।'
       }
     ]
+  },
+  {
+    id: 'up-gk-web-2026-infra-budget-conservation',
+    title: 'UP 2026 Web Updates: Ganga Expressway (594 km), Education Budget, 75-GI Drive, 17 Nagar Nigams & Suhelwa',
+    hindiTitle: 'यूपी 2026 नवीनतम वेब अपडेट: गंगा एक्सप्रेसवे (594 किमी), शिक्षा बजट, 75 GI आवेदन, 17 नगर निगम व सुहेलवा',
+    category: 'Major UP Schemes',
+    content: 'Latest 2026 official Uttar Pradesh GK milestones verified via PIB & UP Budget Highlights: departmental education spending in UP Budget 2026–27, 29 April 2026 inauguration of the 594-km Ganga Expressway, Dec 2026 75-GI single-day filing, complete 17 Nagar Nigams roster, largest Ramsar site Upper Ganga (~26,590 ha), and Suhelwa Terai corridor.',
+    hindiContent: '2026 के नवीनतम आधिकारिक यूपी सामान्य ज्ञान अपडेट: यूपी बजट 2026–27 में शिक्षा क्षेत्र के विस्तृत आंकड़े, 29 अप्रैल 2026 को 594 किमी गंगा एक्सप्रेसवे उद्घाटन, एक दिन में 75 GI आवेदन, सभी 17 नगर निगम, सबसे बड़ी रामसर साइट ऊपरी गंगा एवं सुहेलवा अभयारण्य।',
+    keyPoints: [
+      'UP Budget 2026–27 Education Breakup (FM Suresh Kumar Khanna): Basic Education ₹77,622 cr · Secondary ₹22,167 cr · Higher ₹6,591 cr (₹14.50 cr Mental Health Policy) · Tech Ed +72% & UP Rozgar Mission · Debt-to-GSDP 23.1% · Gorakhpur–Saharanpur NE Corridor ₹34,000 cr.',
+      'Ganga Expressway (Inaugurated 29 Apr 2026, Hardoi): 594 km spanning 12 districts (Meerut, Hapur, Bulandshahr, Amroha, Sambhal, Badaun, Shahjahanpur, Hardoi, Unnao, Rae Bareli, Pratapgarh, Prayagraj) with a 3.5 km IAF airstrip in Shahjahanpur.',
+      '75 GI Applications in 1 Day (Dec 2026): Submitted at Chennai Registry (32 culinary items incl. Kashi malaiyo/magdal, Lucknow sheermal, Meerut rewri + 43 handicrafts).',
+      '17 Nagar Nigams (Municipal Corporations): Agra, Aligarh, Ayodhya, Bareilly, Firozabad, Ghaziabad, Gorakhpur, Jhansi, Kanpur, Lucknow, Mathura-Vrindavan, Meerut, Moradabad, Prayagraj, Saharanpur, Shahjahanpur (17th/youngest), Varanasi.',
+      'Ramsar & Wildlife 2026: Upper Ganga (Brijghat–Narora, ~26,590 ha) is UP’s largest Ramsar wetland (total 14). Suhelwa WLS (Balrampur–Shravasti–Gonda, est. 1988, ~452 sq km) anchors Terai tiger conservation alongside Dudhwa, Pilibhit, Amangarh & Ranipur.'
+    ],
+    hindiKeyPoints: [
+      'यूपी बजट 2026–27 शिक्षा (वित्त मंत्री सुरेश खन्ना): बेसिक शिक्षा ₹77,622 करोड़, माध्यमिक ₹22,167 करोड़, उच्च शिक्षा ₹6,591 करोड़ (₹14.50 करोड़ मानसिक स्वास्थ्य नीति), गोरखपुर–सहारनपुर कॉरिडोर ₹34,000 करोड़, ऋण-GSDP 23.1%।',
+      'गंगा एक्सप्रेसवे: 29 अप्रैल 2026 को हरदोई से उद्घाटन; 594 किमी लंबाई, 12 जिले (मेरठ से प्रयागराज) और शाहजहांपुर में 3.5 किमी IAF हवाई पट्टी।',
+      'दिसंबर 2026 में यूपी ने एक दिन में 75 GI आवेदन दाखिल किए (32 व्यंजन जैसे बनारस मलइयो, लखनऊ शीरमाल, मेरठ रेवड़ी + 43 हस्तशिल्प)।',
+      '17 नगर निगम: शाहजहांपुर यूपी का 17वां एवं सबसे नया नगर निगम है।',
+      'संरक्षण 2026: ऊपरी गंगा नदी (बृजघाट–नरौरा ~26,590 हे.) यूपी का सबसे बड़ा रामसर स्थल (कुल 14); सुहेलवा अभयारण्य (बलरामपुर–श्रावस्ती–गोंडा, 1988, ~452 वर्ग किमी) प्रमुख तराई बाघ गलियारा।'
+    ],
+    oneLiners: [
+      { en: 'Upper Ganga River (Brijghat–Narora stretch, ~26,590 ha) is Uttar Pradesh’s largest Ramsar wetland among 14 notified sites.', hi: 'ऊपरी गंगा नदी (बृजघाट–नरौरा, ~26,590 हेक्टेयर) उत्तर प्रदेश के 14 रामसर स्थलों में सबसे बड़ा है।' },
+      { en: 'Shahjahanpur is Uttar Pradesh’s 17th and youngest Municipal Corporation (Nagar Nigam).', hi: 'शाहजहांपुर उत्तर प्रदेश का 17वां और सबसे नवीनतम नगर निगम है।' },
+      { en: 'UPESSC Chairperson as of Dec 2026 is Prashant Kumar (Retd IPS); UP Chief Secretary is S.P. Goyal; UP DGP is Rajeev Krishna.', hi: 'दिसंबर 2026 तक UPESSC अध्यक्ष प्रशांत कुमार, यूपी मुख्य सचिव एस.पी. गोयल और DGP राजीव कृष्ण हैं।' }
+    ],
+    flashcards: [
+      {
+        front: 'Across which 3 UP Terai districts is Suhelwa Wildlife Sanctuary (est. 1988, ~452 sq km) spread?',
+        back: 'Balrampur, Shravasti, and Gonda districts along the Indo-Nepal border.',
+        hindiFront: 'सुहेलवा वन्यजीव अभयारण्य (स्थापना 1988, ~452 वर्ग किमी) यूपी के किन 3 तराई जिलों में फैला है?',
+        hindiBack: 'बलरामपुर, श्रावस्ती और गोंडा जिले (भारत-नेपाल सीमा के निकट)।'
+      },
+      {
+        front: 'How much did UP Budget 2026–27 allocate specifically to Basic (Elementary) Education?',
+        back: '₹77,622 crore (within education’s ~12.8% largest share, plus ₹22,167 cr Secondary & ₹6,591 cr Higher Education).',
+        hindiFront: 'यूपी बजट 2026–27 में बेसिक (प्राथमिक) शिक्षा को कितनी राशि आवंटित की गई?',
+        hindiBack: '₹77,622 करोड़ (माध्यमिक को ₹22,167 करोड़ और उच्च शिक्षा को ₹6,591 करोड़)।'
+      }
+    ]
   }
 ];

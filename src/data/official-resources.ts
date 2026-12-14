@@ -98,5 +98,34 @@ export const OFFICIAL_RESOURCES_DATA: OfficialResourceItem[] = [
     directLinks: [
       { label: 'DIKSHA UP Portal', url: 'https://diksha.gov.in/up' }
     ]
+  },
+  {
+    id: 'res-ndli-swayam',
+    title: 'NDLI, SWAYAM & National Education Repositories',
+    hindiTitle: 'राष्ट्रीय डिजिटल पुस्तकालय (NDLI), स्वयं एवं उच्च शिक्षा पोर्टल',
+    category: 'Digital Initiatives',
+    organization: 'Ministry of Education / IIT Kharagpur / UGC / NCERT',
+    url: 'https://ndl.gov.in',
+    description: 'Official central digital platforms for curated academic textbooks, MOOC teacher courses (SWAYAM), and national e-resources including Shodhganga & PARAKH.',
+    hindiDescription: 'शैक्षणिक ई-पुस्तकों (NDLI), ऑनलाइन शिक्षक पाठ्यक्रमों (SWAYAM) तथा शोधगंगा व परख जैसे राष्ट्रीय शिक्षा मंचों की आधिकारिक पहुँच।',
+    directLinks: [
+      { label: 'National Digital Library of India (NDLI)', url: 'https://ndl.gov.in' },
+      { label: 'SWAYAM MOOC Courses', url: 'https://swayam.gov.in' }
+    ]
+  },
+  {
+    id: 'res-pib-budget-padma',
+    title: 'PIB, Union Budget & Padma Awards Official Gazettes',
+    hindiTitle: 'पीआईबी (PIB), केंद्रीय बजट एवं पद्म पुरस्कार आधिकारिक राजपत्र',
+    category: 'Commission & Dept',
+    organization: 'Press Information Bureau / Ministry of Finance / MHA',
+    url: 'https://pib.gov.in',
+    description: 'Primary government releases for current affairs verification: Union Budget 2026–27 documents, Padma Awards 2026 Gazette, RBI MPC statements, and Ramsar updates.',
+    hindiDescription: 'समसामयिकी व सरकारी योजनाओं के सत्यापन हेतु भारत सरकार के प्रामाणिक पोर्टल: बजट 2026–27, पद्म पुरस्कार 2026, पीआईबी विज्ञप्तियाँ।',
+    directLinks: [
+      { label: 'Union Budget Official Portal', url: 'https://www.indiabudget.gov.in' },
+      { label: 'Padma Awards Official Registry', url: 'https://www.padmaawards.gov.in' },
+      { label: 'Press Information Bureau (PIB)', url: 'https://pib.gov.in' }
+    ]
   }
 ];

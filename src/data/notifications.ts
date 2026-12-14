@@ -11,15 +11,15 @@ export const NOTIFICATIONS_DATA: NotificationCardItem[] = [
     applicationStart: 'Concluded (OTR Mandatory)',
     applicationLastDate: 'Concluded',
     examDate: '23 & 24 December 2026',
-    admitCardDate: 'Expected mid-December 2026 on upessc.up.gov.in',
+    admitCardDate: 'City Intimation Slip Released; Final Admit Cards via upessc.up.gov.in / apply.upessc.org',
     answerKeyDate: 'Expected within 7 days post-examination',
     resultDate: 'To be declared on UPESSC official portal',
     status: 'UPCOMING',
     officialNoticeUrl: 'https://upessc.up.gov.in',
     officialPortalUrl: 'https://upessc.up.gov.in',
     isOfficialVerified: true,
-    notes: 'UPESSC has scheduled the UP TGT written examination (Advt. No. 07/2026) for 17,735 vacancies on 23 and 24 December 2026. Pattern: 90 Subject + 30 Compulsory GS questions (360 marks, 120 minutes, +3/-1 marking, no interview).',
-    hindiNotes: 'UPESSC द्वारा विज्ञापन संख्या 07/2026 (17,735 टीजीटी पद) की लिखित परीक्षा 23 एवं 24 दिसंबर 2026 को निर्धारित की गई है। पैटर्न: 90 विषय + 30 सामान्य अध्ययन प्रश्न (360 अंक, 120 मिनट, +3/-1 अंकन, साक्षात्कार नहीं)।'
+    notes: 'UPESSC (chaired by Prashant Kumar, Retd IPS) has released exam city intimation slips ahead of the UP TGT (Advt. No. 07/2026 — 17,735 posts) exam on 23 & 24 Dec 2026. Pattern: 90 Subject + 30 Compulsory GS questions (360 marks, 120 minutes, +3/-1 marking, no interview).',
+    hindiNotes: 'UPESSC (अध्यक्ष: प्रशांत कुमार) ने विज्ञापन संख्या 07/2026 (17,735 टीजीटी पद) हेतु 23 व 24 दिसंबर 2026 की परीक्षा के लिए सिटी इंटिमेशन स्लिप जारी कर दी है। पैटर्न: 90 विषय + 30 सामान्य अध्ययन प्रश्न (360 अंक, 120 मिनट, +3/-1 अंकन)।'
   },
   {
     id: 'notif-uptet-eligibility-exam',
@@ -71,15 +71,15 @@ export const NOTIFICATIONS_DATA: NotificationCardItem[] = [
     applicationStart: 'Concluded',
     applicationLastDate: 'Concluded',
     examDate: '15 & 16 December 2026',
-    admitCardDate: 'City Slip out 03 Dec 2026; Admit Card around 12 Dec 2026',
+    admitCardDate: 'Admit Cards Released on upessc.up.gov.in / apply.upessc.org',
     answerKeyDate: 'Post examination on UPESSC portal',
     resultDate: 'To be notified',
     status: 'UPCOMING',
     officialNoticeUrl: 'https://upessc.up.gov.in',
     officialPortalUrl: 'https://upessc.up.gov.in',
     isOfficialVerified: true,
-    notes: 'Exam city intimation slip for UPESSC PGT (Advt. No. 06/2026) covering 2,607 Lecturer posts was released on 03 December 2026. Written examination is scheduled on 15 and 16 December 2026.',
-    hindiNotes: 'यूपी पीजीटी (विज्ञापन संख्या 06/2026, 2,607 प्रवक्ता पद) की एग्जाम सिटी स्लिप 03 दिसंबर 2026 को जारी हो चुकी है। लिखित परीक्षा 15 एवं 16 दिसंबर 2026 को आयोजित होगी।'
+    notes: 'Hall tickets / admit cards for UPESSC PGT (Advt. No. 06/2026 — 2,607 Lecturer posts) are active for the 15 & 16 December 2026 examination.',
+    hindiNotes: 'यूपी पीजीटी (विज्ञापन संख्या 06/2026, 2,607 प्रवक्ता पद) की 15 एवं 16 दिसंबर 2026 को होने वाली परीक्षा के प्रवेश पत्र (Admit Card) जारी हो चुके हैं।'
   },
   {
     id: 'notif-uppsc-gic-lecturer',

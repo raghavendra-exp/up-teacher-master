@@ -370,5 +370,42 @@ export const CURRENT_AFFAIRS_DATA: CurrentAffairItem[] = [
     ],
     source: 'ISRO / PIB / UNDP HDR 2026 / WIPO / UNFCCC',
     originalPublicationDate: '2026-12-10'
+  },
+  {
+    id: 'ca-web-verified-dec2026-up-updates',
+    title: 'Web-Verified UP & Education Updates (Dec 2026): UPESSC Leadership, UP Education Budget ₹1.06L Cr, Ganga Expressway & 75-GI Record',
+    hindiTitle: 'दिसंबर 2026 वेब-सत्यापित यूपी व शिक्षा अपडेट: UPESSC अध्यक्ष, शिक्षा बजट, गंगा एक्सप्रेसवे एवं 75 GI रिकॉर्ड',
+    date: '2026-12-14',
+    category: 'Uttar Pradesh',
+    summary: 'Verified Dec 2026 official updates: UPESSC Chairperson Prashant Kumar released PGT (06/2026) admit cards & TGT (07/2026) city slips; UP Budget 2026–27 allocated ₹77,622 cr to Basic Education, ₹22,167 cr to Secondary, ₹6,591 cr to Higher Education & ₹34,000 cr for Gorakhpur–Saharanpur NE Corridor; PM Modi inaugurated the 594-km Ganga Expressway on 29 Apr 2026; UP filed 75 GI applications in one day.',
+    hindiSummary: 'दिसंबर 2026 के सत्यापित आधिकारिक अपडेट: UPESSC अध्यक्ष प्रशांत कुमार के नेतृत्व में PGT प्रवेश पत्र व TGT सिटी स्लिप जारी; यूपी बजट 2026–27 में बेसिक शिक्षा को ₹77,622 करोड़, माध्यमिक को ₹22,167 करोड़, उच्च शिक्षा को ₹6,591 करोड़ और गोरखपुर–सहारनपुर कॉरिडोर को ₹34,000 करोड़; 29 अप्रैल 2026 को 594 किमी गंगा एक्सप्रेसवे का उद्घाटन तथा एक दिन में 75 GI आवेदन।',
+    examSignificance: 'Covers latest UPESSC administration, UP Budget 2026–27 department allocations, and 2026 UP GK current affairs missed in static guides.',
+    hindiExamSignificance: 'नवीनतम यूपी प्रशासनिक प्रमुखों, बजट 2026–27 के शिक्षा आवंटन एवं 2026 यूपी समसामयिकी से सीधे संभावित प्रश्न।',
+    examFacts: [
+      'UP Administrative Heads (Dec 2026): UPESSC Chair Prashant Kumar, UP Governor Anandiben Patel, Chief Secretary S.P. Goyal, DGP Rajeev Krishna.',
+      'UP Budget 2026–27 Education (largest share ~12.8%): Basic ₹77,622 cr, Secondary ₹22,167 cr, Higher ₹6,591 cr (₹14.50 cr Mental Health Policy), Tech Ed +72%.',
+      'Ganga Expressway (594 km, 12 districts Meerut–Prayagraj, 3.5 km Shahjahanpur IAF airstrip) inaugurated by PM Modi on 29 April 2026 in Hardoi.',
+      'UP filed 75 new GI applications in a single day in Chennai (Dec 2026: 32 culinary + 43 handicrafts); Gorakhpur–Saharanpur NE Corridor got ₹34,000 cr.',
+      'NIRF 2026 rankings delayed due to legal challenges over negative marking for retracted research papers; Nobel 2026 laureates confirmed (Francis Halzen, Navi Pillay, Optogenetics, Anne Carson).'
+    ],
+    hindiExamFacts: [
+      'यूपी प्रशासनिक प्रमुख (दिसंबर 2026): UPESSC अध्यक्ष प्रशांत कुमार, राज्यपाल आनंदीबेन पटेल, मुख्य सचिव एस.पी. गोयल, DGP राजीव कृष्ण।',
+      'यूपी बजट 2026–27 शिक्षा आवंटन: बेसिक शिक्षा ₹77,622 करोड़, माध्यमिक ₹22,167 करोड़, उच्च शिक्षा ₹6,591 करोड़ (₹14.50 करोड़ मानसिक स्वास्थ्य नीति)।',
+      '594 किमी लंबे गंगा एक्सप्रेसवे (मेरठ–प्रयागराज, 12 जिले, शाहजहांपुर में 3.5 किमी हवाई पट्टी) का उद्घाटन पीएम मोदी ने 29 अप्रैल 2026 को हरदोई में किया।',
+      'यूपी ने दिसंबर 2026 में एक ही दिन में 75 नए GI टैग आवेदन चेन्नई में जमा किए; गोरखपुर–सहारनपुर पूर्वोत्तर कॉरिडोर को ₹34,000 करोड़ मिले।',
+      'वापस लिए गए शोध पत्रों पर नेगेटिव मार्किंग विवाद के कारण NIRF 2026 रैंकिंग में देरी हुई।'
+    ],
+    mcqs: [
+      {
+        question: 'On 29 April 2026, PM Narendra Modi inaugurated the 594-km Ganga Expressway connecting Meerut to Prayagraj from which UP district?',
+        hindiQuestion: '29 अप्रैल 2026 को पीएम नरेंद्र मोदी ने मेरठ को प्रयागराज से जोड़ने वाले 594 किमी लंबे गंगा एक्सप्रेसवे का उद्घाटन यूपी के किस जिले से किया?',
+        options: ['Meerut', 'Shahjahanpur', 'Hardoi', 'Prayagraj'],
+        hindiOptions: ['मेरठ', 'शाहजहांपुर', 'हरदोई', 'प्रयागराज'],
+        answer: 2,
+        explanation: 'PM Modi officially inaugurated the 594-km Ganga Expressway (12 districts; 3.5 km IAF emergency airstrip in Shahjahanpur) on 29 April 2026 in Hardoi district.'
+      }
+    ],
+    source: 'PIB / UPESSC Official / UP Budget 2026–27 Highlights / NobelPrize.org',
+    originalPublicationDate: '2026-12-14'
   }
 ];

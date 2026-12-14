@@ -64,7 +64,8 @@ export const CA_WHOS_WHO: WhosWhoRow[] = [
   { office: 'RBI Governor / Deputy Gov', incumbent: 'Sanjay Malhotra / Shirish Chandra Murmu', note: 'MPC Chairperson.' },
   { office: 'SEBI / GIFT City / ISRO', incumbent: 'Tuhin Kanta Pandey / Uday Kotak / V. Narayanan', note: 'V. Narayanan = 11th ISRO Chairman.' },
   { office: 'New State CMs (2026)', incumbent: 'Samrat Choudhary (BR), Suvendu Adhikari (WB), C. Joseph Vijay (TN), V.D. Satheesan (KL), Himanta Biswa Sarma (AS)', note: 'Puducherry: N. Rangasamy.' },
-  { office: 'Governors & Others', incumbent: 'Shiv Pratap Shukla (TS), Lt Gen Syed Ata Hasnain (BR), R.N. Ravi (WB), Nitin Nabin (BJP Pres)', note: 'SBI MD: Ravi Ranjan; DCGI: Dr Rajeev Singh Raghuvanshi.' },
+  { office: 'Governors & Key States', incumbent: 'Anandiben Patel (UP), Shiv Pratap Shukla (TS), Lt Gen Syed Ata Hasnain (BR), R.N. Ravi (WB), Nitin Nabin (BJP Pres)', note: 'SBI MD: Ravi Ranjan; DCGI: Dr Rajeev Singh Raghuvanshi.' },
+  { office: 'Uttar Pradesh Administration (Dec 2026)', incumbent: 'UPESSC Chair: Prashant Kumar · Chief Secretary: S.P. Goyal · DGP: Rajeev Krishna · FM: Suresh Kumar Khanna', note: 'Verified state administrative leadership as of Dec 2026.' },
 ];
 
 export const CA_INDICES_2026: GlobalIndexRow[] = [
@@ -86,6 +87,9 @@ export const CA_DEC_SNAPSHOT: string[] = [
   '10 Dec 2026: 11th World Ayurveda Congress (Bhubaneswar); Human Rights Day.',
   '11 Dec 2026: UN report highlights $878 billion annual global economic loss from land degradation.',
   '14–15 Dec 2026: G20 Summit in Miami (USA). 18 Dec: RBI MPC minutes. 19 Dec: CSIR NET begins.',
+  '29 Apr 2026 (UP Infra): PM Modi inaugurated the 594-km Ganga Expressway (Meerut–Prayagraj, 12 districts, 3.5 km IAF airstrip in Shahjahanpur) from Hardoi.',
+  'Dec 2026 (UP GI & Budget): UP submitted 75 new GI applications in a single day to GI Registry Chennai (32 culinary + 43 handicrafts); UP Budget 2026–27 allocated ₹77,622 cr to Basic Education, ₹22,167 cr to Secondary, ₹6,591 cr to Higher Education & ₹34,000 cr to Gorakhpur–Saharanpur NE Corridor.',
+  'NIRF 2026 Delay: Ministry of Education’s negative marking rule for retracted research publications triggered legal challenges holding up 2026 rankings.',
 ];
 
 export const CA_ONE_LINERS: CAOneLiner[] = [

@@ -177,7 +177,7 @@ export const GS_CA_COMPENDIUM: MasterCompendium = {
             ['P1: Events & Initiatives', '~2 Qs (~7%)', 'Budget 2026–27 (3 Kartavyas, ₹53.5L cr, 4.3% FD), BRICS 18th New Delhi, SCO 26th Bishkek, Mahakumbh legacy, UP 6-Node Defence Corridor.'],
             ['P2: Schemes, Awards & Summits', '~2 Qs (~7%)', 'Biopharma SHAKTI (₹10,000 cr), India Semiconductor Mission 2.0, ODOP vs One District One Cuisine, Padma 2026 (131; Dr N. Rajam PV, Praveen Kumar PS), Int. Booker (Taiwan Travelogue).'],
             ['P3: Sports & Personalities', '~1 Q (~3%)', 'ICC Men’s T20 WC 2026 (India 3rd title, beat NZ), CWG Glasgow 2026, Asian Games Aichi-Nagoya 2026, Grand Slam surface order (Hard–Clay–Grass–Hard).'],
-            ['P4: Education Sector & NEP', '~2 Qs (~7%)', 'NEP 2020 (5+3+3+4), NCF-FS/SE, PM SHRI, Project Alankar (UP), NIPUN Bharat, APAAR ID, DIKSHA, SWAYAM vs SWAYAM PRABHA, NIRF 2026 legal delay.'],
+            ['P4: Education Sector & NEP', '~2 Qs (~7%)', 'NEP 2020 (5+3+3+4), NCF-FS/SE, PM SHRI, Project Alankar (UP), NIPUN Bharat, APAAR ID, DIKSHA, SWAYAM vs SWAYAM PRABHA, NIRF 2026 delayed over negative marking for retracted research papers.'],
           ],
         },
         {
@@ -286,7 +286,8 @@ export const CA_TIMELINE_COMPENDIUM: MasterCompendium = {
             ['15th Vice President / 53rd CJI', 'C.P. Radhakrishnan (Sep 2025) / Justice Surya Kant (24 Nov 2025; B.R. Gavai 1st Buddhist CJI).'],
             ['26th CEC / EC / CIC / CAG / UPSC', 'CEC Gyanesh Kumar · EC Vivek Joshi · CIC Raj Kumar Goyal (15 Dec 2025) · CAG Sanjay Murmu · UPSC Ajay Kumar.'],
             ['Defence & Science', 'CDS Lt Gen (Retd) N.S. Raja Subramani (9 May 2026) · Navy Chief Adm Krishna Swaminathan · ISRO Chairman V. Narayanan (11th).'],
-            ['Finance & Governors', 'RBI Gov Sanjay Malhotra (Dep Shirish Chandra Murmu) · SEBI Tuhin Kanta Pandey · GIFT City Uday Kotak · Govs: Shiv Pratap Shukla (Telangana), Syed Ata Hasnain (Bihar), R.N. Ravi (WB) · BJP Pres Nitin Nabin.'],
+            ['Finance & Governors', 'RBI Gov Sanjay Malhotra (Dep Shirish Chandra Murmu) · SEBI Tuhin Kanta Pandey · GIFT City Uday Kotak · Govs: Anandiben Patel (UP), Shiv Pratap Shukla (TS), Syed Ata Hasnain (BR), R.N. Ravi (WB) · BJP Pres Nitin Nabin.'],
+            ['UP Leadership (Dec 2026 Verified)', 'UPESSC Chairperson: Prashant Kumar (Retd IPS) · UP Chief Secretary: Shashi Prakash Goyal (S.P. Goyal) · UP DGP: Rajeev Krishna · UP FM: Suresh Kumar Khanna.'],
           ],
         },
         {
@@ -378,8 +379,9 @@ export const UPGK_COMPENDIUM: MasterCompendium = {
           rows: [
             ['Area & Boundaries', '2,40,928 km² (~7.3% India, 4th largest). Borders: 8 states + NCT Delhi + Nepal. 7 Nepal districts (W→E): Pi-La-Ba-Sha-Ba-Si-Ma. Sonbhadra touches 4 states (MP, CG, JH, BR); Lalitpur surrounded by MP.'],
             ['Districts & Extremes', '18 Divisions, 75 Districts. Largest area: Lakhimpur Kheri; Smallest: Hapur. Extremes: Saharanpur (N), Sonbhadra (S), Ballia (E), Shamli (W).'],
-            ['Legislature & Symbols', 'Vidhan Sabha 403, Parishad 100, Lok Sabha 80, Rajya Sabha 31, Nagar Nigam 17. Animal: Barasingha, Bird: Sarus Crane, Tree: Ashoka, Flower: Palash, Sport: Hockey. High Court Prayagraj (est. 1866, Lucknow Bench).'],
-            ['UP Budget 2026–27', 'Total size ₹9,12,696.35 crore; Capex ₹2,48,225.80 cr; Capital Outlay ₹1,77,744.12 cr; New schemes ₹43,565.33 cr; GSDP ~₹39.8L cr; Fiscal Deficit 3% of GSDP.'],
+            ['Legislature & Symbols', 'Vidhan Sabha 403, Parishad 100, Lok Sabha 80, Rajya Sabha 31, Nagar Nigam 17 (Shahjahanpur 17th/youngest; full 17: Agra, Aligarh, Ayodhya, Bareilly, Firozabad, Ghaziabad, Gorakhpur, Jhansi, Kanpur, Lucknow, Mathura-Vrindavan, Meerut, Moradabad, Prayagraj, Saharanpur, Shahjahanpur, Varanasi). Animal: Barasingha, Bird: Sarus Crane, Tree: Ashoka, Flower: Palash, Sport: Hockey. High Court Prayagraj (est. 1866, Lucknow Bench).'],
+            ['UP Budget 2026–27 (FM Suresh Khanna)', 'Total size ₹9,12,696.35 crore (+12.9% YoY, India’s largest state budget); Capex ₹2,48,225.80 cr; Capital Outlay ₹1,77,744 cr (~19.5%); GSDP ₹39.8L cr; FD 3.0% GSDP; Debt-to-GSDP 23.1%. Education (largest share ~12.8%): Basic Ed ₹77,622 cr, Secondary ₹22,167 cr, Higher Ed ₹6,591 cr (₹14.50 cr Mental Health Policy), Tech Ed +72% & UP Rozgar Mission. Corridor: ₹34,000 cr Gorakhpur–Saharanpur NE Corridor.'],
+            ['2026 Infra, GI & Conservation', 'PM Modi inaugurated 594-km Ganga Expressway on 29 Apr 2026 in Hardoi (Meerut–Prayagraj across 12 districts, 3.5 km Shahjahanpur IAF airstrip). Dec 2026: UP submitted 75 GI applications in a single day in Chennai. UP = 14 Ramsar Sites (largest: Upper Ganga Brijghat–Narora ~26,590 ha) + Suhelwa WLS (Balrampur–Shravasti–Gonda, 1988, ~452 sq km Terai tiger corridor).'],
             ['ICAR / National Institutes', 'IIVR (Varanasi), IIPR (Kanpur), IVRI (Izatnagar Bareilly), CIRG (Makhdoom Mathura), IISR & CISH (Lucknow). (NDRI is at Karnal, Haryana!).'],
             ['11 Major State Schemes', 'Kanya Sumangala (2019), Samuhik Vivah (2017), Abhyudaya (2021 free coaching), MYUVA (2024 youth enterprise), Vivekananda Yuva tablet (2021), Nand Baba Milk Mission (2022–23), Vishwakarma Shram Samman (2018), Project Alankar, NIPUN Bharat UP, PM Surya Ghar UP.'],
           ],

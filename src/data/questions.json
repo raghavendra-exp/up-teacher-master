@@ -59130,5 +59130,645 @@
       "bilingual",
       "workbook"
     ]
+  },
+  {
+    "id": "WEB-DEC26-01",
+    "exam": "UP_PRT",
+    "subject": "Current Affairs",
+    "chapter": "Web-Verified Updates (Dec 2026)",
+    "topic": "UPESSC & UP Administration Dec 2026",
+    "difficulty": "medium",
+    "questionType": "mcq",
+    "question": "December 2026 tak Uttar Pradesh Education Service Selection Commission (UPESSC) ke Chairperson kaun hain?",
+    "hindiQuestion": "December 2026 tak Uttar Pradesh Education Service Selection Commission (UPESSC) ke Chairperson kaun hain?",
+    "options": [
+      "Rajeev Krishna",
+      "Prashant Kumar (Retd IPS)",
+      "S.P. Goyal",
+      "Sanjay Murmu"
+    ],
+    "hindiOptions": [
+      "Rajeev Krishna",
+      "Prashant Kumar (Retd IPS)",
+      "S.P. Goyal",
+      "Sanjay Murmu"
+    ],
+    "answer": 1,
+    "explanation": "Retired IPS aur poorv UP DGP Prashant Kumar UPESSC ke Chairperson hain; S.P. Goyal Chief Secretary aur Rajeev Krishna DGP hain.",
+    "hindiExplanation": "Retired IPS aur poorv UP DGP Prashant Kumar UPESSC ke Chairperson hain; S.P. Goyal Chief Secretary aur Rajeev Krishna DGP hain.",
+    "sourceType": "original",
+    "tags": [
+      "dec-2026",
+      "web-verified",
+      "current affairs"
+    ]
+  },
+  {
+    "id": "WEB-DEC26-02",
+    "exam": "UP_PRT",
+    "subject": "Current Affairs",
+    "chapter": "Web-Verified Updates (Dec 2026)",
+    "topic": "UPESSC & UP Administration Dec 2026",
+    "difficulty": "medium",
+    "questionType": "mcq",
+    "question": "December 2026 mein Uttar Pradesh ke Chief Secretary (Mukhya Sachiv) aur DGP kramashah kaun hain?",
+    "hindiQuestion": "December 2026 mein Uttar Pradesh ke Chief Secretary (Mukhya Sachiv) aur DGP kramashah kaun hain?",
+    "options": [
+      "S.P. Goyal aur Rajeev Krishna",
+      "Prashant Kumar aur S.P. Goyal",
+      "Durga Shankar Mishra aur Prashant Kumar",
+      "Manoj Kumar Singh aur R.N. Ravi"
+    ],
+    "hindiOptions": [
+      "S.P. Goyal aur Rajeev Krishna",
+      "Prashant Kumar aur S.P. Goyal",
+      "Durga Shankar Mishra aur Prashant Kumar",
+      "Manoj Kumar Singh aur R.N. Ravi"
+    ],
+    "answer": 0,
+    "explanation": "1989-batch IAS Shashi Prakash Goyal (S.P. Goyal) UP Chief Secretary aur 1991-batch IPS Rajeev Krishna permanent UP DGP hain.",
+    "hindiExplanation": "1989-batch IAS Shashi Prakash Goyal (S.P. Goyal) UP Chief Secretary aur 1991-batch IPS Rajeev Krishna permanent UP DGP hain.",
+    "sourceType": "original",
+    "tags": [
+      "dec-2026",
+      "web-verified",
+      "current affairs"
+    ]
+  },
+  {
+    "id": "WEB-DEC26-03",
+    "exam": "UP_TGT",
+    "subject": "Current Affairs",
+    "chapter": "Web-Verified Updates (Dec 2026)",
+    "topic": "UPESSC Schedule Dec 2026",
+    "difficulty": "medium",
+    "questionType": "mcq",
+    "question": "UPESSC Advt. No. 07/2026 (UP TGT 17,735 posts) aur Advt. No. 10/2026 (UPTET) ke exam dates kramashah kya hain?",
+    "hindiQuestion": "UPESSC Advt. No. 07/2026 (UP TGT 17,735 posts) aur Advt. No. 10/2026 (UPTET) ke exam dates kramashah kya hain?",
+    "options": [
+      "15–16 Dec 2026 aur 10 Jan 2027",
+      "23–24 Dec 2026 aur 26–27 Feb 2027",
+      "03–04 Dec 2026 aur 23 Dec 2026",
+      "26–27 Feb 2027 aur 23–24 Dec 2026"
+    ],
+    "hindiOptions": [
+      "15–16 Dec 2026 aur 10 Jan 2027",
+      "23–24 Dec 2026 aur 26–27 Feb 2027",
+      "03–04 Dec 2026 aur 23 Dec 2026",
+      "26–27 Feb 2027 aur 23–24 Dec 2026"
+    ],
+    "answer": 1,
+    "explanation": "UP TGT (07/2026) 23–24 December 2026 ko, PGT (06/2026) 15–16 December 2026 ko, aur UPTET (10/2026) 26–27 February 2027 ko nirdharit hai.",
+    "hindiExplanation": "UP TGT (07/2026) 23–24 December 2026 ko, PGT (06/2026) 15–16 December 2026 ko, aur UPTET (10/2026) 26–27 February 2027 ko nirdharit hai.",
+    "sourceType": "original",
+    "tags": [
+      "dec-2026",
+      "web-verified",
+      "current affairs"
+    ]
+  },
+  {
+    "id": "WEB-DEC26-04",
+    "exam": "UP_PRT",
+    "subject": "General Knowledge",
+    "chapter": "Uttar Pradesh Special GK Compendium",
+    "topic": "UP Budget 2026-27 Education",
+    "difficulty": "medium",
+    "questionType": "mcq",
+    "question": "Uttar Pradesh Budget 2026–27 mein Basic Education (Prathmik Shiksha) ko lagbhag kitna aavantan diya gaya?",
+    "hindiQuestion": "Uttar Pradesh Budget 2026–27 mein Basic Education (Prathmik Shiksha) ko lagbhag kitna aavantan diya gaya?",
+    "options": [
+      "₹22,167 crore",
+      "₹50,500 crore",
+      "₹77,622 crore",
+      "₹95,000 crore"
+    ],
+    "hindiOptions": [
+      "₹22,167 crore",
+      "₹50,500 crore",
+      "₹77,622 crore",
+      "₹95,000 crore"
+    ],
+    "answer": 2,
+    "explanation": "UP Finance Minister Suresh Kumar Khanna ke 2026–27 budget mein Basic Education ko ₹77,622 crore, Secondary ko ₹22,167 crore aur Higher Education ko ₹6,591 crore mile.",
+    "hindiExplanation": "UP Finance Minister Suresh Kumar Khanna ke 2026–27 budget mein Basic Education ko ₹77,622 crore, Secondary ko ₹22,167 crore aur Higher Education ko ₹6,591 crore mile.",
+    "sourceType": "original",
+    "tags": [
+      "dec-2026",
+      "web-verified",
+      "general knowledge"
+    ]
+  },
+  {
+    "id": "WEB-DEC26-05",
+    "exam": "UP_TGT",
+    "subject": "General Knowledge",
+    "chapter": "Uttar Pradesh Special GK Compendium",
+    "topic": "UP Budget 2026-27 Infra",
+    "difficulty": "medium",
+    "questionType": "mcq",
+    "question": "UP Budget 2026–27 mein Gorakhpur–Saharanpur Northeast Corridor ke liye kitni rashi prastavit ki gayi?",
+    "hindiQuestion": "UP Budget 2026–27 mein Gorakhpur–Saharanpur Northeast Corridor ke liye kitni rashi prastavit ki gayi?",
+    "options": [
+      "₹10,000 crore",
+      "₹18,500 crore",
+      "₹34,000 crore",
+      "₹48,000 crore"
+    ],
+    "hindiOptions": [
+      "₹10,000 crore",
+      "₹18,500 crore",
+      "₹34,000 crore",
+      "₹48,000 crore"
+    ],
+    "answer": 2,
+    "explanation": "High-speed Gorakhpur–Saharanpur Northeast Corridor ke liye ₹34,000 crore ka pravdhan kiya gaya aur Debt-to-GSDP 23.1% aanka gaya.",
+    "hindiExplanation": "High-speed Gorakhpur–Saharanpur Northeast Corridor ke liye ₹34,000 crore ka pravdhan kiya gaya aur Debt-to-GSDP 23.1% aanka gaya.",
+    "sourceType": "original",
+    "tags": [
+      "dec-2026",
+      "web-verified",
+      "general knowledge"
+    ]
+  },
+  {
+    "id": "WEB-DEC26-06",
+    "exam": "UP_PRT",
+    "subject": "Current Affairs",
+    "chapter": "Web-Verified Updates (Dec 2026)",
+    "topic": "UP Budget 2026-27 Higher Ed",
+    "difficulty": "medium",
+    "questionType": "mcq",
+    "question": "UP Budget 2026–27 ke tahat Higher Education sansthanon mein Student Mental Health and Welfare Policy ke liye kitni rashi prastavit hui?",
+    "hindiQuestion": "UP Budget 2026–27 ke tahat Higher Education sansthanon mein Student Mental Health and Welfare Policy ke liye kitni rashi prastavit hui?",
+    "options": [
+      "₹5.00 crore",
+      "₹14.50 crore",
+      "₹50.00 crore",
+      "₹120.00 crore"
+    ],
+    "hindiOptions": [
+      "₹5.00 crore",
+      "₹14.50 crore",
+      "₹50.00 crore",
+      "₹120.00 crore"
+    ],
+    "answer": 1,
+    "explanation": "Higher Education budget ₹6,591 crore ke antargat Student Mental Health and Welfare Policy ke liye ₹14.50 crore prastavit kiye gaye.",
+    "hindiExplanation": "Higher Education budget ₹6,591 crore ke antargat Student Mental Health and Welfare Policy ke liye ₹14.50 crore prastavit kiye gaye.",
+    "sourceType": "original",
+    "tags": [
+      "dec-2026",
+      "web-verified",
+      "current affairs"
+    ]
+  },
+  {
+    "id": "WEB-DEC26-07",
+    "exam": "UP_PRT",
+    "subject": "General Knowledge",
+    "chapter": "Uttar Pradesh Special GK Compendium",
+    "topic": "Ganga Expressway 2026",
+    "difficulty": "medium",
+    "questionType": "mcq",
+    "question": "PM Narendra Modi ne 29 April 2026 ko 594 km lambe Ganga Expressway ka udghatan UP ke kis district se kiya?",
+    "hindiQuestion": "PM Narendra Modi ne 29 April 2026 ko 594 km lambe Ganga Expressway ka udghatan UP ke kis district se kiya?",
+    "options": [
+      "Meerut",
+      "Hardoi",
+      "Unnao",
+      "Prayagraj"
+    ],
+    "hindiOptions": [
+      "Meerut",
+      "Hardoi",
+      "Unnao",
+      "Prayagraj"
+    ],
+    "answer": 1,
+    "explanation": "29 April 2026 ko Hardoi se Meerut–Prayagraj 594 km Ganga Expressway (12 districts, Shahjahanpur mein 3.5 km IAF airstrip) ka udghatan hua.",
+    "hindiExplanation": "29 April 2026 ko Hardoi se Meerut–Prayagraj 594 km Ganga Expressway (12 districts, Shahjahanpur mein 3.5 km IAF airstrip) ka udghatan hua.",
+    "sourceType": "original",
+    "tags": [
+      "dec-2026",
+      "web-verified",
+      "general knowledge"
+    ]
+  },
+  {
+    "id": "WEB-DEC26-08",
+    "exam": "UP_TGT",
+    "subject": "General Knowledge",
+    "chapter": "Uttar Pradesh Special GK Compendium",
+    "topic": "Ganga Expressway 2026",
+    "difficulty": "medium",
+    "questionType": "mcq",
+    "question": "594 km lamba Ganga Expressway Uttar Pradesh ke kitne districts se hokar guzarta hai (Shahjahanpur mein IAF airstrip sahit)?",
+    "hindiQuestion": "594 km lamba Ganga Expressway Uttar Pradesh ke kitne districts se hokar guzarta hai (Shahjahanpur mein IAF airstrip sahit)?",
+    "options": [
+      "8 districts",
+      "10 districts",
+      "12 districts",
+      "15 districts"
+    ],
+    "hindiOptions": [
+      "8 districts",
+      "10 districts",
+      "12 districts",
+      "15 districts"
+    ],
+    "answer": 2,
+    "explanation": "Ganga Expressway Meerut se Prayagraj tak 12 districts (Meerut, Hapur, Bulandshahr, Amroha, Sambhal, Badaun, Shahjahanpur, Hardoi, Unnao, Rae Bareli, Pratapgarh, Prayagraj) se guzarta hai.",
+    "hindiExplanation": "Ganga Expressway Meerut se Prayagraj tak 12 districts (Meerut, Hapur, Bulandshahr, Amroha, Sambhal, Badaun, Shahjahanpur, Hardoi, Unnao, Rae Bareli, Pratapgarh, Prayagraj) se guzarta hai.",
+    "sourceType": "original",
+    "tags": [
+      "dec-2026",
+      "web-verified",
+      "general knowledge"
+    ]
+  },
+  {
+    "id": "WEB-DEC26-09",
+    "exam": "UP_PRT",
+    "subject": "Current Affairs",
+    "chapter": "Web-Verified Updates (Dec 2026)",
+    "topic": "UP GI Drive Dec 2026",
+    "difficulty": "medium",
+    "questionType": "mcq",
+    "question": "December 2026 mein Uttar Pradesh ne GI Registry Chennai mein ek hi din mein kitne naye Geographical Indication (GI) aavedan submit kiye?",
+    "hindiQuestion": "December 2026 mein Uttar Pradesh ne GI Registry Chennai mein ek hi din mein kitne naye Geographical Indication (GI) aavedan submit kiye?",
+    "options": [
+      "25",
+      "50",
+      "75",
+      "100"
+    ],
+    "hindiOptions": [
+      "25",
+      "50",
+      "75",
+      "100"
+    ],
+    "answer": 2,
+    "explanation": "UP ne ek din mein 75 naye GI aavedan (32 culinary items jaise Kashi malaiyo, Lucknow sheermal, Meerut rewri + 43 handicrafts) submit kiye.",
+    "hindiExplanation": "UP ne ek din mein 75 naye GI aavedan (32 culinary items jaise Kashi malaiyo, Lucknow sheermal, Meerut rewri + 43 handicrafts) submit kiye.",
+    "sourceType": "original",
+    "tags": [
+      "dec-2026",
+      "web-verified",
+      "current affairs"
+    ]
+  },
+  {
+    "id": "WEB-DEC26-10",
+    "exam": "UP_PRT",
+    "subject": "General Knowledge",
+    "chapter": "Uttar Pradesh Special GK Compendium",
+    "topic": "UP Municipal Corporations",
+    "difficulty": "medium",
+    "questionType": "mcq",
+    "question": "Uttar Pradesh ke 17 Nagar Nigamon (Municipal Corporations) mein 17th aur sabse naya Nagar Nigam kaunsa hai?",
+    "hindiQuestion": "Uttar Pradesh ke 17 Nagar Nigamon (Municipal Corporations) mein 17th aur sabse naya Nagar Nigam kaunsa hai?",
+    "options": [
+      "Ayodhya",
+      "Mathura-Vrindavan",
+      "Firozabad",
+      "Shahjahanpur"
+    ],
+    "hindiOptions": [
+      "Ayodhya",
+      "Mathura-Vrindavan",
+      "Firozabad",
+      "Shahjahanpur"
+    ],
+    "answer": 3,
+    "explanation": "Uttar Pradesh mein kul 17 Municipal Corporations hain, jinmein Shahjahanpur 17th aur sabse naya Nagar Nigam hai.",
+    "hindiExplanation": "Uttar Pradesh mein kul 17 Municipal Corporations hain, jinmein Shahjahanpur 17th aur sabse naya Nagar Nigam hai.",
+    "sourceType": "original",
+    "tags": [
+      "dec-2026",
+      "web-verified",
+      "general knowledge"
+    ]
+  },
+  {
+    "id": "WEB-DEC26-11",
+    "exam": "UP_PRT",
+    "subject": "Science",
+    "chapter": "General Science, Health & Environment (14 Ramsar)",
+    "topic": "UP Ramsar & Conservation 2026",
+    "difficulty": "medium",
+    "questionType": "mcq",
+    "question": "Uttar Pradesh ke 14 Ramsar Wetlands mein area ke hisaab se sabse bada Ramsar site kaunsa hai (~26,590 hectares)?",
+    "hindiQuestion": "Uttar Pradesh ke 14 Ramsar Wetlands mein area ke hisaab se sabse bada Ramsar site kaunsa hai (~26,590 hectares)?",
+    "options": [
+      "Sur Sarovar (Agra)",
+      "Upper Ganga River (Brijghat–Narora)",
+      "Bakhira Wildlife Sanctuary",
+      "Haiderpur Wetland"
+    ],
+    "hindiOptions": [
+      "Sur Sarovar (Agra)",
+      "Upper Ganga River (Brijghat–Narora)",
+      "Bakhira Wildlife Sanctuary",
+      "Haiderpur Wetland"
+    ],
+    "answer": 1,
+    "explanation": "Upper Ganga River (Brijghat se Narora stretch, ~26,590 ha) UP ka sabse bada Ramsar site hai, jo Gangetic dolphin aur gharial ka aawas hai.",
+    "hindiExplanation": "Upper Ganga River (Brijghat se Narora stretch, ~26,590 ha) UP ka sabse bada Ramsar site hai, jo Gangetic dolphin aur gharial ka aawas hai.",
+    "sourceType": "original",
+    "tags": [
+      "dec-2026",
+      "web-verified",
+      "science"
+    ]
+  },
+  {
+    "id": "WEB-DEC26-12",
+    "exam": "UP_TGT",
+    "subject": "Geography",
+    "chapter": "Geography & Census 2011 Compendium",
+    "topic": "UP Protected Areas 2026",
+    "difficulty": "medium",
+    "questionType": "mcq",
+    "question": "Suhelwa (Suhaildev) Wildlife Sanctuary Uttar Pradesh ke kin teen Terai districts mein phaila hua hai?",
+    "hindiQuestion": "Suhelwa (Suhaildev) Wildlife Sanctuary Uttar Pradesh ke kin teen Terai districts mein phaila hua hai?",
+    "options": [
+      "Lakhimpur Kheri, Pilibhit, Shahjahanpur",
+      "Balrampur, Shravasti, Gonda",
+      "Chitrakoot, Banda, Mahoba",
+      "Sonbhadra, Mirzapur, Chandauli"
+    ],
+    "hindiOptions": [
+      "Lakhimpur Kheri, Pilibhit, Shahjahanpur",
+      "Balrampur, Shravasti, Gonda",
+      "Chitrakoot, Banda, Mahoba",
+      "Sonbhadra, Mirzapur, Chandauli"
+    ],
+    "answer": 1,
+    "explanation": "Suhelwa WLS (established 1988, ~452 sq km) Indo-Nepal border ke along Balrampur, Shravasti aur Gonda districts mein sthit hai.",
+    "hindiExplanation": "Suhelwa WLS (established 1988, ~452 sq km) Indo-Nepal border ke along Balrampur, Shravasti aur Gonda districts mein sthit hai.",
+    "sourceType": "original",
+    "tags": [
+      "dec-2026",
+      "web-verified",
+      "geography"
+    ]
+  },
+  {
+    "id": "WEB-DEC26-13",
+    "exam": "UP_TGT",
+    "subject": "Current Affairs",
+    "chapter": "Part I GS & Current Affairs (Dec 2026)",
+    "topic": "NIRF 2026 Policy Delay",
+    "difficulty": "medium",
+    "questionType": "mcq",
+    "question": "Ministry of Education ke kis naye niyam ke khilaf legal challenge ke karan NIRF 2026 rankings prakashit hone mein deri hui?",
+    "hindiQuestion": "Ministry of Education ke kis naye niyam ke khilaf legal challenge ke karan NIRF 2026 rankings prakashit hone mein deri hui?",
+    "options": [
+      "Mandatory hostel quota",
+      "Negative marking for retracted research publications",
+      "Removal of engineering category",
+      "Discontinuation of medical colleges"
+    ],
+    "hindiOptions": [
+      "Mandatory hostel quota",
+      "Negative marking for retracted research publications",
+      "Removal of engineering category",
+      "Discontinuation of medical colleges"
+    ],
+    "answer": 1,
+    "explanation": "Retracted research papers par negative marking ke strict academic integrity norm par kanooni chunauti ke karan NIRF 2026 rankings ruki rahin.",
+    "hindiExplanation": "Retracted research papers par negative marking ke strict academic integrity norm par kanooni chunauti ke karan NIRF 2026 rankings ruki rahin.",
+    "sourceType": "original",
+    "tags": [
+      "dec-2026",
+      "web-verified",
+      "current affairs"
+    ]
+  },
+  {
+    "id": "WEB-DEC26-14",
+    "exam": "UP_PRT",
+    "subject": "Current Affairs",
+    "chapter": "Web-Verified Updates (Dec 2026)",
+    "topic": "Nobel 2026 Official Citations",
+    "difficulty": "medium",
+    "questionType": "mcq",
+    "question": "Official Nobel Prize 2026 (Economic Sciences) Robert E. Hall aur Michael Woodford ko kis karya ke liye diya gaya?",
+    "hindiQuestion": "Official Nobel Prize 2026 (Economic Sciences) Robert E. Hall aur Michael Woodford ko kis karya ke liye diya gaya?",
+    "options": [
+      "Financial crisis & bank regulation",
+      "Microeconomic foundations of macroeconomic stabilisation",
+      "Experimental poverty alleviation",
+      "International trade tariffs"
+    ],
+    "hindiOptions": [
+      "Financial crisis & bank regulation",
+      "Microeconomic foundations of macroeconomic stabilisation",
+      "Experimental poverty alleviation",
+      "International trade tariffs"
+    ],
+    "answer": 1,
+    "explanation": "Robert E. Hall aur Michael Woodford ko macroeconomic stabilisation ke microeconomic foundations ke liye 2026 Economics Nobel mila.",
+    "hindiExplanation": "Robert E. Hall aur Michael Woodford ko macroeconomic stabilisation ke microeconomic foundations ke liye 2026 Economics Nobel mila.",
+    "sourceType": "original",
+    "tags": [
+      "dec-2026",
+      "web-verified",
+      "current affairs"
+    ]
+  },
+  {
+    "id": "WEB-DEC26-15",
+    "exam": "UP_PRT",
+    "subject": "Current Affairs",
+    "chapter": "Web-Verified Updates (Dec 2026)",
+    "topic": "Nobel 2026 Official Citations",
+    "difficulty": "medium",
+    "questionType": "mcq",
+    "question": "Chemistry Nobel 2026 Henri B. Kagan aur Kenso Soai ko kis vishay par pradan kiya gaya?",
+    "hindiQuestion": "Chemistry Nobel 2026 Henri B. Kagan aur Kenso Soai ko kis vishay par pradan kiya gaya?",
+    "options": [
+      "Metal-organic frameworks (MOFs)",
+      "Non-linear effects aur autocatalysis in asymmetric synthesis",
+      "Click chemistry",
+      "CRISPR gene editing"
+    ],
+    "hindiOptions": [
+      "Metal-organic frameworks (MOFs)",
+      "Non-linear effects aur autocatalysis in asymmetric synthesis",
+      "Click chemistry",
+      "CRISPR gene editing"
+    ],
+    "answer": 1,
+    "explanation": "Henri B. Kagan (France) aur Kenso Soai (Japan) ko asymmetric organic synthesis mein non-linear effects aur autocatalysis ke liye 2026 Chemistry Nobel mila (2025 mein MOFs ke liye mila tha).",
+    "hindiExplanation": "Henri B. Kagan (France) aur Kenso Soai (Japan) ko asymmetric organic synthesis mein non-linear effects aur autocatalysis ke liye 2026 Chemistry Nobel mila (2025 mein MOFs ke liye mila tha).",
+    "sourceType": "original",
+    "tags": [
+      "dec-2026",
+      "web-verified",
+      "current affairs"
+    ]
+  },
+  {
+    "id": "WEB-DEC26-16",
+    "exam": "UP_PRT",
+    "subject": "Current Affairs",
+    "chapter": "Web-Verified Updates (Dec 2026)",
+    "topic": "Padma Awards 2026 Official",
+    "difficulty": "medium",
+    "questionType": "mcq",
+    "question": "Padma Vibhushan 2026 se sammanit Uttar Pradesh ki famous Hindustani classical violinist Ms. N. Rajam kis shaili (style) ke liye prasiddh hain?",
+    "hindiQuestion": "Padma Vibhushan 2026 se sammanit Uttar Pradesh ki famous Hindustani classical violinist Ms. N. Rajam kis shaili (style) ke liye prasiddh hain?",
+    "options": [
+      "Dhrupad Ang",
+      "Gayaki Ang (singing violin)",
+      "Tantrakari Ang",
+      "Thumri Gat"
+    ],
+    "hindiOptions": [
+      "Dhrupad Ang",
+      "Gayaki Ang (singing violin)",
+      "Tantrakari Ang",
+      "Thumri Gat"
+    ],
+    "answer": 1,
+    "explanation": "Dr N. Rajam (Padma Vibhushan 2026, Art, Uttar Pradesh) Gayaki Ang (\"singing violin\") shaili ki mahaan vidushi hain.",
+    "hindiExplanation": "Dr N. Rajam (Padma Vibhushan 2026, Art, Uttar Pradesh) Gayaki Ang (\"singing violin\") shaili ki mahaan vidushi hain.",
+    "sourceType": "original",
+    "tags": [
+      "dec-2026",
+      "web-verified",
+      "current affairs"
+    ]
+  },
+  {
+    "id": "WEB-DEC26-17",
+    "exam": "UP_PRT",
+    "subject": "Current Affairs",
+    "chapter": "Web-Verified Updates (Dec 2026)",
+    "topic": "Padma Awards 2026 Official",
+    "difficulty": "medium",
+    "questionType": "mcq",
+    "question": "Padma Shri 2026 (Sports, Uttar Pradesh) paane wale para-athlete Shri Praveen Kumar kis khel spardha se jude hain?",
+    "hindiQuestion": "Padma Shri 2026 (Sports, Uttar Pradesh) paane wale para-athlete Shri Praveen Kumar kis khel spardha se jude hain?",
+    "options": [
+      "Para-Archery",
+      "Para-High Jump",
+      "Para-Shooting",
+      "Para-Badminton"
+    ],
+    "hindiOptions": [
+      "Para-Archery",
+      "Para-High Jump",
+      "Para-Shooting",
+      "Para-Badminton"
+    ],
+    "answer": 1,
+    "explanation": "Uttar Pradesh ke Praveen Kumar ko para-athletics (High Jump) mein utkrishṭ uplabdhiyon ke liye 2026 mein Padma Shri mila.",
+    "hindiExplanation": "Uttar Pradesh ke Praveen Kumar ko para-athletics (High Jump) mein utkrishṭ uplabdhiyon ke liye 2026 mein Padma Shri mila.",
+    "sourceType": "original",
+    "tags": [
+      "dec-2026",
+      "web-verified",
+      "current affairs"
+    ]
+  },
+  {
+    "id": "WEB-DEC26-18",
+    "exam": "UP_TGT",
+    "subject": "Economics",
+    "chapter": "Indian Economy & Budget 2026-27 Compendium",
+    "topic": "Union Budget 2026-27 Seven Sectors",
+    "difficulty": "medium",
+    "questionType": "mcq",
+    "question": "Union Budget 2026–27 (Viksit Bharat & Yuva Shakti focus) mein kin sectors par import dependency ghatane ke liye special scaling push diya gaya?",
+    "hindiQuestion": "Union Budget 2026–27 (Viksit Bharat & Yuva Shakti focus) mein kin sectors par import dependency ghatane ke liye special scaling push diya gaya?",
+    "options": [
+      "Only agriculture & cotton",
+      "Biopharma, Semiconductors, Rare Earths, Electronics, Textiles, Chemicals, Capital Goods",
+      "Only tourism & aviation",
+      "Only coal mining"
+    ],
+    "hindiOptions": [
+      "Only agriculture & cotton",
+      "Biopharma, Semiconductors, Rare Earths, Electronics, Textiles, Chemicals, Capital Goods",
+      "Only tourism & aviation",
+      "Only coal mining"
+    ],
+    "answer": 1,
+    "explanation": "Budget 2026–27 mein 7 frontier manufacturing sectors (Biopharma SHAKTI, Semiconductors ISM 2.0, Rare Earths, Electronics, Textiles, Chemicals, Capital Goods) par vishesh zor diya gaya.",
+    "hindiExplanation": "Budget 2026–27 mein 7 frontier manufacturing sectors (Biopharma SHAKTI, Semiconductors ISM 2.0, Rare Earths, Electronics, Textiles, Chemicals, Capital Goods) par vishesh zor diya gaya.",
+    "sourceType": "original",
+    "tags": [
+      "dec-2026",
+      "web-verified",
+      "economics"
+    ]
+  },
+  {
+    "id": "WEB-DEC26-19",
+    "exam": "UP_PRT",
+    "subject": "Teaching Skills",
+    "chapter": "ICT, Teaching Aptitude & Educational Psychology",
+    "topic": "Official Digital Text Portals",
+    "difficulty": "medium",
+    "questionType": "mcq",
+    "question": "Class 1 se 12 tak NCERT ki official PDF textbooks (Hindi, English, Urdu) aur UP Board Classes 9–12 syllabus kahan se legal tareeke se access kar sakte hain?",
+    "hindiQuestion": "Class 1 se 12 tak NCERT ki official PDF textbooks (Hindi, English, Urdu) aur UP Board Classes 9–12 syllabus kahan se legal tareeke se access kar sakte hain?",
+    "options": [
+      "ncert.nic.in/textbook.php aur upmsp.edu.in",
+      "Sirf private telegram channels",
+      "rbi.org.in",
+      "eci.gov.in"
+    ],
+    "hindiOptions": [
+      "ncert.nic.in/textbook.php aur upmsp.edu.in",
+      "Sirf private telegram channels",
+      "rbi.org.in",
+      "eci.gov.in"
+    ],
+    "answer": 0,
+    "explanation": "Official portals ncert.nic.in (Publications -> PDF I–XII), epathshala.ncert.gov.in, basiceducation.up.gov.in aur upmsp.edu.in sabhi official textbook access dete hain.",
+    "hindiExplanation": "Official portals ncert.nic.in (Publications -> PDF I–XII), epathshala.ncert.gov.in, basiceducation.up.gov.in aur upmsp.edu.in sabhi official textbook access dete hain.",
+    "sourceType": "original",
+    "tags": [
+      "dec-2026",
+      "web-verified",
+      "teaching skills"
+    ]
+  },
+  {
+    "id": "WEB-DEC26-20",
+    "exam": "UP_PRT",
+    "subject": "General Knowledge",
+    "chapter": "Uttar Pradesh Special GK Compendium",
+    "topic": "UP Infrastructure 2026",
+    "difficulty": "medium",
+    "questionType": "mcq",
+    "question": "Shahjahanpur district mein kis infrastructure project ke tahat 3.5 km lamba IAF fighter-jet emergency airstrip shamil hai?",
+    "hindiQuestion": "Shahjahanpur district mein kis infrastructure project ke tahat 3.5 km lamba IAF fighter-jet emergency airstrip shamil hai?",
+    "options": [
+      "Purvanchal Expressway",
+      "Bundelkhand Expressway",
+      "Ganga Expressway (594 km)",
+      "Agra–Lucknow Expressway"
+    ],
+    "hindiOptions": [
+      "Purvanchal Expressway",
+      "Bundelkhand Expressway",
+      "Ganga Expressway (594 km)",
+      "Agra–Lucknow Expressway"
+    ],
+    "answer": 2,
+    "explanation": "29 April 2026 ko udghatit 594 km lambe Ganga Expressway mein Shahjahanpur ke paas 3.5 km emergency airstrip banayi gayi hai.",
+    "hindiExplanation": "29 April 2026 ko udghatit 594 km lambe Ganga Expressway mein Shahjahanpur ke paas 3.5 km emergency airstrip banayi gayi hai.",
+    "sourceType": "original",
+    "tags": [
+      "dec-2026",
+      "web-verified",
+      "general knowledge"
+    ]
   }
 ]
