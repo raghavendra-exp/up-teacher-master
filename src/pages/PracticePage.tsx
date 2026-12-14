@@ -33,13 +33,17 @@ export const PracticePage: React.FC = () => {
   } = useApp();
 
   const filterSubject = searchParams.get('subject');
+  const filterChapter = searchParams.get('chapter');
   const filterTopic = searchParams.get('topic');
   const specificQuestionId = searchParams.get('q');
+  const modeParam = searchParams.get('mode');
 
   // Filter pool of questions
   const allQuestions: QuestionItem[] = (rawQuestions as any[]);
 
-  const [mode, setMode] = useState<'quick' | 'all' | 'mistakes' | 'bookmarked'>('quick');
+  const [mode, setMode] = useState<'quick' | 'all' | 'mistakes' | 'bookmarked'>(
+    modeParam === 'all' ? 'all' : 'quick'
+  );
   const [activeList, setActiveList] = useState<QuestionItem[]>([]);
   const [currentIndex, setCurrentIndex] = useState<number>(0);
   const [selectedAnswers, setSelectedAnswers] = useState<Record<number, number>>({});
@@ -47,6 +51,14 @@ export const PracticePage: React.FC = () => {
   const [markedForReview, setMarkedForReview] = useState<Record<number, boolean>>({});
   const [secondsElapsed, setSecondsElapsed] = useState<number>(0);
   const [isTestSubmitted, setIsTestSubmitted] = useState<boolean>(false);
+
+  useEffect(() => {
+    if (modeParam === 'all') {
+      setMode('all');
+    } else if (modeParam === 'mistakes') {
+      setMode('mistakes');
+    }
+  }, [modeParam]);
 
   // Initialize questions list based on filters/mode
   useEffect(() => {
@@ -64,6 +76,9 @@ export const PracticePage: React.FC = () => {
     if (filterSubject) {
       pool = pool.filter(q => q.subject.toLowerCase() === filterSubject.toLowerCase());
     }
+    if (filterChapter) {
+      pool = pool.filter(q => q.chapter.toLowerCase().includes(filterChapter.toLowerCase()));
+    }
     if (filterTopic) {
       pool = pool.filter(q => q.topic.toLowerCase().includes(filterTopic.toLowerCase()));
     }
@@ -74,8 +89,8 @@ export const PracticePage: React.FC = () => {
       pool = pool.filter(q => progress.bookmarkedQuestions.includes(q.id));
     }
 
-    // Limit to 20 for quick mode, or take up to 40
-    const finalSet = mode === 'quick' ? pool.slice(0, 15) : pool.slice(0, 40);
+    const hasNarrowFilter = Boolean(filterSubject || filterChapter || filterTopic);
+    const finalSet = mode === 'quick' ? pool.slice(0, 15) : (hasNarrowFilter ? pool : pool.slice(0, 60));
     setActiveList(finalSet.length > 0 ? finalSet : allQuestions.slice(0, 15));
     setCurrentIndex(0);
     setSelectedAnswers({});
@@ -83,7 +98,7 @@ export const PracticePage: React.FC = () => {
     setMarkedForReview({});
     setIsTestSubmitted(false);
     setSecondsElapsed(0);
-  }, [filterSubject, filterTopic, specificQuestionId, mode]);
+  }, [filterSubject, filterChapter, filterTopic, specificQuestionId, mode]);
 
   // Timer
   useEffect(() => {
@@ -182,6 +197,14 @@ export const PracticePage: React.FC = () => {
               }`}
             >
               {language === 'hi' ? 'त्वरित 15' : 'Quick 15'}
+            </button>
+            <button
+              onClick={() => setMode('all')}
+              className={`px-2.5 py-1 rounded-lg transition-colors cursor-pointer ${
+                mode === 'all' ? 'bg-amber-600 text-white' : 'text-slate-600 dark:text-slate-300'
+              }`}
+            >
+              {language === 'hi' ? 'संपूर्ण सेट' : 'Full Set'}
             </button>
             <button
               onClick={() => setMode('mistakes')}

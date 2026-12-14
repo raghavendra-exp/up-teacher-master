@@ -163,5 +163,178 @@ export const UP_GK_DATA: UPGKTopicItem[] = [
         hindiBack: 'बनारस घराना।'
       }
     ]
+  },
+  {
+    id: 'up-gk-prehistory-mahajanapadas-inc',
+    title: 'Prehistoric Sites, 8 Mahajanapadas, Buddhist-Jain Circuit & 9 UP Congress Sessions',
+    hindiTitle: 'प्रागैतिहासिक स्थल, यूपी के 8 महाजनपद, बौद्ध-जैन परिपथ एवं 9 कांग्रेस अधिवेशन',
+    category: 'History & Freedom Movement',
+    content: 'From Belan Valley, Chopani Mando (Mesolithic–Neolithic transition) and Alamgirpur (easternmost Harappan site, Meerut) to 8 of the 16 Mahajanapadas and 9 crucial Indian National Congress sessions held across Allahabad, Lucknow, Varanasi, Kanpur and Meerut, Uttar Pradesh spans the full arc of Indian civilisation.',
+    hindiContent: 'बेलन घाटी, चोपनी मांडो (मध्य-नवपाषाण संक्रमण) और आलमगीरपुर (मेरठ, पूर्वी हड़प्पा स्थल) से लेकर 16 महाजनपदों में से 8 महाजनपद तथा 1888–1946 तक के 9 कांग्रेस अधिवेशनों तक उत्तर प्रदेश भारतीय इतिहास की रीढ़ रहा है।',
+    keyPoints: [
+      'Prehistoric UP: Belan Valley (Prayagraj–Mirzapur), Chopani Mando, Koldihwa-Mahagara (early rice cultivation), Alamgirpur (Meerut), Sringaverapura.',
+      '8 Mahajanapadas in UP: Kashi (Varanasi), Kosala (Shravasti/Ayodhya), Malla (Kushinara-Pava), Vatsa (Kaushambi), Chedi (Shuktimati), Panchala (Ahichchhatra-Kampilya), Surasena (Mathura), Kuru (Meerut-Delhi).',
+      'Buddhist Circuit: Sarnath (1st sermon), Kushinagar (Mahaparinirvana), Shravasti (Jetavana), Kapilavastu (Piprahwa/Siddharthnagar), Sankassa (Farrukhabad).',
+      'Jain Circuit: Ayodhya (Rishabhanatha), Varanasi (23rd Parshvanatha), Kaushambi (6th Padmaprabha).',
+      'Medieval Heritage: Jaunpur Sharqi Dynasty ("Shiraz-i-Hind", Atala Masjid); Agra founded by Sikandar Lodi (1504); Fatehpur Sikri (Akbar). Note: Nizamuddin Auliya shrine is in Delhi, Salim Chishti is in Fatehpur Sikri.',
+      '9 INC Sessions in UP: 1888 Allahabad (George Yule), 1892 Allahabad, 1899 Lucknow, 1905 Banaras (Gokhale), 1910 Allahabad, 1916 Lucknow Pact (A.C. Mazumdar), 1925 Kanpur (Sarojini Naidu — 1st Indian woman), 1936 Lucknow (Nehru), 1946 Meerut.'
+    ],
+    hindiKeyPoints: [
+      'प्रागैतिहासिक: बेलन घाटी, चोपनी मांडो (मध्य-नवपाषाण), कोल्डिहवा-महगड़ा (धान के प्रारंभिक साक्ष्य), आलमगीरपुर (मेरठ)।',
+      'यूपी के 8 महाजनपद: काशी (वाराणसी), कोसल (श्रावस्ती/अयोध्या), मल्ल (कुशीनारा-पावा), वत्स (कौशाम्बी), चेदि, पांचाल, शूरसेन (मथुरा), कुरु।',
+      'बौद्ध व जैन स्थल: सारनाथ (प्रथम उपदेश), कुशीनगर (महापरिनिर्वाण), श्रावस्ती (जेतवन), कपिलवस्तु (सिद्धार्थनगर), संकिसा (फर्रुखाबाद)। जैन: अयोध्या, काशी (पार्श्वनाथ), कौशाम्बी।',
+      'मध्यकालीन: जौनपुर शर्की राजवंश ("शिराज-ए-हिंद", अटाला मस्जिद), सिकंदर लोदी (आगरा 1504), फतेहपुर सीकरी (अकबर)।',
+      'कांग्रेस अधिवेशन (9 बार): 1888 इलाहाबाद (जॉर्ज यूल), 1905 बनारस (गोखले), 1916 लखनऊ समझौता, 1925 कानपुर (सरोजिनी नायडू), 1936 लखनऊ (नेहरू), 1946 मेरठ।'
+    ],
+    oneLiners: [
+      { en: 'Sarojini Naidu presided over the 1925 Kanpur Congress Session, becoming its first Indian woman president.', hi: 'सरोजिनी नायडू 1925 के कानपुर कांग्रेस अधिवेशन की अध्यक्ष बनीं (प्रथम भारतीय महिला अध्यक्ष)।' },
+      { en: 'Gupta-era brick temple is at Bhitargaon (Kanpur Dehat) and Dashavatara stone temple at Deogarh (Lalitpur).', hi: 'गुप्तकालीन ईंटों का मंदिर भीतरगांव (कानपुर देहात) में तथा दशावतार मंदिर देवगढ़ (ललितपुर) में स्थित है।' }
+    ],
+    flashcards: [
+      {
+        front: 'Which UP city was celebrated as "Shiraz-i-Hind" under the Sharqi Dynasty?',
+        back: 'Jaunpur (famous for Atala Masjid & Lal Darwaza Masjid).',
+        hindiFront: 'शर्की शासनकाल में किस शहर को "शिराज-ए-हिंद" कहा जाता था?',
+        hindiBack: 'जौनपुर (अटाला मस्जिद व लाल दरवाजा मस्जिद हेतु प्रसिद्ध)।'
+      }
+    ]
+  },
+  {
+    id: 'up-gk-admin-budget-2026',
+    title: 'UP Administration, Legislature, State Symbols & UP Budget 2026–27',
+    hindiTitle: 'उत्तर प्रदेश प्रशासन, विधानमंडल, राजकीय प्रतीक एवं यूपी बजट 2026–27',
+    category: 'Administrative & Districts',
+    content: 'Uttar Pradesh operates a bicameral legislature across 18 divisions and 75 districts, with a landmark UP Budget 2026–27 size of ₹9,12,696.35 crore targeting 3.0% of GSDP fiscal deficit and ₹2,48,225.80 crore capital expenditure.',
+    hindiContent: 'उत्तर प्रदेश में 18 मंडल और 75 जिले हैं तथा द्विसदनात्मक विधानमंडल कार्यरत है। यूपी बजट 2026–27 का कुल आकार ₹9,12,696.35 करोड़ रखा गया है जिसमें पूंजीगत व्यय ₹2,48,225.80 करोड़ और राजकोषीय घाटा GSDP का 3% है।',
+    keyPoints: [
+      'Legislature & Seats: 18 Divisions, 75 Districts, Vidhan Sabha = 403 elected, Vidhan Parishad = 100, Lok Sabha = 80, Rajya Sabha = 31, Nagar Nigam = 17.',
+      'High Court: Allahabad High Court (Prayagraj, established 1866) with its permanent Bench at Lucknow.',
+      '7 Nepal Border Districts (West → East): Pi-La-Ba-Sha-Ba-Si-Ma (Pilibhit, Lakhimpur Kheri, Bahraich, Shravasti, Balrampur, Siddharthnagar, Maharajganj).',
+      'Sonbhadra touches 4 states (MP, Chhattisgarh, Jharkhand, Bihar); Lalitpur is surrounded on 3 sides by Madhya Pradesh.',
+      'UP Budget 2026–27 (BE): Total Budget ₹9,12,696.35 cr; Capex ₹2,48,225.80 cr; Capital Outlay ₹1,77,744.12 cr; New Schemes ₹43,565.33 cr; GSDP ~₹39.8L cr; FD 3.0% of GSDP.'
+    ],
+    hindiKeyPoints: [
+      'प्रशासन व सीटें: 18 मंडल, 75 जिले, विधानसभा 403, विधान परिषद 100, लोकसभा 80, राज्यसभा 31, नगर निगम 17।',
+      'उच्च न्यायालय: इलाहाबाद हाईकोर्ट (स्थापना 1866, प्रयागराज) और लखनऊ खंडपीठ।',
+      'नेपाल सीमा से लगे 7 जिले (पश्चिम से पूर्व): पीलीभीत → लखीमपुर खीरी → बहराइच → श्रावस्ती → बलरामपुर → सिद्धार्थनगर → महराजगंज।',
+      'सोनभद्र देश का एकमात्र जिला है जो 4 राज्यों (MP, छत्तीसगढ़, झारखंड, बिहार) को स्पर्श करता है।',
+      'यूपी बजट 2026–27: कुल आकार ₹9,12,696.35 करोड़, पूंजीगत व्यय ₹2,48,225.80 करोड़, पूंजीगत परिव्यय ₹1,77,744.12 करोड़, नई योजनाएं ₹43,565.33 करोड़, राजकोषीय घाटा 3%।'
+    ],
+    oneLiners: [
+      { en: 'Extreme districts of UP: North = Saharanpur, South = Sonbhadra, East = Ballia, West = Shamli.', hi: 'यूपी के चरम जिले: उत्तर = सहारनपुर, दक्षिण = सोनभद्र, पूर्व = बलिया, पश्चिम = शामली।' },
+      { en: 'UP borders 8 Indian states + 1 UT (NCT Delhi) + 1 country (Nepal).', hi: 'उत्तर प्रदेश की सीमा 8 राज्यों + 1 केंद्र शासित प्रदेश (दिल्ली) + नेपाल (अंतरराष्ट्रीय) से लगती है।' }
+    ],
+    flashcards: [
+      {
+        front: 'What is the Total Budget size and Fiscal Deficit target in UP Budget 2026–27?',
+        back: 'Total Budget ₹9,12,696.35 crore; Fiscal Deficit 3.0% of GSDP (~₹39.8 lakh cr).',
+        hindiFront: 'उत्तर प्रदेश बजट 2026–27 का कुल आकार और राजकोषीय घाटा लक्ष्य कितना है?',
+        hindiBack: 'कुल बजट ₹9,12,696.35 करोड़; राजकोषीय घाटा GSDP का 3.0%।'
+      }
+    ]
+  },
+  {
+    id: 'up-gk-agro-soils-ramsar-2026',
+    title: 'UP 9 Agro-Climatic Zones, 6 Local Soils, 4 Tiger Reserves & 14 Ramsar Wetlands (Oct 2026)',
+    hindiTitle: 'यूपी के 9 कृषि-जलवायु क्षेत्र, 6 स्थानीय मृदाएं, 4 टाइगर रिजर्व व 14 रामसर स्थल (अक्टूबर 2026)',
+    category: 'Geography, Rivers & Wildlife',
+    content: 'Updated with the 15 October 2026 PIB milestone taking Uttar Pradesh’s Ramsar wetland count from 10 to 14 (including Surha Tal Ballia, Shekha Jheel Aligarh, Patna Bird Sanctuary Etah, and Sauj Jheel Mainpuri), alongside UP’s 4 Tiger Reserves, 9 Agro-Climatic Zones, and 6 distinct soil types.',
+    hindiContent: '15 अक्टूबर 2026 की आधिकारिक PIB घोषणा के बाद उत्तर प्रदेश में रामसर आर्द्रभूमियों की कुल संख्या 14 हो गई है (सौज झील मैनपुरी नवीनतम)। प्रदेश में 4 टाइगर रिजर्व, 9 कृषि-जलवायु क्षेत्र और विशिष्ट क्षेत्रीय मृदाएं हैं।',
+    keyPoints: [
+      '4 Tiger Reserves in UP: Dudhwa (Lakhimpur Kheri), Pilibhit, Amangarh (Bijnor), Ranipur (Chitrakoot). (Kaziranga is in Assam!).',
+      'All 14 UP Ramsar Wetlands (Oct 2026): Upper Ganga, Nawabganj (Unnao), Sarsai Nawar (Etawah), Sandi (Hardoi), Samaspur (Raebareli), Parvati Arga (Gonda), Saman (Mainpuri), Sur Sarovar (Agra), Haiderpur (Muzaffarnagar-Bijnor), Bakhira (Sant Kabir Nagar), Patna BS (Etah), Shekha Jheel (Aligarh), Surha Tal (Ballia — India’s 100th), Sauj Jheel (Mainpuri).',
+      'UP Local Soils: Bhur (sandy western tracts), Usar/Reh (saline-alkaline), Mar (black clayey Bundelkhand), Kabar (heavy dark clayey), Parwa (light brownish-red), Rakar (coarse gravelly upland).',
+      'ISFR 2023 UP Forest Cover: 15,045.80 km² (~6.24% of geographical area); Chandra Prabha WLS (Chandauli, 1957).',
+      '9 Agro-Climatic Zones: Tarai, Western Plain, Mid-Western Plain, SW Semi-Arid, Central Plain, Bundelkhand, NE Plain, Eastern Plain, Vindhyan.'
+    ],
+    hindiKeyPoints: [
+      '4 टाइगर रिजर्व: दुधवा (खीरी), पीलीभीत, अमानगढ़ (बिजनौर), रानीपुर (चित्रकूट)।',
+      '14 रामसर आर्द्रभूमियां (अक्टूबर 2026 तक): ऊपरी गंगा, नवाबगंज, सरसई नावर, सांडी, समसपुर, पार्वती अरगा, समन, सूर सरोवर, हैदरपुर, बखिरा, पटना पक्षी विहार (एटा), शेखा झील (अलीगढ़), सुरहा ताल (बलिया — 100वां स्थल), सौज झील (मैनपुरी)।',
+      'स्थानीय मृदाएं: भूर (बलुई), ऊसर/रेह (लवणीय-क्षारीय), मार व काबर (काली/चिकनी बुंदेलखंड), परवा, राकर।',
+      'ISFR 2023 वनावरण: 15,045.80 वर्ग किमी (~6.24%); चंद्रप्रभा अभयारण्य (चंदौली, 1957)।',
+      '9 कृषि-जलवायु क्षेत्र: तराई, पश्चिमी मैदान, मध्य-पश्चिमी, दक्षिण-पश्चिमी अर्ध-शुष्क, मध्य मैदान, बुंदेलखंड, उत्तर-पूर्वी, पूर्वी व विंध्य क्षेत्र।'
+    ],
+    oneLiners: [
+      { en: 'Sauj Jheel (Mainpuri) pushed UP’s Ramsar wetland count to 14 as of October 2026.', hi: 'अक्टूबर 2026 में सौज झील (मैनपुरी) के जुड़ने से उत्तर प्रदेश में रामसर स्थलों की संख्या 14 हो गई।' },
+      { en: 'Surha Tal (Jai Prakash Narayan Bird Sanctuary, Ballia) was designated as India’s 100th Ramsar site.', hi: 'बलिया का सुरहा ताल (जयप्रकाश नारायण पक्षी अभयारण्य) भारत का 100वां रामसर स्थल बना।' }
+    ],
+    flashcards: [
+      {
+        front: 'Name all 4 notified Tiger Reserves of Uttar Pradesh.',
+        back: 'Dudhwa (Kheri), Pilibhit, Amangarh (Bijnor) & Ranipur (Chitrakoot).',
+        hindiFront: 'उत्तर प्रदेश के सभी 4 टाइगर रिजर्व के नाम बताएं।',
+        hindiBack: 'दुधवा (लखीमपुर खीरी), पीलीभीत, अमानगढ़ (बिजनौर) और रानीपुर (चित्रकूट)।'
+      }
+    ]
+  },
+  {
+    id: 'up-gk-odop-corridors-institutes',
+    title: 'ODOP, GI Tags, 6 Defence Corridor Nodes, Expressways & Research Institutes',
+    hindiTitle: 'ODOP उत्पाद, GI टैग, 6 रक्षा गलियारा नोड, एक्सप्रेसवे व प्रमुख शोध संस्थान',
+    category: 'Economy & Agriculture',
+    content: 'Comprehensive infrastructure and institutional map of Uttar Pradesh: 6 Defence Industrial Corridor nodes, 5+ major expressways, NCR/NER Railway Zones, Narora nuclear & Sonbhadra thermal hub, GI/ODOP clusters, and national research institutes (clarifying CIRG vs NDRI).',
+    hindiContent: 'उत्तर प्रदेश का औद्योगिक एवं संस्थागत मानचित्र: 6 रक्षा औद्योगिक गलियारा नोड, प्रमुख एक्सप्रेसवे, रेलवे जोन मुख्यालय (NCR प्रयागराज, NER गोरखपुर), नरौरा परमाणु केंद्र, ODOP उत्पाद तथा प्रमुख कृषि व पशु शोध संस्थान।',
+    keyPoints: [
+      'UP Defence Corridor (6 Nodes): Aligarh, Agra, Jhansi, Chitrakoot, Kanpur, Lucknow.',
+      'ODOP & GI Icons: Varanasi (Banarasi brocade/silk), Lucknow (Chikankari & Malihabadi Dusseheri), Siddharthnagar (Kala Namak Rice), Kannauj (Attar/Perfume), Moradabad (Brassware), Bhadohi (Carpets), Firozabad (Glassware), Azamgarh Nizamabad (Black Pottery), Saharanpur (Wood carving), Meerut (Scissors).',
+      'Research Institutes: IIVR (Varanasi), IIPR Pulses (Kanpur), IVRI Veterinary (Izatnagar Bareilly), CIRG Goats (Makhdoom Mathura), IISR & CISH (Lucknow). Trap Alert: NDRI Dairy is at Karnal (Haryana), NOT Mathura!',
+      'Power & Minerals: Narora Atomic Power (Bulandshahr); Obra/Anpara/Rihand Thermal + Coal/Limestone (Sonbhadra); Silica sand (Prayagraj).',
+      'Transport: North Central Railway HQ = Prayagraj; North Eastern Railway HQ = Gorakhpur; NW-1 = Prayagraj–Haldia (1,620 km); Dadri = Eastern/Western DFC junction.'
+    ],
+    hindiKeyPoints: [
+      'यूपी रक्षा औद्योगिक गलियारा (6 नोड): अलीगढ़, आगरा, झाँसी, चित्रकूट, कानपुर, लखनऊ।',
+      'प्रमुख ODOP/GI: वाराणसी (रेशम), लखनऊ (चिकनकारी/मलिहाबादी आम), सिद्धार्थनगर (काला नमक चावल), कन्नौज (इत्र), मुरादाबाद (पीतल), भदोही (कालीन), फिरोजाबाद (कांच), निजामाबाद आजमगढ़ (ब्लैक पॉटरी)।',
+      'प्रमुख संस्थान: IIVR (वाराणसी), IIPR दलहन (कानपुर), IVRI (इज्जतनगर बरेली), CIRG बकरी (मखदूम मथुरा), IISR व CISH (लखनऊ)। सावधानी: NDRI करनाल (हरियाणा) में है।',
+      'ऊर्जा व खनिज: नरौरा परमाणु संयंत्र (बुलंदशहर); ओबरा/अनपरा/रिहंद (सोनभद्र); कांच बालू (प्रयागराज)।',
+      'परिवहन: उत्तर मध्य रेलवे (प्रयागराज), पूर्वोत्तर रेलवे (गोरखपुर), NW-1 (प्रयागराज–हल्दिया 1,620 किमी)।'
+    ],
+    oneLiners: [
+      { en: 'National Dairy Research Institute (NDRI) is located at Karnal (Haryana), whereas Central Institute for Research on Goats (CIRG) is at Makhdoom, Mathura.', hi: 'राष्ट्रीय डेयरी अनुसंधान संस्थान (NDRI) करनाल (हरियाणा) में है, जबकि केंद्रीय बकरी अनुसंधान संस्थान (CIRG) मखदूम, मथुरा में है।' },
+      { en: 'The six nodes of UP Defence Industrial Corridor are Aligarh, Agra, Kanpur, Lucknow, Jhansi and Chitrakoot.', hi: 'यूपी डिफेंस इंडस्ट्रियल कॉरिडोर के 6 नोड अलीगढ़, आगरा, कानपुर, लखनऊ, झाँसी और चित्रकूट हैं।' }
+    ],
+    flashcards: [
+      {
+        front: 'Where are the headquarters of North Central Railway and North Eastern Railway in UP?',
+        back: 'North Central Railway = Prayagraj; North Eastern Railway = Gorakhpur.',
+        hindiFront: 'उत्तर मध्य रेलवे (NCR) और पूर्वोत्तर रेलवे (NER) का मुख्यालय कहाँ स्थित है?',
+        hindiBack: 'उत्तर मध्य रेलवे = प्रयागराज; पूर्वोत्तर रेलवे = गोरखपुर।'
+      }
+    ]
+  },
+  {
+    id: 'up-gk-major-schemes-2026',
+    title: '11 Flagship Uttar Pradesh State Welfare & Education Schemes',
+    hindiTitle: 'उत्तर प्रदेश की 11 प्रमुख राज्य कल्याणकारी एवं शैक्षणिक योजनाएं',
+    category: 'Major UP Schemes',
+    content: 'Detailed examination matrix of UP state schemes covering girl child welfare, youth entrepreneurship (CM-YUVA / MYUVA 2024), free competitive coaching (Abhyudaya 2021), school infrastructure (Project Alankar), FLN (NIPUN Bharat UP), dairy (Nand Baba Mission), and artisans (Vishwakarma Shram Samman).',
+    hindiContent: 'यूपी की प्रमुख सरकारी योजनाओं का परीक्षा-केंद्रित संग्रह: कन्या सुमंगला (2019), सामूहिक विवाह (2017), अभ्युदय (2021), मुख्यमंत्री युवा उद्यमी विकास अभियान MYUVA (2024), नंद बाबा दुग्ध मिशन, प्रोजेक्ट अलंकार व निपुण भारत यूपी।',
+    keyPoints: [
+      'Mukhyamantri Kanya Sumangala Yojana (2019): Staged conditional financial assistance for girl child from birth to higher education.',
+      'Mukhyamantri Abhyudaya Yojana (2021): Free coaching, mentoring, and study material for UPSC/PCS/NEET/JEE/teaching aspirants.',
+      'Mukhyamantri Yuva Udyami Vikas Abhiyan — MYUVA (2024): Interest-free/collateral-free micro-enterprise loan support for young entrepreneurs.',
+      'Swami Vivekananda Yuva Sashaktikaran Yojana (2021): Tablet/smartphone distribution for college students’ digital empowerment.',
+      'Project Alankar (Secondary schools infrastructure renovation) & NIPUN Bharat UP (Foundational Literacy & Numeracy by Grade 3).',
+      'Nand Baba Milk Mission (2022–23) · Vishwakarma Shram Samman (2018 artisan toolkits) · Pandit Deendayal Kisan Samriddhi Yojana (Usar reclamation).'
+    ],
+    hindiKeyPoints: [
+      'मुख्यमंत्री कन्या सुमंगला योजना (2019): जन्म से उच्च शिक्षा तक विभिन्न चरणों में सशर्त आर्थिक सहायता।',
+      'मुख्यमंत्री अभ्युदय योजना (2021): प्रतियोगी परीक्षाओं हेतु निःशुल्क कोचिंग व मार्गदर्शन।',
+      'मुख्यमंत्री युवा उद्यमी विकास अभियान (MYUVA, 2024): युवा उद्यमियों को ब्याज-मुक्त एवं गारंटी-मुक्त ऋण सहायता।',
+      'स्वामी विवेकानंद युवा सशक्तिकरण योजना (2021): छात्रों को डिजिटल शिक्षा हेतु टैबलेट/स्मार्टफोन वितरण।',
+      'प्रोजेक्ट अलंकार (माध्यमिक विद्यालय कायाकल्प) एवं निपुण भारत यूपी (कक्षा 3 तक FLN लक्ष्य)।',
+      'नंद बाबा दुग्ध मिशन (2022–23), विश्वकर्मा श्रम सम्मान (2018), मुख्यमंत्री सामूहिक विवाह योजना (2017)।'
+    ],
+    oneLiners: [
+      { en: 'PM Ujjwala Yojana was launched nationally from Ballia (UP, 1 May 2016) and PM-KISAN from Gorakhpur (UP, 24 Feb 2019).', hi: 'पीएम उज्ज्वला योजना बलिया (1 मई 2016) तथा पीएम-किसान सम्मान निधि गोरखपुर (24 फरवरी 2019) से प्रारंभ हुई थी।' },
+      { en: 'MYUVA (2024) provides interest-free micro-enterprise financing to Uttar Pradesh youth.', hi: 'MYUVA (2024) उत्तर प्रदेश के युवाओं को सूक्ष्म उद्यम स्थापना हेतु ब्याज-मुक्त सहायता प्रदान करती है।' }
+    ],
+    flashcards: [
+      {
+        front: 'Distinguish between Project Alankar and PM SHRI in Uttar Pradesh.',
+        back: 'Project Alankar is UP State Government’s secondary school infrastructure renovation scheme; PM SHRI is the Central scheme upgrading exemplar NEP 2020 schools.',
+        hindiFront: 'प्रोजेक्ट अलंकार और पीएम श्री (PM SHRI) में क्या अंतर है?',
+        hindiBack: 'प्रोजेक्ट अलंकार यूपी सरकार की राजकीय माध्यमिक विद्यालय अवसंरचना सुधार योजना है, जबकि PM SHRI केंद्र सरकार की आदर्श NEP विद्यालय योजना है।'
+      }
+    ]
   }
 ];

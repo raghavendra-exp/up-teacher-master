@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import {
   Clock,
   ExternalLink,
@@ -9,18 +10,42 @@ import {
   HelpCircle,
   RefreshCw,
   GitBranch,
-  ShieldCheck
+  ShieldCheck,
+  Calendar,
+  TrendingUp,
+  ListChecks,
+  ArrowRight
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { CURRENT_AFFAIRS_DATA } from '../data/current-affairs';
+import {
+  CA_TIMELINE_EVENTS,
+  CA_RBI_TRACKER,
+  CA_WHOS_WHO,
+  CA_INDICES_2026,
+  CA_DEC_SNAPSHOT,
+  CA_ONE_LINERS
+} from '../data/current-affairs-extras';
 import { SubjectBreadcrumbs } from '../components/SubjectBreadcrumbs';
 
 export const CurrentAffairsPage: React.FC = () => {
   const { language } = useApp();
+  const [viewTab, setViewTab] = useState<'articles' | 'timeline' | 'trackers' | 'oneliners'>('articles');
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [selectedAnswers, setSelectedAnswers] = useState<Record<string, number>>({});
 
-  const categories = ['All', 'Education', 'Government Schemes', 'Environment', 'India', 'Uttar Pradesh'];
+  const categories = [
+    'All',
+    'Education',
+    'Government Schemes',
+    'Economy',
+    'Appointments',
+    'Awards',
+    'Science & Tech',
+    'Environment',
+    'India',
+    'Uttar Pradesh'
+  ];
 
   const filteredArticles = CURRENT_AFFAIRS_DATA.filter(
     art => selectedCategory === 'All' || art.category === selectedCategory
@@ -79,24 +104,76 @@ export const CurrentAffairsPage: React.FC = () => {
         </div>
       </div>
 
-      {/* Category Filter Pills */}
-      <div className="flex items-center gap-2 overflow-x-auto pb-2 border-b border-slate-200 dark:border-slate-800 no-scrollbar">
-        {categories.map(cat => (
+      {/* Mode Tabs + Category Filter Pills */}
+      <div className="flex flex-wrap items-center justify-between gap-3 bg-slate-50 dark:bg-slate-800/50 p-2 rounded-2xl border border-slate-200 dark:border-slate-800">
+        <div className="flex flex-wrap items-center gap-1.5">
           <button
-            key={cat}
-            onClick={() => setSelectedCategory(cat)}
-            className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-colors cursor-pointer ${
-              selectedCategory === cat
-                ? 'bg-amber-600 text-white shadow-xs'
-                : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-amber-400'
+            onClick={() => setViewTab('articles')}
+            className={`px-3.5 py-2 rounded-xl text-xs font-bold flex items-center gap-1.5 cursor-pointer transition-all ${
+              viewTab === 'articles' ? 'bg-amber-600 text-white shadow-xs' : 'text-slate-600 dark:text-slate-300 hover:bg-white dark:hover:bg-slate-800'
             }`}
           >
-            {cat}
+            <BookOpen className="w-3.5 h-3.5" />
+            <span>{language === 'hi' ? 'लेख एवं सारांश' : 'Curated Digests'}</span>
           </button>
-        ))}
+          <button
+            onClick={() => setViewTab('timeline')}
+            className={`px-3.5 py-2 rounded-xl text-xs font-bold flex items-center gap-1.5 cursor-pointer transition-all ${
+              viewTab === 'timeline' ? 'bg-amber-600 text-white shadow-xs' : 'text-slate-600 dark:text-slate-300 hover:bg-white dark:hover:bg-slate-800'
+            }`}
+          >
+            <Calendar className="w-3.5 h-3.5" />
+            <span>{language === 'hi' ? 'जून 2025–दिसं 2026 टाइमलाइन' : 'Timeline & Dec 2026 Snapshot'}</span>
+          </button>
+          <button
+            onClick={() => setViewTab('trackers')}
+            className={`px-3.5 py-2 rounded-xl text-xs font-bold flex items-center gap-1.5 cursor-pointer transition-all ${
+              viewTab === 'trackers' ? 'bg-amber-600 text-white shadow-xs' : 'text-slate-600 dark:text-slate-300 hover:bg-white dark:hover:bg-slate-800'
+            }`}
+          >
+            <TrendingUp className="w-3.5 h-3.5" />
+            <span>{language === 'hi' ? 'RBI दरें, Who’s Who व सूचकांक' : 'RBI Tracker, Who’s Who & Indices'}</span>
+          </button>
+          <button
+            onClick={() => setViewTab('oneliners')}
+            className={`px-3.5 py-2 rounded-xl text-xs font-bold flex items-center gap-1.5 cursor-pointer transition-all ${
+              viewTab === 'oneliners' ? 'bg-amber-600 text-white shadow-xs' : 'text-slate-600 dark:text-slate-300 hover:bg-white dark:hover:bg-slate-800'
+            }`}
+          >
+            <ListChecks className="w-3.5 h-3.5" />
+            <span>{language === 'hi' ? '111 त्वरित वन-लाइनर्स' : '111 Rapid One-Liners'}</span>
+          </button>
+        </div>
+
+        <Link
+          to="/practice?subject=Current%20Affairs&mode=all"
+          className="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center gap-1.5"
+        >
+          <span>Practice 90 CA MCQs</span>
+          <ArrowRight className="w-3.5 h-3.5" />
+        </Link>
       </div>
 
-      {/* Current Affairs Articles Feed */}
+      {viewTab === 'articles' && (
+        <>
+          {/* Category Filter Pills */}
+          <div className="flex items-center gap-2 overflow-x-auto pb-2 border-b border-slate-200 dark:border-slate-800 no-scrollbar">
+            {categories.map(cat => (
+              <button
+                key={cat}
+                onClick={() => setSelectedCategory(cat)}
+                className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-colors cursor-pointer ${
+                  selectedCategory === cat
+                    ? 'bg-amber-600 text-white shadow-xs'
+                    : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-amber-400'
+                }`}
+              >
+                {cat}
+              </button>
+            ))}
+          </div>
+
+          {/* Current Affairs Articles Feed */}
       <div className="space-y-6">
         {filteredArticles.map(art => (
           <article
@@ -225,6 +302,140 @@ export const CurrentAffairsPage: React.FC = () => {
           </article>
         ))}
       </div>
+        </>
+      )}
+
+      {/* TAB 2: TIMELINE & DEC 2026 SNAPSHOT */}
+      {viewTab === 'timeline' && (
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <div className="lg:col-span-2 bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 space-y-4">
+            <h2 className="text-xl font-black text-slate-900 dark:text-white flex items-center gap-2">
+              <Calendar className="w-5 h-5 text-amber-500" />
+              <span>Month-wise Big Events (Jun 2025 – 13 Dec 2026)</span>
+            </h2>
+            <div className="space-y-2.5">
+              {CA_TIMELINE_EVENTS.map((item, idx) => (
+                <div key={idx} className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 flex flex-col sm:flex-row gap-2 sm:gap-4 text-xs">
+                  <span className="px-2.5 py-1 rounded-xl bg-amber-600 text-white font-bold h-fit shrink-0 text-center min-w-[95px]">
+                    {item.month}
+                  </span>
+                  <p className="text-slate-700 dark:text-slate-200 leading-relaxed">{item.events}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="bg-amber-50/60 dark:bg-amber-950/20 rounded-3xl p-6 border border-amber-200 dark:border-amber-900/40 space-y-3 h-fit">
+            <h3 className="font-black text-base text-amber-900 dark:text-amber-200 flex items-center gap-2">
+              <Sparkles className="w-4 h-4 text-amber-600" />
+              <span>December 2026 Latest Snapshot</span>
+            </h3>
+            <ul className="space-y-2 text-xs text-slate-800 dark:text-slate-200">
+              {CA_DEC_SNAPSHOT.map((s, idx) => (
+                <li key={idx} className="p-2.5 rounded-xl bg-white/80 dark:bg-slate-900/70 flex items-start gap-2">
+                  <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                  <span>{s}</span>
+                </li>
+              ))}
+            </ul>
+            <Link
+              to="/notes/current-affairs-jun2025-dec2026"
+              className="w-full py-2.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold flex items-center justify-center gap-1.5"
+            >
+              <span>Open Full CA Compendium</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </Link>
+          </div>
+        </div>
+      )}
+
+      {/* TAB 3: RBI REPO TRACKER, WHO'S WHO & GLOBAL INDICES 2026 */}
+      {viewTab === 'trackers' && (
+        <div className="space-y-6">
+          {/* RBI Repo Rate Tracker */}
+          <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 space-y-4">
+            <h2 className="text-lg sm:text-xl font-black text-slate-900 dark:text-white flex items-center gap-2">
+              <TrendingUp className="w-5 h-5 text-amber-500" />
+              <span>RBI Policy Repo Rate Tracker (Jun 2025 – 4 Dec 2026)</span>
+            </h2>
+            <div className="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-800">
+              <table className="w-full text-left text-xs">
+                <thead className="bg-slate-100 dark:bg-slate-800">
+                  <tr>
+                    <th className="p-3 font-bold">Date / Policy</th>
+                    <th className="p-3 font-bold">MPC Action</th>
+                    <th className="p-3 font-bold">Repo Rate</th>
+                    <th className="p-3 font-bold">Key Monetary Notes</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
+                  {CA_RBI_TRACKER.map((r, i) => (
+                    <tr key={i} className="odd:bg-white even:bg-slate-50/70 dark:odd:bg-slate-900 dark:even:bg-slate-800/40">
+                      <td className="p-3 font-bold text-slate-900 dark:text-white">{r.date}</td>
+                      <td className="p-3 font-semibold text-amber-700 dark:text-amber-400">{r.action}</td>
+                      <td className="p-3 font-mono font-black">{r.repoRate}</td>
+                      <td className="p-3 text-slate-600 dark:text-slate-300">{r.note}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            {/* Global Indices 2026 */}
+            <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200 dark:border-slate-800 space-y-3">
+              <h3 className="font-black text-base text-slate-900 dark:text-white">India in Global Indices 2026</h3>
+              <div className="space-y-2.5">
+                {CA_INDICES_2026.map((idxRow, i) => (
+                  <div key={i} className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700 text-xs space-y-1">
+                    <div className="font-bold text-slate-900 dark:text-white">{idxRow.indexName}</div>
+                    <div className="font-black text-amber-700 dark:text-amber-400">{idxRow.india2026}</div>
+                    <div className="text-[11px] text-slate-500">Memory Cue: {idxRow.memoryCue}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Who's Who */}
+            <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200 dark:border-slate-800 space-y-3">
+              <h3 className="font-black text-base text-slate-900 dark:text-white">Who’s Who: Constitutional & Key Posts (Dec 2026)</h3>
+              <div className="space-y-2">
+                {CA_WHOS_WHO.map((w, i) => (
+                  <div key={i} className="p-3 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700 text-xs">
+                    <div className="text-[10px] font-bold uppercase text-amber-600 dark:text-amber-400">{w.office}</div>
+                    <div className="font-black text-slate-900 dark:text-white mt-0.5">{w.incumbent}</div>
+                    <div className="text-[11px] text-slate-500 dark:text-slate-400">{w.note}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* TAB 4: 111 RAPID ONE-LINERS */}
+      {viewTab === 'oneliners' && (
+        <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-800 space-y-4">
+          <div className="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-3">
+            <h2 className="text-lg sm:text-xl font-black text-slate-900 dark:text-white flex items-center gap-2">
+              <ListChecks className="w-5 h-5 text-amber-500" />
+              <span>111 One-Liners Rapid Revision (Jun 2025 – 13 Dec 2026)</span>
+            </h2>
+            <span className="text-xs font-bold text-slate-400">{CA_ONE_LINERS.length} High-Yield Facts</span>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+            {CA_ONE_LINERS.map((ol) => (
+              <div key={ol.id} className="p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700 flex items-start gap-3 text-xs">
+                <span className="w-6 h-6 rounded-lg bg-amber-600 text-white font-bold flex items-center justify-center shrink-0">
+                  {ol.id}
+                </span>
+                <p className="text-slate-800 dark:text-slate-100 font-medium leading-relaxed">{ol.text}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
     </div>
   );
 };

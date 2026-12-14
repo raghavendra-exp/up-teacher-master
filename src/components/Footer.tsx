@@ -76,14 +76,20 @@ export const Footer: React.FC = () => {
             </h4>
             <ul className="space-y-2 text-xs text-slate-400">
               <li>
-                <Link to="/books" className="hover:text-amber-400 transition-colors flex items-center gap-1.5 text-amber-300 font-medium">
+                <Link to="/notes" className="hover:text-amber-400 transition-colors flex items-center gap-1.5 text-amber-300 font-medium">
+                  <Sparkles className="w-3.5 h-3.5" />
+                  <span>{language === 'hi' ? 'मास्टर नोट्स व 12 TGT गणित यूनिट' : 'Master Compendiums & Notes'}</span>
+                </Link>
+              </li>
+              <li>
+                <Link to="/books" className="hover:text-amber-400 transition-colors flex items-center gap-1.5 font-medium">
                   <BookOpen className="w-3.5 h-3.5" />
                   <span>{language === 'hi' ? 'एनसीईआरटी पुस्तकें (सरल लिंक)' : 'NCERT Direct Links'}</span>
                 </Link>
               </li>
               <li>
                 <Link to="/practice" className="hover:text-amber-400 transition-colors">
-                  {language === 'hi' ? '1,000+ वस्तुनिष्ठ प्रश्न अभ्यास' : '1,000+ Question Practice Bank'}
+                  {language === 'hi' ? '1,800+ वस्तुनिष्ठ प्रश्न अभ्यास' : '1,800+ Question Practice Bank'}
                 </Link>
               </li>
               <li>

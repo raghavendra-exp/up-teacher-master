@@ -65,8 +65,8 @@ export const HomePage: React.FC = () => {
 
           <p className="text-base sm:text-lg text-amber-100/90 font-medium leading-relaxed max-w-2xl">
             {language === 'hi'
-              ? 'उत्तर प्रदेश प्राथमिक सहायक अध्यापक (सुपर टीईटी) एवं यूपी टीजीटी की संपूर्ण एवं समर्पित तैयारी का आधुनिक डिजिटल मंच। 1,100+ प्रश्न, आधिकारिक पाठ्यक्रम, एनसीईआरटी लिंक्स और शून्य-से-शिखर अध्ययन मार्ग।'
-              : 'The complete self-study preparation platform for UP Primary Assistant Teacher (Super TET) and UP TGT exams. Featuring 1,100+ original practice items, official syllabi, direct NCERT links, and an 8-level mastery pathway.'}
+              ? `उत्तर प्रदेश प्राथमिक सहायक अध्यापक (सुपर टीईटी) एवं यूपी टीजीटी की संपूर्ण एवं समर्पित तैयारी का आधुनिक डिजिटल मंच। ${totalQuestionsCount}+ प्रश्न, 9 मास्टर संग्रह, 12 TGT गणित यूनिट, एनसीईआरटी लिंक्स और शून्य-से-शिखर अध्ययन मार्ग।`
+              : `The complete self-study preparation platform for UP Primary Assistant Teacher (Super TET) and UP TGT exams. Featuring ${totalQuestionsCount}+ practice items, 9 Master Compendiums, 12 TGT Maths Units, direct NCERT links, and an 8-level mastery pathway.`}
           </p>
 
           {/* Interactive Search Box */}
@@ -586,6 +586,35 @@ export const HomePage: React.FC = () => {
         </div>
       </section>
 
+      {/* Featured 2026 Master Notes & Compendiums Spotlight */}
+      <section className="bg-slate-900 dark:bg-slate-900/90 border border-slate-800 rounded-3xl p-5 sm:p-6 text-white flex flex-col lg:flex-row lg:items-center justify-between gap-4 shadow-md">
+        <div className="space-y-1">
+          <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-300 text-[10px] font-bold uppercase">
+            <Sparkles className="w-3 h-3" />
+            <span>{language === 'hi' ? 'नवीनतम 2026 मास्टर संकलन' : 'New 2026 Master Knowledge Hub'}</span>
+          </div>
+          <h3 className="text-base sm:text-lg font-black">
+            {language === 'hi'
+              ? '9 GS व विषय मास्टर संग्रह + UP TGT गणित (12 यूनिट्स) + द्विभाषी व्याकरण कार्यपुस्तिका'
+              : '9 GS & Subject Compendiums + UP TGT Maths (12 Units) + Bilingual Grammar Workbook'}
+          </h3>
+        </div>
+        <div className="flex flex-wrap gap-2">
+          <Link to="/notes" className="px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-bold flex items-center gap-1.5">
+            <span>9 GS Compendiums</span>
+            <ChevronRight className="w-3.5 h-3.5" />
+          </Link>
+          <Link to="/notes?tab=tgt-maths" className="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold flex items-center gap-1.5">
+            <span>12 TGT Maths Units (360 MCQs)</span>
+            <ChevronRight className="w-3.5 h-3.5" />
+          </Link>
+          <Link to="/notes?tab=grammar" className="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold flex items-center gap-1.5">
+            <span>Grammar Workbook</span>
+            <ChevronRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+      </section>
+
       {/* Quick Action Hub: Daily Practice, Current Affairs, Mock Test, Books */}
       <section className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
         {/* Practice Module */}
@@ -602,8 +631,8 @@ export const HomePage: React.FC = () => {
             </h4>
             <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
               {language === 'hi'
-                ? '1,100+ विषयवार प्रश्नों से त्वरित 10 या 25 प्रश्नों का अभ्यास सेट लगाएं।'
-                : 'Launch a quick 10 or 25 question topical drill with instant explanations.'}
+                ? `${totalQuestionsCount}+ विषयवार प्रश्नों से त्वरित 15 या संपूर्ण अभ्यास सेट लगाएं।`
+                : `Launch a quick 15 or full topical drill across ${totalQuestionsCount}+ questions with instant explanations.`}
             </p>
           </div>
           <div className="mt-4 text-xs font-semibold text-amber-600 flex items-center gap-1 group-hover:gap-2 transition-all">

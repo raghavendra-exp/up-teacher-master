@@ -1,18 +1,21 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Search, X, BookOpen, FileText, CheckCircle2, Bell, Lightbulb, ExternalLink, ArrowRight } from 'lucide-react';
+import { Search, X, BookOpen, FileText, CheckCircle2, Bell, Lightbulb, ExternalLink, ArrowRight, Sparkles } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { SUBJECTS_DATA } from '../data/subjects';
 import { BOOKS_DATA } from '../data/books';
 import { NOTIFICATIONS_DATA } from '../data/notifications';
 import { TIPS_DATA } from '../data/tips';
 import { CURRENT_AFFAIRS_DATA } from '../data/current-affairs';
+import { MASTER_COMPENDIUMS } from '../data/master-notes';
+import { TGT_MATHS_UNITS } from '../data/tgt-maths-units';
+import { GRAMMAR_WORKBOOK_DATA } from '../data/grammar-workbook';
 import rawQuestions from '../data/questions.json';
 import rawPyqs from '../data/pyqs.json';
 
 interface SearchResult {
   id: string;
-  type: 'Subject' | 'Book' | 'Question' | 'PYQ' | 'Current Affairs' | 'Notification' | 'Tip';
+  type: 'Subject' | 'Note' | 'Book' | 'Question' | 'PYQ' | 'Current Affairs' | 'Notification' | 'Tip';
   title: string;
   subtitle: string;
   route: string;
@@ -75,6 +78,59 @@ export const GlobalSearchModal: React.FC = () => {
           subtitle: `${sub.totalChapters} chapters • ${sub.recommendedNCERT}`,
           route: `/subjects/${sub.id}`,
           badge: sub.category
+        });
+      }
+    });
+
+    // 1.5 Master Compendiums, TGT Maths Units & Grammar Chapters
+    MASTER_COMPENDIUMS.forEach(comp => {
+      if (
+        comp.title.toLowerCase().includes(term) ||
+        comp.hindiTitle.toLowerCase().includes(term) ||
+        comp.subtitle.toLowerCase().includes(term) ||
+        comp.sections.some(s => s.title.toLowerCase().includes(term))
+      ) {
+        matches.push({
+          id: `comp-${comp.id}`,
+          type: 'Note',
+          title: language === 'hi' ? comp.hindiTitle : comp.title,
+          subtitle: `${comp.badge} • Master Compendium`,
+          route: `/notes/${comp.id}`,
+          badge: 'Master Notes'
+        });
+      }
+    });
+
+    TGT_MATHS_UNITS.forEach(unit => {
+      if (
+        unit.title.toLowerCase().includes(term) ||
+        `unit ${unit.unitNumber}`.includes(term) ||
+        unit.sections.some(s => s.title.toLowerCase().includes(term))
+      ) {
+        matches.push({
+          id: `mathu-${unit.id}`,
+          type: 'Note',
+          title: `UP TGT Maths Unit ${unit.unitNumber}: ${unit.title}`,
+          subtitle: `${unit.sections.length} sections • ${unit.mcqCount} MCQs & Cheat Sheet`,
+          route: `/notes?tab=tgt-maths&unit=${unit.unitNumber}`,
+          badge: 'TGT Maths'
+        });
+      }
+    });
+
+    GRAMMAR_WORKBOOK_DATA.chapters.forEach((ch, idx) => {
+      if (
+        ch.title.toLowerCase().includes(term) ||
+        ch.hindiTitle.toLowerCase().includes(term) ||
+        ch.summary.toLowerCase().includes(term)
+      ) {
+        matches.push({
+          id: `gram-${ch.id}`,
+          type: 'Note',
+          title: language === 'hi' ? ch.hindiTitle : ch.title,
+          subtitle: `${ch.number} • English ↔ Hindi Grammar Workbook`,
+          route: `/notes?tab=grammar&chapter=${idx}`,
+          badge: 'Grammar'
         });
       }
     });
@@ -291,6 +347,7 @@ export const GlobalSearchModal: React.FC = () => {
               <div className="flex items-start gap-3">
                 <div className="mt-1 p-2 bg-slate-100 dark:bg-slate-800 group-hover:bg-amber-100 dark:group-hover:bg-amber-900/50 rounded-lg text-amber-600 transition-colors shrink-0">
                   {res.type === 'Subject' && <BookOpen className="w-4 h-4" />}
+                  {res.type === 'Note' && <Sparkles className="w-4 h-4" />}
                   {res.type === 'Book' && <FileText className="w-4 h-4" />}
                   {res.type === 'Question' && <CheckCircle2 className="w-4 h-4" />}
                   {res.type === 'PYQ' && <ExternalLink className="w-4 h-4" />}

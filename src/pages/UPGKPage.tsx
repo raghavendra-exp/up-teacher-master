@@ -12,14 +12,16 @@ import {
   Search,
   BookOpen
 } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { useApp } from '../context/AppContext';
 import { UP_GK_DATA } from '../data/up-gk';
+import { UPGK_COMPENDIUM } from '../data/compendiums/ict-gs-upgk';
 import { SubjectBreadcrumbs } from '../components/SubjectBreadcrumbs';
 
 export const UPGKPage: React.FC = () => {
   const { language } = useApp();
 
-  const [activeTab, setActiveTab] = useState<'topics' | 'oneliners' | 'flashcards'>('topics');
+  const [activeTab, setActiveTab] = useState<'topics' | 'oneliners' | 'flashcards' | 'traps'>('topics');
   const [selectedTopicId, setSelectedTopicId] = useState<string>(UP_GK_DATA[0].id);
   const [flippedCards, setFlippedCards] = useState<Record<number, boolean>>({});
 
@@ -99,6 +101,23 @@ export const UPGKPage: React.FC = () => {
           >
             {language === 'hi' ? 'स्मृति फ्लैशकार्ड्स (Flashcards)' : 'Interactive Flashcards'}
           </button>
+          <button
+            onClick={() => setActiveTab('traps')}
+            className={`px-4 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
+              activeTab === 'traps'
+                ? 'bg-amber-600 text-white shadow-xs'
+                : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200'
+            }`}
+          >
+            {language === 'hi' ? 'भ्रामक युग्म व अंतिम स्ट्रिप' : 'Confusing Pairs & 15-Min Strip'}
+          </button>
+          <Link
+            to="/practice?subject=General%20Knowledge&chapter=Uttar%20Pradesh%20Special%20GK%20Compendium&mode=all"
+            className="ml-auto px-4 py-2 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-700 text-white flex items-center gap-1.5"
+          >
+            <span>{language === 'hi' ? 'UP GK अभ्यास (30 MCQs)' : 'Practice UP GK (30 MCQs)'}</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </Link>
         </div>
       </div>
 
@@ -244,6 +263,58 @@ export const UPGKPage: React.FC = () => {
                 </div>
               );
             })}
+          </div>
+        </div>
+      )}
+
+      {/* Tab 4: Confusing Pairs, Mnemonics & 15-Min Strip */}
+      {activeTab === 'traps' && (
+        <div className="space-y-6">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200 dark:border-slate-800 space-y-3">
+              <h3 className="font-black text-base text-slate-900 dark:text-white">
+                {language === 'hi' ? 'भ्रामक युग्म एवं निगेटिव मार्किंग ट्रैप्स' : 'UP GK Confusing Pairs & Negative-Marking Traps'}
+              </h3>
+              <div className="space-y-2.5 text-xs">
+                {UPGK_COMPENDIUM.confusingPairs.map((cp, idx) => (
+                  <div key={idx} className="p-3.5 rounded-2xl bg-rose-50/70 dark:bg-rose-950/20 border border-rose-200/70 dark:border-rose-900/40 space-y-1">
+                    <div className="font-bold text-rose-900 dark:text-rose-300">{cp.pair}</div>
+                    <div className="text-slate-700 dark:text-slate-200">{cp.distinction}</div>
+                    <div className="text-[11px] font-semibold text-rose-700 dark:text-rose-400">Trap: {cp.trap}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200 dark:border-slate-800 space-y-4">
+              <h3 className="font-black text-base text-slate-900 dark:text-white">
+                {language === 'hi' ? 'स्मृति सूत्र व अंतिम 15-मिनट रिवीजन स्ट्रिप' : 'Mnemonics & Final 15-Min Revision Strip'}
+              </h3>
+              <div className="space-y-2.5 text-xs">
+                {UPGK_COMPENDIUM.mnemonics.map((m, idx) => (
+                  <div key={idx} className="p-3 rounded-2xl bg-amber-50/70 dark:bg-amber-950/20 border border-amber-200/70 dark:border-amber-900/40 space-y-0.5">
+                    <div className="font-bold text-amber-900 dark:text-amber-300">{m.topic}</div>
+                    <div className="font-mono font-bold text-slate-900 dark:text-white">{m.mnemonic}</div>
+                    <div className="text-slate-600 dark:text-slate-300">{m.recall}</div>
+                  </div>
+                ))}
+              </div>
+              <ul className="space-y-1.5 text-xs">
+                {UPGK_COMPENDIUM.rapidChecklist.map((chk, idx) => (
+                  <li key={idx} className="p-2.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/20 text-slate-800 dark:text-slate-200 flex items-start gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                    <span>{chk}</span>
+                  </li>
+                ))}
+              </ul>
+              <Link
+                to="/notes/up-special-gk-2026"
+                className="w-full py-2.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold flex items-center justify-center gap-1.5"
+              >
+                <span>Open Full UP GK Tables & Budget Data</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+            </div>
           </div>
         </div>
       )}

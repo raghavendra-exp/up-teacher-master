@@ -28,7 +28,20 @@ export const TipsTricksPage: React.FC = () => {
     'Common Trap'
   ];
 
-  const subjects = ['All', 'Mathematics', 'Hindi', 'Child Development', 'Indian Polity & Constitution', 'General & Aptitude'];
+  const subjects = [
+    'All',
+    'Mathematics',
+    'Hindi',
+    'Child Development',
+    'Indian Polity & Constitution',
+    'History',
+    'Geography',
+    'Economics',
+    'Science & Environment',
+    'ICT & Pedagogy',
+    'UP GK',
+    'General & Aptitude'
+  ];
 
   const filteredTips = TIPS_DATA.filter(t => {
     const matchesCat = selectedCategory === 'All' || t.category === selectedCategory;

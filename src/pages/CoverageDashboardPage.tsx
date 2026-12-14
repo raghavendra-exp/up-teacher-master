@@ -74,8 +74,8 @@ export const CoverageDashboardPage: React.FC = () => {
           </h1>
           <p className="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1 max-w-2xl leading-relaxed">
             {language === 'hi'
-              ? 'आधिकारिक पाठ्यक्रम के प्रत्येक विषय की विषयवार तैयारी प्रतिशत एवं 1,160+ बहुविकल्पीय प्रश्नों का वास्तविक समय वितरण।'
-              : 'Live tracking of syllabus topic mastery alongside dynamic breakdown of 1,160+ practice and previous year questions.'}
+              ? `आधिकारिक पाठ्यक्रम के प्रत्येक विषय की विषयवार तैयारी प्रतिशत एवं ${totalQuestions}+ बहुविकल्पीय प्रश्नों का वास्तविक समय वितरण।`
+              : `Live tracking of syllabus topic mastery alongside dynamic breakdown of ${totalQuestions}+ practice and previous year questions.`}
           </p>
         </div>
 

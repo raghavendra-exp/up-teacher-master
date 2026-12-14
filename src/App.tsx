@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { Suspense, lazy } from 'react';
 import { HashRouter as Router, Routes, Route } from 'react-router-dom';
 import { AppProvider } from './context/AppContext';
 import { Navbar } from './components/Navbar';
@@ -28,6 +28,10 @@ import { OfficialResourcesPage } from './pages/OfficialResourcesPage';
 import { CoverageDashboardPage } from './pages/CoverageDashboardPage';
 import { LearningPathPage } from './pages/LearningPathPage';
 
+const MasterNotesPage = lazy(() =>
+  import('./pages/MasterNotesPage').then((m) => ({ default: m.MasterNotesPage }))
+);
+
 function AppShell() {
   const {
     isEligibilityModalOpen,
@@ -53,28 +57,39 @@ function AppShell() {
         />
 
         <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-6">
-          <Routes>
-            <Route path="/" element={<HomePage />} />
-            <Route path="/exams" element={<ExamsPage />} />
-            <Route path="/exams/:examId" element={<ExamsPage />} />
-            <Route path="/syllabus" element={<SyllabusPage />} />
-            <Route path="/syllabus/:examType" element={<SyllabusPage />} />
-            <Route path="/subjects" element={<SubjectsPage />} />
-            <Route path="/subjects/:subjectId" element={<SubjectDetailPage />} />
-            <Route path="/books" element={<BooksPage />} />
-            <Route path="/practice" element={<PracticePage />} />
-            <Route path="/pyqs" element={<PYQsPage />} />
-            <Route path="/tests" element={<MockTestsPage />} />
-            <Route path="/current-affairs" element={<CurrentAffairsPage />} />
-            <Route path="/up-gk" element={<UPGKPage />} />
-            <Route path="/notifications" element={<NotificationsPage />} />
-            <Route path="/tips" element={<TipsTricksPage />} />
-            <Route path="/progress" element={<ProgressDashboardPage />} />
-            <Route path="/resources" element={<OfficialResourcesPage />} />
-            <Route path="/coverage" element={<CoverageDashboardPage />} />
-            <Route path="/learning-path" element={<LearningPathPage />} />
-            <Route path="*" element={<HomePage />} />
-          </Routes>
+          <Suspense
+            fallback={
+              <div className="p-12 text-center text-sm font-bold text-slate-400">
+                Loading study module...
+              </div>
+            }
+          >
+            <Routes>
+              <Route path="/" element={<HomePage />} />
+              <Route path="/exams" element={<ExamsPage />} />
+              <Route path="/exams/:examId" element={<ExamsPage />} />
+              <Route path="/syllabus" element={<SyllabusPage />} />
+              <Route path="/syllabus/:examType" element={<SyllabusPage />} />
+              <Route path="/subjects" element={<SubjectsPage />} />
+              <Route path="/subjects/:subjectId" element={<SubjectDetailPage />} />
+              <Route path="/notes" element={<MasterNotesPage />} />
+              <Route path="/notes/:compendiumId" element={<MasterNotesPage />} />
+              <Route path="/tgt-maths" element={<MasterNotesPage />} />
+              <Route path="/books" element={<BooksPage />} />
+              <Route path="/practice" element={<PracticePage />} />
+              <Route path="/pyqs" element={<PYQsPage />} />
+              <Route path="/tests" element={<MockTestsPage />} />
+              <Route path="/current-affairs" element={<CurrentAffairsPage />} />
+              <Route path="/up-gk" element={<UPGKPage />} />
+              <Route path="/notifications" element={<NotificationsPage />} />
+              <Route path="/tips" element={<TipsTricksPage />} />
+              <Route path="/progress" element={<ProgressDashboardPage />} />
+              <Route path="/resources" element={<OfficialResourcesPage />} />
+              <Route path="/coverage" element={<CoverageDashboardPage />} />
+              <Route path="/learning-path" element={<LearningPathPage />} />
+              <Route path="*" element={<HomePage />} />
+            </Routes>
+          </Suspense>
         </main>
 
         <Footer />

@@ -185,5 +185,190 @@ export const CURRENT_AFFAIRS_DATA: CurrentAffairItem[] = [
     ],
     source: 'UP Forest & Wildlife Department / Ramsar Convention Secretariat',
     originalPublicationDate: '2026-05-15'
+  },
+  {
+    id: 'ca-rbi-monetary-dec-2026',
+    title: 'RBI Hikes Repo Rate by 50 bps to 6.00% (Dec 2026) & Issues SFB Universal Bank Asset Test',
+    hindiTitle: 'आरबीआई ने रेपो दर 50 bps बढ़ाकर 6.00% की (दिसंबर 2026) तथा SFB यूनिवर्सल बैंक नियम जारी',
+    date: '2026-12-04',
+    category: 'Economy',
+    summary: 'In the 64th MPC meeting (2–4 Dec 2026) chaired by RBI Governor Sanjay Malhotra, the MPC voted 5–1 to hike the Repo Rate by 50 bps to 6.00% (SDF 5.75%, MSF/Bank Rate 6.25%), projecting FY27 real GDP growth at 7.5% and CPI inflation at 5.3% amid West Asia oil volatility.',
+    hindiSummary: 'आरबीआई गवर्नर संजय मल्होत्रा की अध्यक्षता में 64वीं MPC बैठक (2–4 दिसंबर 2026) में 5–1 के बहुमत से रेपो दर 50 bps बढ़ाकर 6.00% (SDF 5.75%, MSF 6.25%) कर दी गई। साथ ही FY27 जीडीपी अनुमान 7.5% और मुद्रास्फीति 5.3% रखी गई।',
+    examSignificance: 'Critical for Economy & Current Affairs questions on monetary policy rates, Q2 FY27 GDP (7.9%), and banking reforms.',
+    hindiExamSignificance: 'अर्थव्यवस्था एवं समसामयिकी खंड में मौद्रिक नीति दरों, Q2 FY27 जीडीपी (7.9%) और बैंकिंग सुधारों से सीधे प्रश्न पूछे जाते हैं।',
+    examFacts: [
+      'RBI Repo Rate trajectory: 5.50% (Jun 2025) → 5.25% (Dec 2025) → 5.50% (Oct 2026) → 6.00% (4 Dec 2026).',
+      'Dec 2026 Corridor: SDF 5.75%, Repo 6.00%, MSF & Bank Rate 6.25% (5–1 MPC vote; Dr Nagesh Kumar voted +25 bps).',
+      'Q2 FY27 (Jul–Sep 2026) real GDP growth stood at 7.9%; RBI FY27 full-year forecast revised up to 7.5% (CPI 5.3%).',
+      'On 3 Dec 2026, RBI set a ₹50,000 crore asset size test for Small Finance Banks (SFBs) transitioning to Universal Banks.',
+      'RBI permitted NRIs/OCIs to invest in corporate debt securities without an investment ceiling.'
+    ],
+    hindiExamFacts: [
+      'रेपो दर चक्र: 5.50% (जून 2025) → 5.25% (दिसंबर 2025) → 5.50% (अक्टूबर 2026) → 6.00% (4 दिसंबर 2026)।',
+      'दिसंबर 2026 दरें: SDF 5.75%, रेपो 6.00%, MSF व बैंक दर 6.25% (5–1 वोट; डॉ. नागेश कुमार ने 25 bps का मत दिया)।',
+      'Q2 FY27 वास्तविक जीडीपी वृद्धि 7.9% रही; RBI ने FY27 वृद्धि अनुमान 7.5% और CPI 5.3% घोषित किया।',
+      '3 दिसंबर 2026 को स्मॉल फाइनेंस बैंकों (SFB) के यूनिवर्सल बैंक बनने हेतु ₹50,000 करोड़ परिसंपत्ति मानदंड जारी।',
+      'NRI/OCI निवेशकों को कॉरपोरेट डेट प्रतिभूतियों में बिना सीमा निवेश की अनुमति प्रदान की गई।'
+    ],
+    mcqs: [
+      {
+        question: 'Following the 4 December 2026 RBI MPC decision, what is the revised Policy Repo Rate and Standing Deposit Facility (SDF) rate?',
+        hindiQuestion: '4 दिसंबर 2026 की RBI MPC बैठक के बाद संशोधित नीति रेपो दर और SDF दर क्रमशः क्या हैं?',
+        options: ['5.50% and 5.25%', '6.00% and 5.75%', '6.25% and 6.00%', '5.75% and 5.50%'],
+        hindiOptions: ['5.50% और 5.25%', '6.00% और 5.75%', '6.25% और 6.00%', '5.75% और 5.50%'],
+        answer: 1,
+        explanation: 'On 4 Dec 2026, the MPC raised the Repo Rate by 50 bps to 6.00%, automatically setting SDF at 5.75% and MSF/Bank Rate at 6.25%.'
+      }
+    ],
+    source: 'Reserve Bank of India (Monetary Policy Statement, 4 Dec 2026)',
+    originalPublicationDate: '2026-12-04'
+  },
+  {
+    id: 'ca-union-budget-trade-deals-2026',
+    title: 'Union Budget 2026–27 (₹53.5L Cr, 4.3% FD), GST 2.0 & India–EU "Mother of All Deals" FTA',
+    hindiTitle: 'केंद्रीय बजट 2026–27 (₹53.5 लाख करोड़, 4.3% राजकोषीय घाटा), GST 2.0 व भारत–EU मुक्त व्यापार समझौता',
+    date: '2026-02-01',
+    category: 'Economy',
+    summary: 'Finance Minister Nirmala Sitharaman presented her 9th consecutive Union Budget on Sunday, 1 Feb 2026 (first prepared in Kartavya Bhawan), projecting ₹53.5 lakh crore expenditure, ₹12.2 lakh crore record Capex (4.4% GDP), and a 4.3% fiscal deficit alongside major FTAs with the EU, New Zealand, and Oman.',
+    hindiSummary: 'वित्त मंत्री निर्मला सीतारमण ने रविवार 1 फरवरी 2026 को अपना 9वां केंद्रीय बजट प्रस्तुत किया जिसमें कुल व्यय ₹53.5 लाख करोड़, पूंजीगत व्यय ₹12.2 लाख करोड़ और राजकोषीय घाटा 4.3% लक्ष्य रखा गया। साथ ही भारत-EU FTA (27 जन 2026) व GST 2.0 प्रमुख रहे।',
+    examSignificance: 'Core economic numbers, Biopharma SHAKTI, 4 Labour Codes (Nov 2025), and 2025–26 FTAs are prime GS targets.',
+    hindiExamSignificance: 'बजट के आंकड़े, बायोफार्मा शक्ति, 4 लेबर कोड्स और प्रमुख व्यापार समझौते सामान्य अध्ययन परीक्षा के प्रमुख बिंदु हैं।',
+    examFacts: [
+      'Union Budget 2026–27: Total Exp ₹53.5L cr, Net Tax ₹28.7L cr, Capex ₹12.2L cr (4.4% GDP), FD 4.3%, Debt-to-GDP 55.6%.',
+      'New flagship allocations: Biopharma SHAKTI (₹10,000 cr over 5 yrs), Railways ₹2.9L cr, Defence +21%, VB-G RAM G.',
+      'India–EU FTA (27 Jan 2026): "Mother of all deals" covering 2 billion people and 96.8% tariff lines + Security Pact.',
+      'India–Oman CEPA (18 Dec 2025), India–New Zealand FTA (22 Dec 2025, 100% zero duty), India–UK CETA (24 Jul 2025).',
+      'GST 2.0 (56th Council) rationalised primary slabs to 5% and 18% (40% sin/luxury); 4 Labour Codes replaced 29 Central laws on 21 Nov 2025.'
+    ],
+    hindiExamFacts: [
+      'बजट 2026–27: कुल व्यय ₹53.5 लाख करोड़, पूंजीगत व्यय ₹12.2 लाख करोड़ (GDP का 4.4%), राजकोषीय घाटा 4.3%, ऋण-GDP अनुपात 55.6%।',
+      'प्रमुख घोषणाएं: बायोफार्मा शक्ति (₹10,000 करोड़), रेल बजट ₹2.9 लाख करोड़, रक्षा आवंटन में ~21% वृद्धि, VB-G RAM G।',
+      'भारत–EU FTA (27 जन 2026): 96.8% टैरिफ लाइनों पर तरजीही पहुंच के साथ "मदर ऑफ ऑल डील्स" समझौता।',
+      'भारत–ओमान CEPA (18 दिसं 2025), भारत–न्यूजीलैंड FTA (22 दिसं 2025), भारत–UK CETA (24 जुला 2025)।',
+      'GST 2.0 में 5% व 18% प्रमुख स्लैब; 21 नवम्बर 2025 को 29 केंद्रीय कानूनों के स्थान पर 4 लेबर कोड लागू।'
+    ],
+    mcqs: [
+      {
+        question: 'Which milestone trade agreement signed on 27 January 2026 offered preferential access across 96.8% tariff lines and was termed the "Mother of All Deals"?',
+        hindiQuestion: '27 जनवरी 2026 को संपन्न किस ऐतिहासिक व्यापार समझौते को "मदर ऑफ ऑल डील्स" कहा गया (96.8% टैरिफ लाइनों पर पहुंच)?',
+        options: ['India–UK CETA', 'India–New Zealand FTA', 'India–EU FTA', 'India–Oman CEPA'],
+        hindiOptions: ['भारत–UK CETA', 'भारत–न्यूजीलैंड FTA', 'भारत–EU FTA', 'भारत–ओमान CEPA'],
+        answer: 2,
+        explanation: 'The India–EU Free Trade Agreement finalised on 27 January 2026 created a 2-billion-person trade zone alongside an EU–India Security & Defence Partnership.'
+      }
+    ],
+    source: 'PIB / Ministry of Finance / Ministry of Commerce',
+    originalPublicationDate: '2026-02-01'
+  },
+  {
+    id: 'ca-elections-whoswho-2025-26',
+    title: '2025–26 Assembly Polls & Key Constitutional Appointments: VP, 53rd CJI, 26th CEC, CDS & 5 New CMs',
+    hindiTitle: 'विधानसभा चुनाव 2025–26 एवं संवैधानिक नियुक्तियाँ: उपराष्ट्रपति, 53वें CJI, 26वें CEC व मुख्यमंत्री',
+    date: '2026-05-18',
+    category: 'Appointments',
+    summary: 'Historic political shifts saw C.P. Radhakrishnan become 15th Vice President, Justice Surya Kant become 53rd CJI, Gyanesh Kumar take charge as 26th CEC, and first-ever BJP Chief Ministers in Bihar (Samrat Choudhary) and West Bengal (Suvendu Adhikari) alongside C. Joseph Vijay forming Tamil Nadu’s first coalition government.',
+    hindiSummary: 'सी.पी. राधाकृष्णन 15वें उपराष्ट्रपति, न्यायमूर्ति सूर्यकांत 53वें मुख्य न्यायाधीश और ज्ञानेश कुमार 26वें मुख्य चुनाव आयुक्त बने। वहीं सम्राट चौधरी (बिहार), सुवेंदु अधिकारी (पश्चिम बंगाल) और सी. जोसेफ विजय (तमिलनाडु) नए मुख्यमंत्री बने।',
+    examSignificance: 'Appointments with ordinals (15th VP, 53rd CJI, 26th CEC) and state assembly tallies are staples in UPESSC 30-mark GS papers.',
+    hindiExamSignificance: 'प्रमुख संवैधानिक पदों के क्रमांक और विधानसभा चुनाव परिणाम सामान्य अध्ययन के एक-पंक्ति व मिलान प्रश्नों में पूछे जाते हैं।',
+    examFacts: [
+      'C.P. Radhakrishnan elected 15th Vice President (9 Sep 2025, margin 152 votes) following Jagdeep Dhankhar’s resignation.',
+      'Justice Surya Kant became 53rd CJI on 24 Nov 2025 (succeeding 1st Buddhist CJI Justice B.R. Gavai). Gyanesh Kumar = 26th CEC; Vivek Joshi = EC.',
+      'Bihar (243 seats, Nov 2025): NDA 202; Nitish Kumar 10th oath → Rajya Sabha Mar 2026 → Samrat Choudhary Bihar’s 1st BJP CM (15 Apr 2026).',
+      '4 May 2026 Results: WB (BJP 207, CM Suvendu Adhikari 9 May); TN (TVK 107 + coalition 120, CM C. Joseph Vijay 10 May); Kerala (UDF 102, CM V.D. Satheesan 18 May); Assam (NDA 102, CM Himanta Biswa Sarma).',
+      'Defence Appointments (9 May 2026): CDS Lt Gen (Retd) N.S. Raja Subramani; Navy Chief Adm Krishna Swaminathan. ISRO Chairman = V. Narayanan.'
+    ],
+    hindiExamFacts: [
+      'सी.पी. राधाकृष्णन 15वें उपराष्ट्रपति (9 सितं 2025); न्यायमूर्ति सूर्यकांत 53वें CJI (24 नव 2025); ज्ञानेश कुमार 26वें CEC।',
+      'बिहार 2025 (243): NDA 202; नीतीश कुमार के राज्यसभा जाने पर 15 अप्रैल 2026 को सम्राट चौधरी बिहार के पहले BJP मुख्यमंत्री बने।',
+      '4 मई 2026 चुनाव परिणाम: पश्चिम बंगाल (BJP 207, सुवेंदु अधिकारी CM); तमिलनाडु (TVK 107/गठबंधन 120, विजय CM); केरल (UDF 102, वी.डी. सतीसन CM); असम (हिमंत बिस्वा सरमा)।',
+      'रक्षा व अंतरिक्ष: नए CDS ले. जन. एन.एस. राजा सुब्रमणि; नौसेना प्रमुख एडमिरल कृष्ण स्वामीनाथन; ISRO अध्यक्ष वी. नारायणन।',
+      'बारामती उपचुनाव में सुनेत्रा पवार 2,18,034 मतों के रिकॉर्ड अंतर से विजयी होकर महाराष्ट्र की उपमुख्यमंत्री बनीं।'
+    ],
+    mcqs: [
+      {
+        question: 'Following the 4 May 2026 Assembly election results, which leader took oath as Tamil Nadu’s first coalition Chief Minister?',
+        hindiQuestion: '4 मई 2026 के विधानसभा चुनाव परिणामों के बाद तमिलनाडु की पहली गठबंधन सरकार के मुख्यमंत्री कौन बने?',
+        options: ['M.K. Stalin', 'C. Joseph Vijay', 'K. Annamalai', 'E. Palaniswami'],
+        hindiOptions: ['एम.के. स्टालिन', 'सी. जोसेफ विजय', 'के. अन्नामलाई', 'ई. पलानीस्वामी'],
+        answer: 1,
+        explanation: 'TVK won 107 seats (120 with coalition partners Congress, VCK, IUML, Left), making C. Joseph Vijay CM on 10 May 2026.'
+      }
+    ],
+    source: 'Election Commission of India (ECI) / PIB',
+    originalPublicationDate: '2026-05-18'
+  },
+  {
+    id: 'ca-awards-sports-nobel-2026',
+    title: 'Global & National Triumphs: Nobel 2025–26, Padma 2026 (131), Men’s T20 WC, CWG 2026 & Asian Games 2026',
+    hindiTitle: 'पुरस्कार व खेल 2025–26: नोबेल पुरस्कार, पद्म सम्मान (131), टी20 विश्व कप व एशियाई खेल 2026',
+    date: '2026-10-12',
+    category: 'Awards',
+    summary: 'Landmark 2025–26 laureates and titles: India won its 1st Women’s ODI WC (Nov 2025) and record 3rd Men’s T20 WC (Mar 2026), finished 4th at both Glasgow CWG (39 medals) and Aichi-Nagoya Asian Games (85 medals), while Navi Pillay (Peace) and 131 Padma awardees (including UP’s Dr N. Rajam & Praveen Kumar) were honoured.',
+    hindiSummary: 'भारत ने पहला महिला वनडे विश्व कप (नव 2025) व रिकॉर्ड तीसरा पुरुष टी20 विश्व कप (मार्च 2026) जीता, ग्लासगो CWG (39 पदक) व आइची-नागोया एशियाई खेलों (85 पदक) में चौथा स्थान प्राप्त किया। पद्म पुरस्कार 2026 (कुल 131) एवं नोबेल 2026 घोषित हुए।',
+    examSignificance: 'Covers Pillar 2 (Awards/Books) and Pillar 3 (Sports) of the 30-question GS paper.',
+    hindiExamSignificance: 'सामान्य अध्ययन प्रश्नपत्र के पुरस्कार एवं खेल स्तंभ के सर्वाधिक संभावित प्रश्न इसी संग्रह से बनते हैं।',
+    examFacts: [
+      'Nobel 2026: Peace — Navi Pillay; Medicine — Deisseroth, Hegemann, Nagel (Optogenetics); Physics — Francis Halzen (IceCube); Chemistry — Kagan & Soai; Lit — Anne Carson; Econ — Hall & Woodford.',
+      'Nobel 2025: Peace — Maria Corina Machado; Chem — Kitagawa, Robson, Yaghi (MOFs); Lit — Laszlo Krasznahorkai.',
+      'Padma Awards 2026 (131 total): 5 PV (Dharmendra, V.S. Achuthanandan, Dr N. Rajam UP Art), 13 PB (Shibu Soren, Piyush Pandey, Bhagat Singh Koshyari, Uday Kotak), 113 PS (Harmanpreet Kaur, Praveen Kumar UP Sports).',
+      'International Booker 2026: "Taiwan Travelogue" by Yang Shuang-zi, translated by Lin King.',
+      'Sports Highlights: India Men T20 WC (beat NZ by 96 runs Ahmedabad); Spain beat Argentina 1-0 AET in FIFA WC 2026; India 4th at CWG Glasgow (39: 13G) & Asiad Nagoya (85: 21G).'
+    ],
+    hindiExamFacts: [
+      'नोबेल 2026: शांति (नवी पिल्लै), चिकित्सा (ऑप्टोजेनेटिक्स), भौतिकी (फ्रांसिस हाल्जेन - IceCube), साहित्य (ऐनी कार्सन)।',
+      'पद्म पुरस्कार 2026 (कुल 131): 5 पद्म विभूषण (धर्मेंद्र, वी.एस. अच्युतानंदन, डॉ. एन. राजम यूपी कला), 13 पद्म भूषण, 113 पद्म श्री (हरमनप्रीत कौर, प्रवीण कुमार यूपी)।',
+      'अंतरराष्ट्रीय बुकर 2026: "ताइवान ट्रैवलॉग" (लेखिका यांग शुआंग-जी, अनुवादक लिन किंग)।',
+      'खेल: भारत ने 3रा टी20 विश्व कप जीता (फाइनल में NZ को 96 रन से हराया); स्पेन ने अर्जेंटीना को 1-0 (AET) से हराकर फीफा 2026 जीता।',
+      'राष्ट्रमंडल खेल ग्लासगो में भारत 4था (39 पदक, 13 स्वर्ण) तथा एशियाई खेल आइची-नागोया में 4था (85 पदक, 21 स्वर्ण)।'
+    ],
+    mcqs: [
+      {
+        question: 'Which country won the 48-team FIFA World Cup 2026 (USA–Canada–Mexico) by defeating Argentina 1–0 in extra time?',
+        hindiQuestion: 'USA–कनाडा–मैक्सिको में आयोजित 48-टीम फीफा विश्व कप 2026 के फाइनल में अर्जेंटीना को 1–0 (AET) से हराकर किस देश ने खिताब जीता?',
+        options: ['France', 'Brazil', 'Spain', 'England'],
+        hindiOptions: ['फ्रांस', 'ब्राज़ील', 'स्पेन', 'इंग्लैंड'],
+        answer: 2,
+        explanation: 'Spain won its second FIFA World Cup title on 19 July 2026 by defeating Argentina 1–0 after extra time.'
+      }
+    ],
+    source: 'NobelPrize.org / MHA Padma Gazette / ICC / Olympic Council of Asia',
+    originalPublicationDate: '2026-10-12'
+  },
+  {
+    id: 'ca-space-defence-indices-2026',
+    title: 'Space, Defence, Global Indices 2026 & Climate: Axiom-4, NISAR, AMCA, HDI 127, BRICS/SCO & West Asia',
+    hindiTitle: 'विज्ञान-अंतरिक्ष, रक्षा, वैश्विक सूचकांक 2026 व जलवायु: एक्सिओम-4, निसार, AMCA, HDI 127 व ब्रिक्स/SCO',
+    date: '2026-12-10',
+    category: 'Science & Tech',
+    summary: 'Major 2025–26 milestones include Gp Capt Shubhanshu Shukla’s Axiom-4 ISS mission, NASA-ISRO NISAR launch, Bharat Forge consortium winning L1 bid for ₹15,000 cr AMCA project, India entering High Human Development in UNDP HDR 2026 (127/193, HDI 0.700), BRICS 18th Summit (New Delhi), SCO 26th (Bishkek), and COP31 (Antalya).',
+    hindiSummary: 'ग्रुप कैप्टन शुभांशु शुक्ला एक्सिओम-4 द्वारा ISS जाने वाले पहले भारतीय बने। NISAR का प्रक्षेपण हुआ, AMCA में भारत फोर्ज L1 रहा, UNDP HDR 2026 में भारत 127वें स्थान (0.700 उच्च मानव विकास) पर पहुंचा तथा ब्रिक्स 2026 (नई दिल्ली) व COP31 (अंताल्या) संपन्न हुए।',
+    examSignificance: 'Vital for Science & Tech, International Summits, Defence, and Index Rank questions.',
+    hindiExamSignificance: 'विज्ञान एवं तकनीक, रक्षा सौदे, अंतरराष्ट्रीय शिखर सम्मेलन व वैश्विक सूचकांक प्रश्नों के लिए अत्यंत महत्वपूर्ण।',
+    examFacts: [
+      'Axiom-4 (25 Jun 2025): Gp Capt Shubhanshu Shukla spent ~18 days aboard ISS (2nd Indian in space after Rakesh Sharma 1984).',
+      'ISRO: Chairman V. Narayanan; Gaganyaan G1 with Vyommitra (budget ₹20,193 cr); Bharatiya Antariksh Station 2035; Moon by 2040; 400+ space startups.',
+      'Defence & Energy: AMCA ₹15k cr (Bharat Forge L1 bid 8 Dec 2026); SHANTI Act 2025 (100 GW nuclear by 2047); Khavda 10.14 GWh storage.',
+      '2026 Global Indices: HDI 127/193 (0.700); WIPO GII 38; Global Hunger Index 100/122 (24.1 serious); RSF Press Freedom 157/180; CCPI 23.',
+      'Summits & Diplomacy: BRICS 18th (New Delhi, Sep 2026); SCO 26th (Bishkek); COP31 (Antalya, Nov 2026); G20 (Miami, Dec 2026); Iran-US Islamabad MoU mediated by Pakistan.'
+    ],
+    hindiExamFacts: [
+      'एक्सिओम-4 (25 जून 2025): शुभांशु शुक्ला ~18 दिन ISS पर रहे; राकेश शर्मा (1984) के बाद अंतरिक्ष में दूसरे भारतीय।',
+      'इसरो अध्यक्ष वी. नारायणन; गगनयान G1 (व्योममित्र रोबोट, बजट ₹20,193 करोड़); भारतीय अंतरिक्ष स्टेशन 2035; चांद पर भारतीय 2040।',
+      'रक्षा व ऊर्जा: AMCA ₹15,000 करोड़ (भारत फोर्ज L1); शांति अधिनियम 2025 (2047 तक 100 GW परमाणु लक्ष्य); खावड़ा 10.14 GWh बैटरी।',
+      'वैश्विक सूचकांक 2026: HDI 127/193 (0.700), GII 38, भूख सूचकांक 100/122 (24.1), प्रेस स्वतंत्रता 157/180, CCPI 23।',
+      'सम्मेलन: 18वां ब्रिक्स (नई दिल्ली), 26वां SCO (बिश्केक), COP31 (अंताल्या), G20 (मियामी, दिसंबर 2026)।'
+    ],
+    mcqs: [
+      {
+        question: 'In the UNDP Human Development Report 2026, what was India’s global rank and HDI value?',
+        hindiQuestion: 'UNDP मानव विकास रिपोर्ट (HDR) 2026 में भारत की रैंक और HDI स्कोर क्या रहा?',
+        options: ['Rank 134, HDI 0.644', 'Rank 127, HDI 0.700 (High Human Development)', 'Rank 121, HDI 0.725', 'Rank 130, HDI 0.680'],
+        hindiOptions: ['रैंक 134, 0.644', 'रैंक 127, 0.700 (उच्च मानव विकास श्रेणी)', 'रैंक 121, 0.725', 'रैंक 130, 0.680'],
+        answer: 1,
+        explanation: 'India ranked 127 out of 193 countries with an HDI of 0.700 in UNDP HDR 2026, entering the High Human Development category.'
+      }
+    ],
+    source: 'ISRO / PIB / UNDP HDR 2026 / WIPO / UNFCCC',
+    originalPublicationDate: '2026-12-10'
   }
 ];

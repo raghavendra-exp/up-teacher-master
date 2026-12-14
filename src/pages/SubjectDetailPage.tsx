@@ -17,6 +17,7 @@ import { useApp } from '../context/AppContext';
 import { SUBJECTS_DATA } from '../data/subjects';
 import { SYLLABUS_DATA } from '../data/syllabus';
 import { SUBJECT_TOPICS_CATALOG } from '../data/subject-topics';
+import { getCompendiumsForSubject } from '../data/master-notes';
 import { SubjectBreadcrumbs } from '../components/SubjectBreadcrumbs';
 
 export const SubjectDetailPage: React.FC = () => {
@@ -165,6 +166,56 @@ export const SubjectDetailPage: React.FC = () => {
             </span>
           </div>
         </div>
+
+        {/* Direct Links to Master Compendiums / TGT Maths 12 Units / Bilingual Grammar */}
+        {(() => {
+          const matchedCompendiums = getCompendiumsForSubject(subject.id);
+          const isMaths = subject.id === 'mathematics';
+          const isGrammar = subject.id === 'english' || subject.id === 'hindi';
+          if (matchedCompendiums.length === 0 && !isMaths && !isGrammar) return null;
+          return (
+            <div className="p-4 rounded-2xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-900/50 flex flex-wrap items-center justify-between gap-3">
+              <div className="flex items-center gap-2 text-xs font-bold text-amber-900 dark:text-amber-200">
+                <Sparkles className="w-4 h-4 text-amber-600 shrink-0" />
+                <span>
+                  {language === 'hi'
+                    ? 'इस विषय के संपूर्ण 2026 मास्टर नोट्स एवं रिवीजन संग्रह उपलब्ध हैं:'
+                    : 'Complete 2026 Master Notes, Cheat Sheets & Compendiums Available:'}
+                </span>
+              </div>
+              <div className="flex flex-wrap gap-2">
+                {matchedCompendiums.map(comp => (
+                  <Link
+                    key={comp.id}
+                    to={`/notes/${comp.id}`}
+                    className="px-3.5 py-1.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold flex items-center gap-1.5"
+                  >
+                    <span>{language === 'hi' ? comp.hindiTitle : comp.title}</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                ))}
+                {isMaths && (
+                  <Link
+                    to="/notes?tab=tgt-maths"
+                    className="px-3.5 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold flex items-center gap-1.5"
+                  >
+                    <span>UP TGT Maths 12-Unit Master Hub (360 MCQs)</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                )}
+                {isGrammar && (
+                  <Link
+                    to="/notes?tab=grammar"
+                    className="px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center gap-1.5"
+                  >
+                    <span>English ↔ Hindi Grammar Workbook + Tests A/B</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </Link>
+                )}
+              </div>
+            </div>
+          );
+        })()}
       </div>
 
       {/* Chapter Selection Tabs */}
